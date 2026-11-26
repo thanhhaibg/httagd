@@ -2341,6 +2341,724 @@ window.CURRICULUM = {
           explanation: "KLPT(CaCO₃) = 40 + 12 + (3 × 16) = 52 + 48 = 100 (amu)."
         }
       ]
+    },
+
+    // =========================================================
+    // MỤC NÂNG CAO - LỚP 5
+    // =========================================================
+    {
+      id: "g5-math-6",
+      grade: "5",
+      subject: "math",
+      level: "advanced",
+      title: "Toán Nâng cao: Dãy số quy luật & Toán Hiệu - Tỉ ẩn",
+      summary: "Rèn tư duy logic với bài toán tìm quy luật dãy số, tính nhanh phân số và Hiệu - Tỉ biến tấu.",
+      duration: "20 phút",
+      sections: [
+        {
+          icon: "🔥",
+          heading: "1. Quy luật dãy số cách đều & Dãy số cộng dồn",
+          text: "Để tìm số hạng tiếp theo hoặc tổng một dãy số, cần kiểm tra khoảng cách giữa 2 số liên tiếp (hiệu) hoặc tỉ số giữa chúng.",
+          formula: "Số số hạng = (Số cuối - Số đầu) : Khoảng cách + 1   |   Tổng = (Số đầu + Số cuối) × Số số hạng : 2",
+          workedExample: {
+            title: "Ví dụ nâng cao: Tính nhanh A = 1/(1×2) + 1/(2×3) + 1/(3×4) + ... + 1/(9×10)",
+            steps: [
+              "Bước 1: Nhận xét 1/(1×2) = 1 - 1/2 ; 1/(2×3) = 1/2 - 1/3 ; ... ; 1/(9×10) = 1/9 - 1/10.",
+              "Bước 2: Khi cộng lại, các phân số ở giữa triệt tiêu hết cho nhau!",
+              "Bước 3: A = 1 - 1/10 = 9/10."
+            ]
+          }
+        },
+        {
+          icon: "🧠",
+          heading: "2. Toán Hiệu - Tỉ có 'hiệu ẩn'",
+          bullets: [
+            "Bài toán cho: 'Hiện nay mẹ hơn con 28 tuổi' → Hiệu số tuổi KHÔNG BAO GIỜ THAY ĐỔI theo thời gian (3 năm nữa mẹ vẫn hơn con 28 tuổi).",
+            "Bài toán thêm bớt: Nếu cùng thêm vào tử và mẫu của một phân số một số tự nhiên giống nhau thì HIỆU giữa mẫu và tử KHÔNG ĐỔI."
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con làm quen với tư duy toán học sinh giỏi (nhận ra đại lượng không đổi) thay vì chỉ thay số vào công thức.",
+        steps: [
+          "Đố con: 'Năm nay bố hơn con 30 tuổi, 10 năm nữa bố hơn con bao nhiêu tuổi?' để con tự rút ra hiệu số tuổi không đổi.",
+          "Với bài tính nhanh phân số, hướng dẫn con viết 3 số hạng đầu ra nháp để nhìn thấy quy luật triệt tiêu."
+        ],
+        mistakes: [
+          "Nhầm công thức tính số số hạng (quên + 1 ở cuối).",
+          "Tính hiệu mới khi đề bài bảo '3 năm sau' (lại lấy hiệu cộng thêm 3)."
+        ],
+        realLife: "Tìm quy luật số nhà trên cùng một dãy phố (2, 4, 6, 8... hoặc 1, 3, 5, 7...) rồi đố con tính tổng 10 số nhà đầu tiên."
+      },
+      quiz: [
+        {
+          question: "Dãy số cách đều: 3, 7, 11, 15, ..., 43 có bao nhiêu số hạng?",
+          options: ["10 số", "11 số", "12 số", "40 số"],
+          correctIndex: 1,
+          explanation: "Khoảng cách là 4. Số số hạng = (43 - 3) : 4 + 1 = 40 : 4 + 1 = 11 số."
+        },
+        {
+          question: "Hiện nay mẹ 36 tuổi, con 8 tuổi. Hỏi mấy năm nữa thì tuổi mẹ gấp 3 lần tuổi con?",
+          options: ["4 năm", "6 năm", "8 năm", "10 năm"],
+          correctIndex: 1,
+          explanation: "Hiệu số tuổi không đổi: 36 - 8 = 28 tuổi. Khi tuổi mẹ gấp 3 tuổi con (hiệu = 2 phần), tuổi con lúc đó = 28 : 2 = 14 tuổi. Vậy sau: 14 - 8 = 6 năm."
+        },
+        {
+          question: "Tính nhanh giá trị biểu thức: B = 1/(1×2) + 1/(2×3) + 1/(3×4) + 1/(4×5)",
+          options: ["4/5", "1/5", "5/4", "3/5"],
+          correctIndex: 0,
+          explanation: "B = (1 - 1/2) + (1/2 - 1/3) + (1/3 - 1/4) + (1/4 - 1/5) = 1 - 1/5 = 4/5."
+        },
+        {
+          question: "Cho dãy số: 1, 2, 4, 7, 11, 16, ... Số hạng thứ 8 của dãy là:",
+          options: ["22", "25", "29", "31"],
+          correctIndex: 2,
+          explanation: "Khoảng cách tăng dần (+1, +2, +3, +4, +5, +6, +7). Số thứ 7 = 16 + 6 = 22; Số thứ 8 = 22 + 7 = 29."
+        },
+        {
+          question: "Cho phân số 7/13. Phải cùng cộng thêm vào tử và mẫu số nào để được phân số mới bằng 2/3?",
+          options: ["3", "4", "5", "6"],
+          correctIndex: 2,
+          explanation: "Hiệu mẫu và tử không đổi: 13 - 7 = 6. Phân số mới có tỉ số 2/3 (hiệu 1 phần = 6) ⇒ tử mới = 12, mẫu mới = 18. Cần cộng thêm: 12 - 7 = 5."
+        }
+      ]
+    },
+    {
+      id: "g5-van-4",
+      grade: "5",
+      subject: "van",
+      level: "advanced",
+      title: "Tiếng Việt Nâng cao: Cảm thụ văn học & Tu từ",
+      summary: "Phân tích cái hay của từ láy, nhân hóa, so sánh và cách viết đoạn cảm thụ ghi điểm tối đa.",
+      duration: "18 phút",
+      sections: [
+        {
+          icon: "✨",
+          heading: "1. Công thức viết đoạn Cảm thụ văn học",
+          text: "Khi đề bài hỏi 'Em cảm nhận được gì qua câu thơ/văn trên?', hãy trả lời đủ 3 bước:",
+          bullets: [
+            "Bước 1 (Chỉ ra tín hiệu nghệ thuật): Câu sử dụng biện pháp gì? (Nhân hóa, so sánh, điệp từ hay từ láy gợi tả...)",
+            "Bước 2 (Phân tích hình ảnh): Hình ảnh đó hiện lên sinh động, đẹp đẽ như thế nào?",
+            "Bước 3 (Nêu tình cảm, thông điệp): Thể hiện tình yêu thiên nhiên, lòng biết ơn hay cảm xúc gì của tác giả?"
+          ]
+        },
+        {
+          icon: "🌿",
+          heading: "2. Phân biệt Nhân hóa và So sánh nâng cao",
+          grid: [
+            { title: "So sánh ngầm / So sánh ngang bằng", detail: "'Mặt trời xuống biển như hòn lửa' (thường có: như, tựa, là, giống...)." },
+            { title: "Nhân hóa sinh động", detail: "'Sóng đã cài then, đêm sập cửa' (biển và đêm hành động như con người)." }
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con không chỉ đọc lướt mà biết dừng lại hỏi 'Tại sao tác giả lại dùng từ này mà không dùng từ khác?'",
+        steps: [
+          "Đọc 1 câu thơ đẹp, thử thay từ láy (vd 'long lanh') bằng từ thường ('sáng') để con thấy câu thơ mất đi vẻ lung linh thế nào.",
+          "Tập cho con viết 4-5 câu cảm thụ theo đúng 3 bước: Nghệ thuật → Hình ảnh → Tình cảm."
+        ],
+        mistakes: [
+          "Chỉ chép lại ý câu thơ bằng văn xuôi mà không chỉ ra được biện pháp nghệ thuật."
+        ],
+        realLife: "Cùng con đọc một đoạn thơ ngắn và thi xem ai tìm được nhiều từ gợi tả âm thanh, màu sắc nhất."
+      },
+      quiz: [
+        {
+          question: "Trong hai câu thơ: 'Mặt trời xuống biển như hòn lửa / Sóng đã cài then, đêm sập cửa', tác giả sử dụng kết hợp hai biện pháp tu từ nào?",
+          options: [
+            "Điệp ngữ và Nói quá",
+            "So sánh và Nhân hóa",
+            "Ẩn dụ và Chơi chữ",
+            "Liệt kê và Đảo ngữ"
+          ],
+          correctIndex: 1,
+          explanation: "Câu 1 dùng So sánh ('như hòn lửa'); câu 2 dùng Nhân hóa ('sóng cài then, đêm sập cửa' như con người)."
+        },
+        {
+          question: "Từ láy 'khúc khuỷu' trong câu 'Đường lên bản dốc khúc khuỷu quanh co' gợi tả điều gì?",
+          options: [
+            "Con đường bằng phẳng, rộng rãi",
+            "Con đường gập ghềnh, nhiều đoạn gấp khúc khó đi",
+            "Con đường có nhiều hoa",
+            "Âm thanh tiếng suối chảy"
+          ],
+          correctIndex: 1,
+          explanation: "'Khúc khuỷu' là từ láy gợi hình, miêu tả con đường gãy khúc, ngoằn ngoèo và dốc."
+        },
+        {
+          question: "Câu nào dưới đây sử dụng từ 'đứng' theo nghĩa CHUYỂN?",
+          options: [
+            "Em bé đứng dậy tập đi.",
+            "Chú bộ đội đứng gác ngoài đảo xa.",
+            "Cây dừa đứng sừng sững bên bờ sông.",
+            "Mọi người đứng xếp hàng ngay ngắn."
+          ],
+          correctIndex: 2,
+          explanation: "'Cây dừa đứng sừng sững' dùng từ 'đứng' (vốn chỉ tư thế của người) để miêu tả dáng cây thẳng đứng (nghĩa chuyển)."
+        },
+        {
+          question: "Bước nào KHÔNG NÊN thiếu khi làm bài tập cảm thụ văn học?",
+          options: [
+            "Đoán năm sinh của tác giả",
+            "Chỉ ra biện pháp nghệ thuật hoặc từ ngữ đắt giá và nêu tác dụng gợi tả/biểu cảm",
+            "Kể lại toàn bộ câu chuyện dài",
+            "Đếm số chữ trong bài thơ"
+          ],
+          correctIndex: 1,
+          explanation: "Bài cảm thụ hay luôn phải chỉ rõ nghệ thuật/từ ngữ đặc sắc và phân tích tác dụng gợi hình, gợi cảm."
+        },
+        {
+          question: "Trong câu 'Những chùm hoa phượng đỏ rực như những đốm lửa nhỏ thắp sáng cả góc sân trường', hình ảnh so sánh giúp ta cảm nhận điều gì?",
+          options: [
+            "Mùa đông lạnh giá",
+            "Sắc đỏ rực rỡ, tràn đầy sức sống của hoa phượng báo hiệu mùa hè",
+            "Sân trường bị cháy",
+            "Cây phượng rất cao"
+          ],
+          correctIndex: 1,
+          explanation: "So sánh hoa phượng với 'đốm lửa nhỏ thắp sáng' làm nổi bật màu đỏ tươi rực rỡ và sức sống mùa hè."
+        }
+      ]
+    },
+    {
+      id: "g5-eng-4",
+      grade: "5",
+      subject: "eng",
+      level: "advanced",
+      title: "Tiếng Anh Nâng cao: Câu hỏi đuôi, So sánh & Đọc hiểu",
+      summary: "Luyện cấu trúc nâng cao lớp 5 chuẩn bị chuyển cấp: Tag questions, Why-Because và đọc hiểu.",
+      duration: "18 phút",
+      sections: [
+        {
+          icon: "❓",
+          heading: "1. Quy tắc Câu hỏi đuôi (Tag Questions) siêu gọn",
+          text: "Câu hỏi đuôi dùng để xác nhận lại thông tin ('...phải không?'). Quy tắc trái dấu: Vế trước KHẲNG ĐỊNH → Đuôi PHỦ ĐỊNH (và ngược lại).",
+          formula: "You like English, don't you?   |   She isn't late, is she?",
+          vocab: [
+            { word: "He is a good student, isn't he?", meaning: "Cậu ấy là học sinh giỏi, phải không?" },
+            { word: "They didn't go to the zoo, did they?", meaning: "Họ đã không đi sở thú, đúng không?" },
+            { word: "Why do you like reading? Because it's interesting.", meaning: "Tại sao bạn thích đọc sách? Vì nó thú vị." }
+          ]
+        },
+        {
+          icon: "📖",
+          heading: "2. Mẹo làm bài Đọc hiểu (Reading Comprehension)",
+          bullets: [
+            "Đọc câu hỏi trước để biết cần tìm từ khóa gì (Who, Where, When, How many...).",
+            "Quay lại đoạn văn gạch chân đúng câu chứa từ khóa đó để chọn đáp án chính xác."
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con nắm chắc ngữ pháp nâng cao (câu hỏi đuôi, nối câu Why-Because) để tự tin thi chuyển cấp vào lớp 6.",
+        steps: [
+          "Luyện phản xạ nhanh: Bố nói 'She is happy', con thêm đuôi 'isn't she?'.",
+          "Cho con bấm nút Nghe để đọc trôi chảy cả câu có ngữ điệu lên giọng ở cuối."
+        ],
+        mistakes: [
+          "Dùng sai đại từ ở phần đuôi (ví dụ dùng 'isn't Lan?' thay vì 'isn't she?')."
+        ],
+        realLife: "Hỏi xác nhận với con bằng tiếng Anh: 'You finished your homework, didn't you?'"
+      },
+      quiz: [
+        {
+          question: "Lan can swim very well, ______?",
+          options: ["can Lan", "can't Lan", "can't she", "doesn't she"],
+          correctIndex: 2,
+          explanation: "Vế trước khẳng định dùng 'can', chủ ngữ 'Lan' đổi thành đại từ 'she' → đuôi là 'can't she?'."
+        },
+        {
+          question: "Your parents weren't at home yesterday, ______?",
+          options: ["were they", "weren't they", "did they", "are they"],
+          correctIndex: 0,
+          explanation: "Vế trước phủ định 'weren't', chủ ngữ số nhiều 'Your parents' → 'they' ⇒ đuôi khẳng định: 'were they?'."
+        },
+        {
+          question: "______ shouldn't children play with matches? — Because they may start a fire.",
+          options: ["What", "Where", "Why", "How"],
+          correctIndex: 2,
+          explanation: "Câu trả lời bắt đầu bằng 'Because...' (Bởi vì) nên câu hỏi phải dùng 'Why' (Tại sao)."
+        },
+        {
+          question: "Đọc đoạn ngắn: 'Minh goes to the library twice a week. He loves reading science books there.' — How often does Minh go to the library?",
+          options: ["Every day", "Once a week", "Twice a week", "Never"],
+          correctIndex: 2,
+          explanation: "Trong đoạn văn có ghi rõ: 'twice a week' (2 lần một tuần)."
+        },
+        {
+          question: "Chọn câu có nghĩa GIỐNG với: 'The weather is too cold for us to go swimming.'",
+          options: [
+            "The weather is warm enough to swim.",
+            "It is so cold that we cannot go swimming.",
+            "We love swimming in cold weather.",
+            "The water is very hot today."
+          ],
+          correctIndex: 1,
+          explanation: "'too ... to ...' (quá ... đến nỗi không thể ...) tương đương 'so ... that ... cannot ...'."
+        }
+      ]
+    },
+    {
+      id: "g5-chem-4",
+      grade: "5",
+      subject: "chem",
+      level: "advanced",
+      title: "Khoa học - Hóa Nâng cao: Tách chất & Độ tan",
+      summary: "Giải quyết các bài toán thực nghiệm: tách hỗn hợp nhiều chất, yếu tố ảnh hưởng đến độ tan.",
+      duration: "15 phút",
+      sections: [
+        {
+          icon: "🧪",
+          heading: "1. Ba yếu tố làm chất rắn tan NHANH hơn",
+          grid: [
+            { title: "1. Nhiệt độ cao", detail: "Đường tan trong nước nóng nhanh hơn nhiều so với nước lạnh." },
+            { title: "2. Khuấy đều", detail: "Khuấy giúp các phân tử nước tiếp xúc với hạt đường liên tục." },
+            { title: "3. Nghiền nhỏ", detail: "Đường cát mịn tan nhanh hơn đường phèn cục to." }
+          ]
+        },
+        {
+          icon: "🧲",
+          heading: "2. Chiến lược tách hỗn hợp gồm 3 chất",
+          workedExample: {
+            title: "Ví dụ nâng cao: Tách riêng hỗn hợp gồm Bột sắt + Muối ăn + Cát",
+            steps: [
+              "Bước 1: Dùng NAM CHÂM rà qua hỗn hợp → hút hết BỘT SẮT ra ngoài.",
+              "Bước 2: Đổ phần còn lại (muối + cát) vào NƯỚC và khuấy → Muối tan hết, Cát không tan.",
+              "Bước 3: Lọc qua giấy lọc để giữ lại CÁT trên phễu.",
+              "Bước 4: Đun nóng nước muối cho nước bay hơi hết → thu lại MUỐI ĂN."
+            ]
+          }
+        }
+      ],
+      parentGuide: {
+        goal: "Rèn tư duy giải quyết vấn đề theo quy trình nhiều bước cho con thông qua thí nghiệm giả định.",
+        steps: [
+          "Đố con làm thế nào pha một ly nước đường thật nhanh khi chỉ có cục đường phèn to.",
+          "Cho con tự vẽ sơ đồ 4 bước tách hỗn hợp (Sắt - Muối - Cát) ra giấy."
+        ],
+        mistakes: [
+          "Cho nước vào trước khi dùng nam châm (bột sắt ướt khó hút hơn và dễ bị gỉ)."
+        ],
+        realLife: "Thử hòa tan 1 thìa đường vào 2 cốc (1 cốc nước lạnh, 1 cốc nước ấm) để con tự bấm giờ so sánh."
+      },
+      quiz: [
+        {
+          question: "Cách nào sau đây làm viên đường phèn tan trong nước NHANH NHẤT?",
+          options: [
+            "Ngâm nguyên viên vào nước đá lạnh",
+            "Nghiền nhỏ viên đường, cho vào nước nóng và khuấy đều",
+            "Cho vào nước nguội rồi để yên",
+            "Đặt viên đường trên nắp cốc"
+          ],
+          correctIndex: 1,
+          explanation: "Kết hợp cả 3 yếu tố: nghiền nhỏ (tăng diện tích tiếp xúc) + nước nóng + khuấy đều sẽ giúp tan nhanh nhất."
+        },
+        {
+          question: "Để tách riêng hỗn hợp DẦU ĂN và NƯỚC (hai chất lỏng không trộn lẫn vào nhau), ta dùng cách nào?",
+          options: [
+            "Dùng nam châm",
+            "Để yên cho dầu nổi lên trên rồi dùng phễu chiết / gạn nhẹ lớp dầu ở trên",
+            "Đun sôi cho dầu đóng băng",
+            "Lọc qua rây"
+          ],
+          correctIndex: 1,
+          explanation: "Dầu ăn nhẹ hơn và không tan trong nước nên nổi thành lớp riêng ở trên, có thể chiết/gạn tách ra."
+        },
+        {
+          question: "Trong hỗn hợp gồm: mạt sắt, cát và muối ăn. Bước ĐẦU TIÊN nên làm để tách mạt sắt là:",
+          options: [
+            "Đổ nước vào hòa tan",
+            "Đưa nam châm lại gần để hút hết mạt sắt",
+            "Đun nóng hỗn hợp",
+            "Dùng giấy lọc"
+          ],
+          correctIndex: 1,
+          explanation: "Nam châm hút được sắt (từ tính) mà không hút cát hay muối, nên dùng nam châm đầu tiên khi hỗn hợp còn khô là sạch và nhanh nhất."
+        },
+        {
+          question: "Khi pha nước muối mãi mà muối không tan thêm được nữa, lắng xuống đáy cốc. Dung dịch lúc đó được gọi là:",
+          options: ["Dung dịch loãng", "Dung dịch bão hòa", "Hỗn hợp khí", "Nước tinh khiết"],
+          correctIndex: 1,
+          explanation: "Khi chất tan đã đạt giới hạn hòa tan ở nhiệt độ đó và không thể tan thêm được nữa, ta có dung dịch bão hòa."
+        },
+        {
+          question: "Khí Carbon dioxide (CO₂) trong nước ngọt có ga tan tốt hơn trong điều kiện nào?",
+          options: [
+            "Nước lạnh và áp suất cao (đóng nắp kín)",
+            "Nước sôi và mở nắp",
+            "Lắc mạnh và phơi nắng",
+            "Không tan trong nước"
+          ],
+          correctIndex: 0,
+          explanation: "Khí tan tốt hơn khi nhiệt độ thấp (nước lạnh) và áp suất cao (đóng nắp kín). Khi mở nắp và để ấm, khí ga thoát ra bọt."
+        }
+      ]
+    },
+
+    // =========================================================
+    // MỤC NÂNG CAO - LỚP 7
+    // =========================================================
+    {
+      id: "g7-math-8",
+      grade: "7",
+      subject: "math",
+      level: "advanced",
+      title: "Toán Hình Nâng cao: Đường trung trực & Chứng minh tổng hợp",
+      summary: "Làm chủ tính chất đường trung trực, cách vẽ đường phụ và chứng minh 3 điểm thẳng hàng / vuông góc.",
+      duration: "22 phút",
+      sections: [
+        {
+          icon: "📐",
+          heading: "1. Đường trung trực của đoạn thẳng AB",
+          text: "Đường thẳng d là đường trung trực của đoạn AB nếu d đi qua TRUNG ĐIỂM I của AB và VUÔNG GÓC với AB tại I.",
+          diagram: {
+            caption: "Mọi điểm M nằm trên đường trung trực d đều cách đều hai đầu mút A và B (MA = MB)",
+            svg: `<svg viewBox="0 0 300 175" width="280" xmlns="http://www.w3.org/2000/svg">
+              <line x1="40" y1="120" x2="260" y2="120" stroke="#1e293b" stroke-width="2.5"/>
+              <line x1="150" y1="18" x2="150" y2="160" stroke="#0d9488" stroke-width="2.5" stroke-dasharray="6,3"/>
+              <line x1="40" y1="120" x2="150" y2="42" stroke="#2563eb" stroke-width="2"/>
+              <line x1="260" y1="120" x2="150" y2="42" stroke="#2563eb" stroke-width="2"/>
+              <rect x="150" y="108" width="12" height="12" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+              <circle cx="150" cy="42" r="4" fill="#e11d48"/>
+              <text x="28" y="136" font-size="13" font-weight="700">A</text>
+              <text x="262" y="136" font-size="13" font-weight="700">B</text>
+              <text x="155" y="136" font-size="13" font-weight="700">I</text>
+              <text x="156" y="42" font-size="13" font-weight="800" fill="#e11d48">M (MA = MB)</text>
+              <text x="156" y="160" font-size="13" font-weight="800" fill="#0d9488">d</text>
+            </svg>`
+          },
+          formula: "M ∈ đường trung trực của AB  ⇔  MA = MB"
+        },
+        {
+          icon: "🏆",
+          heading: "2. Bí kíp chứng minh Hình học nâng cao",
+          workedExample: {
+            title: "3 hướng tư duy khi gặp bài chứng minh khó:",
+            steps: [
+              "Muốn chứng minh 2 đoạn thẳng bằng nhau (AB = CD) hoặc 2 góc bằng nhau → Ghép chúng vào 2 tam giác rồi chứng minh 2 tam giác bằng nhau.",
+              "Muốn chứng minh vuông góc (AI ⊥ BC) → Chứng minh 2 góc kề bù bằng nhau (nên mỗi góc = 90°), hoặc chứng minh tam giác chứa góc đó có tổng 2 góc nhọn = 90°.",
+              "Muốn chứng minh điểm M nằm trên trung trực của AB → Chỉ cần chứng minh MA = MB!"
+            ]
+          }
+        }
+      ],
+      parentGuide: {
+        goal: "Nâng cấp từ việc tính góc đơn giản lên kỹ năng chứng minh hình học chuẩn mực cho bé lớp 7.",
+        steps: [
+          "Khi con bí bài chứng minh, hỏi con: 'Đề bắt chứng minh 2 cạnh nào bằng nhau? Hãy tìm xem 2 cạnh đó nằm trong 2 tam giác nào!'",
+          "Luyện cho con thói quen 'đọc ngược từ kết luận lên giả thiết' (Phân tích đi lên)."
+        ],
+        mistakes: [
+          "Thấy hình vẽ trông có vẻ vuông góc thì tự cho là 90° mà không chứng minh.",
+          "Quên điều kiện 'trung điểm' khi kết luận đường trung trực (chỉ có vuông góc thôi chưa đủ)."
+        ],
+        realLife: "Gấp đôi một tờ giấy sao cho 2 mép trùng khít lên nhau — nếp gấp chính là đường trung trực!"
+      },
+      quiz: [
+        {
+          question: "Điều kiện ĐỦ để đường thẳng d là đường trung trực của đoạn thẳng AB là:",
+          options: [
+            "d đi qua trung điểm của AB",
+            "d vuông góc với AB",
+            "d đi qua trung điểm của AB VÀ vuông góc với AB",
+            "d song song với AB"
+          ],
+          correctIndex: 2,
+          explanation: "Đường trung trực phải thỏa mãn ĐỒNG THỜI 2 điều kiện: đi qua trung điểm và vuông góc với đoạn thẳng đó."
+        },
+        {
+          question: "Điểm M nằm trên đường trung trực của đoạn thẳng PQ. Biết MP = 7 cm, độ dài MQ bằng:",
+          options: ["3,5 cm", "7 cm", "14 cm", "Chưa đủ dữ kiện"],
+          correctIndex: 1,
+          explanation: "Mọi điểm nằm trên đường trung trực của đoạn thẳng đều cách đều hai đầu mút nên MQ = MP = 7 cm."
+        },
+        {
+          question: "Trong một tam giác, giao điểm của ba đường trung trực có tính chất gì đặc biệt?",
+          options: [
+            "Cách đều 3 cạnh của tam giác",
+            "Cách đều 3 đỉnh của tam giác",
+            "Luôn nằm trên một cạnh",
+            "Là trọng tâm tam giác"
+          ],
+          correctIndex: 1,
+          explanation: "Giao điểm 3 đường trung trực (O) thỏa mãn OA = OB = OC nên cách đều 3 đỉnh (tâm đường tròn ngoại tiếp)."
+        },
+        {
+          question: "Cho ΔABC cân tại A (AB = AC). Gọi M là trung điểm của BC. Kết luận nào sau đây SAI?",
+          options: [
+            "ΔABM = ΔACM (c.c.c)",
+            "AM vuông góc với BC",
+            "AM là tia phân giác của góc A",
+            "AB = BC"
+          ],
+          correctIndex: 3,
+          explanation: "ΔABC chỉ cân tại A (AB = AC) chứ chưa chắc đều nên không thể kết luận AB = BC."
+        },
+        {
+          question: "Để chứng minh hai góc B̂ và Ĉ bằng nhau trong một bài hình tổng hợp, cách thường dùng nhất là:",
+          options: [
+            "Lấy thước đo góc trên giấy",
+            "Chứng minh chúng là hai góc tương ứng của hai tam giác bằng nhau",
+            "Đoán theo hình vẽ",
+            "Cộng lại chia đôi"
+          ],
+          correctIndex: 1,
+          explanation: "Chứng minh hai tam giác chứa hai góc đó bằng nhau rồi suy ra 2 góc tương ứng bằng nhau là phương pháp chuẩn xác nhất."
+        }
+      ]
+    },
+    {
+      id: "g7-van-4",
+      grade: "7",
+      subject: "van",
+      level: "advanced",
+      title: "Ngữ Văn Nâng cao: Phân tích thơ & Lập luận phản biện",
+      summary: "Kỹ năng phân tích chiều sâu ngôn từ thơ và viết đoạn phản đề sắc sảo trong văn nghị luận.",
+      duration: "18 phút",
+      sections: [
+        {
+          icon: "🎭",
+          heading: "1. Kỹ năng 'Phản đề' trong văn Nghị luận (Ghi điểm 9-10)",
+          text: "Bài nghị luận bình thường chỉ nói một chiều ('việc A rất tốt'). Bài nâng cao biết đặt câu hỏi ngược lại để lập luận chặt chẽ hơn:",
+          bullets: [
+            "Phê phán biểu hiện trái ngược: 'Bên cạnh những người chăm chỉ tự học, vẫn còn một số bạn ỷ lại...'",
+            "Mở rộng góc nhìn: 'Tuy nhiên, tự học không có nghĩa là tách biệt hoàn toàn với thầy cô và bạn bè, mà cần biết hỏi khi gặp khó.'"
+          ]
+        },
+        {
+          icon: "📜",
+          heading: "2. Khai thác 'Nhãn tự' (từ đắt) trong thơ",
+          tip: "Trong thơ ca, mỗi câu thường có 1-2 'từ đắt' (động từ mạnh hoặc tính từ gợi cảm). Khi phân tích thơ, hãy tách riêng từ đó ra để giải mã tầng nghĩa ẩn dụ!"
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con thoát khỏi lối viết văn 'an toàn nhưng nhạt' bằng cách biết nhìn vấn đề từ hai phía.",
+        steps: [
+          "Khi con nêu ý kiến 'Internet rất có ích', hỏi thử con: 'Vậy mặt trái của nó là gì? Làm sao dùng cho đúng?' — câu trả lời của con chính là đoạn phản đề!",
+          "Tập cho con thói quen dùng từ nối chuyển ý khéo léo: 'Tuy nhiên...', 'Ngược lại...', 'Nói như vậy không có nghĩa là...'."
+        ],
+        mistakes: [
+          "Viết phản đề quá dài khiến bài văn bị lạc sang hướng ngược lại với quan điểm ban đầu."
+        ],
+        realLife: "Tranh luận vui 3 phút về một quy định trong nhà (ví dụ: giờ đi ngủ hoặc thời gian xem TV) theo cấu trúc: Ý kiến + Lí lẽ + Phản đề."
+      },
+      quiz: [
+        {
+          question: "Trong bài văn nghị luận, đoạn 'phản đề' (nêu mặt trái hoặc phê phán biểu hiện sai lệch) có tác dụng gì?",
+          options: [
+            "Làm bài văn dài ra cho đủ trang",
+            "Giúp lập luận toàn diện, sâu sắc và thuyết phục hơn",
+            "Thay thế hoàn toàn cho mở bài",
+            "Làm người đọc quên ý kiến chính"
+          ],
+          correctIndex: 1,
+          explanation: "Phản đề cho thấy người viết có tư duy đa chiều, khách quan và bảo vệ luận điểm vững chắc hơn."
+        },
+        {
+          question: "Trong hai câu thơ 'Tiếng suối trong như tiếng hát xa / Trăng lồng cổ thụ, bóng lồng hoa' (Hồ Chí Minh), từ 'lồng' được lặp lại có tác dụng gì?",
+          options: [
+            "Chỉ cái lồng chim",
+            "Diễn tả ánh trăng, cành cây và hoa đan xen, quấn quýt hài hòa tạo nên bức tranh đêm trăng tuyệt đẹp",
+            "Thể hiện sự chật chội",
+            "Gợi âm thanh ồn ào"
+          ],
+          correctIndex: 1,
+          explanation: "Điệp từ 'lồng' (lồng vào nhau) tạo cảm giác tầng tầng lớp lớp ánh trăng và thiên nhiên hòa quyện ấm áp."
+        },
+        {
+          question: "Câu nào sau đây thể hiện cách lập luận mở rộng (tránh cực đoan) cho đề tài 'Tinh thần tự học'?",
+          options: [
+            "Học sinh không cần đến trường, chỉ cần tự học ở nhà.",
+            "Tự học là rất quan trọng, tuy nhiên kết hợp tự học với sự hướng dẫn của thầy cô sẽ mang lại hiệu quả cao nhất.",
+            "Ai không tự học đều là người lười.",
+            "Tự học chỉ dành cho môn Toán."
+          ],
+          correctIndex: 1,
+          explanation: "Lập luận hài hòa giữa tự học và tiếp thu hướng dẫn từ thầy cô thể hiện tư duy sâu sắc, thuyết phục."
+        },
+        {
+          question: "Biện pháp tu từ Nói giảm nói tránh (ví dụ: dùng 'bác ấy đã đi xa' thay cho 'chết') nhằm mục đích gì?",
+          options: [
+            "Gây cười cho người đọc",
+            "Tránh gây cảm giác quá đau buồn, nặng nề hoặc thiếu lịch sự",
+            "Phóng đại sự việc lên nhiều lần",
+            "So sánh hai sự vật"
+          ],
+          correctIndex: 1,
+          explanation: "Nói giảm nói tránh giúp diễn đạt tế nhị, giảm bớt nỗi đau thương hoặc giữ phép lịch sự."
+        },
+        {
+          question: "Khi phân tích một đoạn thơ, thứ tự nào giúp bài viết mạch lạc nhất?",
+          options: [
+            "Chép lại nguyên bài thơ → Kể tên tác giả → Kết thúc",
+            "Nêu khái quát nội dung → Phân tích từ ngữ/biện pháp nghệ thuật tiêu biểu → Khái quát cảm xúc, thông điệp",
+            "Chỉ nêu cảm xúc chung chung mà không trích thơ",
+            "Đếm số câu thơ lục bát"
+          ],
+          correctIndex: 1,
+          explanation: "Bám sát từ ngữ/nghệ thuật trong câu thơ rồi nâng lên ý nghĩa cảm xúc là cách phân tích chuẩn mực."
+        }
+      ]
+    },
+    {
+      id: "g7-eng-4",
+      grade: "7",
+      subject: "eng",
+      level: "advanced",
+      title: "Tiếng Anh Nâng cao: Mệnh đề quan hệ & Câu điều kiện",
+      summary: "Làm chủ Relative Clauses (Who/Which/That) và Conditional Sentences Type 1 & Type 2.",
+      duration: "20 phút",
+      sections: [
+        {
+          icon: "🔗",
+          heading: "1. Mệnh đề quan hệ (Relative Clauses)",
+          grid: [
+            { title: "WHO", detail: "Thay thế cho NGƯỜI (The girl who is wearing a blue dress is my sister.)" },
+            { title: "WHICH", detail: "Thay thế cho VẬT / SỰ VIỆC (The book which I bought yesterday is great.)" },
+            { title: "THAT", detail: "Có thể thay cho cả WHO và WHICH trong mệnh đề xác định." }
+          ]
+        },
+        {
+          icon: "🌦️",
+          heading: "2. Câu điều kiện loại 1 vs Loại 2",
+          formula: "Loại 1 (Có thể xảy ra): If + S + V(hiện tại), S + will + V   |   Loại 2 (Không có thật ở hiện tại): If + S + V2/were, S + would + V",
+          vocab: [
+            { word: "If it rains tomorrow, we will stay at home.", meaning: "Nếu ngày mai trời mưa, chúng ta sẽ ở nhà. (Loại 1)" },
+            { word: "If I were a bird, I would fly around the world.", meaning: "Nếu tôi là một chú chim, tôi sẽ bay vòng quanh thế giới. (Loại 2 - giả định)" },
+            { word: "The teacher who teaches us Math is very kind.", meaning: "Cô giáo người mà dạy chúng tôi môn Toán rất tốt bụng." }
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con ghép được 2 câu đơn thành 1 câu phức nâng cao bằng Who/Which và phân biệt giả định thực tế vs tưởng tượng.",
+        steps: [
+          "Đố con dịch: 'Nếu con có 10 tỷ ngay bây giờ...' (không có thật ở hiện tại → dùng Loại 2: If I had..., I would...).",
+          "Lưu ý đặc biệt ở Loại 2: Động từ 'to be' luôn dùng 'were' cho mọi ngôi (If I were you...)."
+        ],
+        mistakes: [
+          "Dùng thừa đại từ sau who/which (sai: 'The book which I bought IT yesterday').",
+          "Nhầm 'will' vào ngay sau 'If' trong câu điều kiện loại 1."
+        ],
+        realLife: "Chơi trò giả định: 'If you had a superpower, what would you do?'"
+      },
+      quiz: [
+        {
+          question: "The boy ______ won the first prize is my classmate.",
+          options: ["which", "who", "whom", "where"],
+          correctIndex: 1,
+          explanation: "'The boy' là danh từ chỉ người đóng vai trò chủ ngữ của động từ 'won', nên dùng 'who'."
+        },
+        {
+          question: "This is the laptop ______ my father gave me on my birthday.",
+          options: ["who", "which", "whose", "where"],
+          correctIndex: 1,
+          explanation: "'The laptop' là danh từ chỉ vật nên dùng đại từ quan hệ 'which' (hoặc 'that')."
+        },
+        {
+          question: "If she ______ harder, she will pass the final exam easily.",
+          options: ["study", "studies", "studied", "will study"],
+          correctIndex: 1,
+          explanation: "Câu điều kiện loại 1: mệnh đề 'If' chia ở Hiện tại đơn; chủ ngữ 'she' nên 'study' chia thành 'studies'."
+        },
+        {
+          question: "If I ______ you, I would spend more time practicing Geometry.",
+          options: ["am", "was", "were", "will be"],
+          correctIndex: 2,
+          explanation: "Câu điều kiện loại 2 (giả định 'Nếu tôi là bạn' — không có thật) dùng 'were' cho mọi ngôi."
+        },
+        {
+          question: "Chọn câu viết ĐÚNG khi nối hai câu: 'I read a story. It was very funny.'",
+          options: [
+            "I read a story who was very funny.",
+            "I read a story which it was very funny.",
+            "I read a story which was very funny.",
+            "I read a story where was very funny."
+          ],
+          correctIndex: 2,
+          explanation: "Thay 'It' bằng 'which' (và bỏ 'it' đi, không lặp lại) → 'I read a story which was very funny.'"
+        }
+      ]
+    },
+    {
+      id: "g7-chem-4",
+      grade: "7",
+      subject: "chem",
+      level: "advanced",
+      title: "Hóa học Nâng cao (KHTN 7): Phần trăm nguyên tố (%m) & Lập CTHH",
+      summary: "Tính thành phần phần trăm khối lượng các nguyên tố trong hợp chất và tìm công thức khi biết %.",
+      duration: "20 phút",
+      sections: [
+        {
+          icon: "⚖️",
+          heading: "1. Tính phần trăm khối lượng (%m) một nguyên tố trong hợp chất",
+          text: "Biết công thức hóa học của hợp chất (ví dụ AₓBᵧ), ta tính % khối lượng nguyên tố A theo 2 bước:",
+          formula: "%m(A) = (Khối lượng của A trong 1 phân tử / Khối lượng phân tử hợp chất) × 100%",
+          workedExample: {
+            title: "Ví dụ: Tính % khối lượng của Carbon (C) và Oxygen (O) trong khí CO₂ (C = 12, O = 16)",
+            steps: [
+              "Bước 1: Tính khối lượng phân tử CO₂ = 12 + (2 × 16) = 44 amu.",
+              "Bước 2: %m(C) = (12 : 44) × 100% ≈ 27,27%.",
+              "Bước 3: %m(O) = 100% - 27,27% = 72,73%."
+            ]
+          }
+        },
+        {
+          icon: "🔎",
+          heading: "2. Bài toán ngược: Tìm công thức hóa học khi biết % khối lượng",
+          bullets: [
+            "Bước 1: Tính khối lượng của từng nguyên tố trong 1 phân tử = (KLPT × %m) : 100%.",
+            "Bước 2: Lấy khối lượng đó chia cho nguyên tử khối (C=12, H=1, O=16, N=14...) để ra số nguyên tử!"
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Kết nối kiến thức Toán phần trăm (Lớp 5-6) với Hóa học Lớp 7 để con giải được các bài toán định lượng đầu tiên.",
+        steps: [
+          "Nhắc con nhớ 4 nguyên tử khối hay gặp nhất: H = 1, C = 12, N = 14, O = 16 (và S = 32, Fe = 56, Ca = 40).",
+          "Kiểm tra kết quả bằng cách cộng tổng % của tất cả nguyên tố lại — nếu đúng bằng 100% là tính chuẩn!"
+        ],
+        mistakes: [
+          "Quên nhân với chỉ số nguyên tử (ví dụ trong CO₂ có 2 nguyên tử O nên khối lượng của O là 2 × 16 = 32, chứ không phải 16)."
+        ],
+        realLife: "Tính xem trong phân đạm Ure CO(NH₂)₂ (KLPT = 60) có bao nhiêu % nguyên tố Nitơ (N) giúp cây xanh lá."
+      },
+      quiz: [
+        {
+          question: "Trong phân tử Nước (H₂O, biết H = 1, O = 16), phần trăm khối lượng của nguyên tố Oxygen (O) xấp xỉ là:",
+          options: ["11,1%", "50%", "88,9%", "16%"],
+          correctIndex: 2,
+          explanation: "KLPT(H₂O) = 2×1 + 16 = 18. %m(O) = (16 : 18) × 100% ≈ 88,9%."
+        },
+        {
+          question: "Biết Fe = 56, O = 16. Phần trăm khối lượng của Sắt (Fe) trong quặng sắt Fe₂O₃ (KLPT = 160) là:",
+          options: ["35%", "56%", "70%", "30%"],
+          correctIndex: 2,
+          explanation: "Trong Fe₂O₃ có 2 nguyên tử Fe ⇒ khối lượng Fe = 2 × 56 = 112. %m(Fe) = (112 : 160) × 100% = 70%."
+        },
+        {
+          question: "Hợp chất khí X tạo bởi Carbon (C = 12) và Hydrogen (H = 1) có khối lượng phân tử là 16 amu, trong đó C chiếm 75% khối lượng. Công thức hóa học của X (khí Metan) là:",
+          options: ["CH₂", "CH₃", "CH₄", "C₂H₄"],
+          correctIndex: 2,
+          explanation: "Khối lượng C = 16 × 75% = 12 (⇒ 1 nguyên tử C). Khối lượng H = 16 - 12 = 4 (⇒ 4 nguyên tử H). Vậy là CH₄."
+        },
+        {
+          question: "Trong hai phân đạm NH₄NO₃ (KLPT = 80) và CO(NH₂)₂ (KLPT = 60) với N = 14, chất nào có hàm lượng % Nitơ cao hơn?",
+          options: [
+            "NH₄NO₃ (35%)",
+            "CO(NH₂)₂ (~46,7%)",
+            "Hai chất bằng nhau",
+            "Không tính được"
+          ],
+          correctIndex: 1,
+          explanation: "Cả hai đều có 2 nguyên tử N (khối lượng N = 28). NH₄NO₃: 28/80 = 35%; CO(NH₂)₂: 28/60 ≈ 46,7% (cao hơn)."
+        },
+        {
+          question: "Oxide của một kim loại R hóa trị III có công thức R₂O₃ và khối lượng phân tử là 102 amu (biết O = 16). Kim loại R là:",
+          options: ["Fe (56)", "Al (27)", "Cu (64)", "Mg (24)"],
+          correctIndex: 1,
+          explanation: "Ta có 2·R + 3·16 = 102 ⇒ 2·R = 102 - 48 = 54 ⇒ R = 27 (Nhôm - Al)."
+        }
+      ]
     }
   ]
 };

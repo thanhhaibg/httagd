@@ -2,12 +2,20 @@
   "use strict";
 
   const STORAGE_KEY = "htta_learning_progress_v1";
+  const PROFILES_KEY = "htta_profiles_v1";
+  const DEFAULT_PROFILES = [
+    { id: "em-5", name: "Em Lớp 5", grade: "5", avatar: "🌸", isDefault: true },
+    { id: "chi-7", name: "Chị Lớp 7", grade: "7", avatar: "🚀", isDefault: true }
+  ];
   const { subjects, gradeInfo, lessons } = window.CURRICULUM;
 
   const state = {
+    profiles: loadProfiles(),
+    activeProfileId: "em-5",
     grade: "5",
     subject: "all",
     statusFilter: "all",
+    levelFilter: "all",
     search: "",
     activeLessonId: null,
     activeTab: "learn",
@@ -16,7 +24,8 @@
     quizAnswered: false,
     quizStartTime: null,
     quizTimerId: null,
-    reportGrade: "all",
+    reportProfileId: "all",
+    selectedAvatar: "🦊",
     progress: loadProgress()
   };
 
@@ -26,15 +35,23 @@
     lessonView: document.getElementById("lesson-view"),
     reportView: document.getElementById("report-view"),
     btnHome: document.getElementById("btn-home"),
-    btnGrade5: document.getElementById("btn-grade-5"),
-    btnGrade7: document.getElementById("btn-grade-7"),
+    profileSwitcher: document.getElementById("profile-switcher"),
+    btnAddProfile: document.getElementById("btn-add-profile"),
+    profileModal: document.getElementById("profile-modal"),
+    profileForm: document.getElementById("profile-form"),
+    profileNameInput: document.getElementById("profile-name-input"),
+    profileGradeSelect: document.getElementById("profile-grade-select"),
+    btnCloseProfileModal: document.getElementById("btn-close-profile-modal"),
+    btnCancelProfile: document.getElementById("btn-cancel-profile"),
+    avatarBtns: document.querySelectorAll(".avatar-opt"),
     btnOpenReport: document.getElementById("btn-open-report"),
     btnReportBack: document.getElementById("btn-report-back"),
     btnClearHistory: document.getElementById("btn-clear-history"),
     reportStatsGrid: document.getElementById("report-stats-grid"),
     reportLessonsTable: document.getElementById("report-lessons-table"),
     reportHistoryList: document.getElementById("report-history-list"),
-    reportFilterBtns: document.querySelectorAll("[data-report-grade]"),
+    reportProfileFilters: document.getElementById("report-profile-filters"),
+    reportProfilesManager: document.getElementById("report-profiles-manager"),
     heroBadge: document.getElementById("hero-badge"),
     heroTitle: document.getElementById("hero-title"),
     heroDesc: document.getElementById("hero-desc"),
@@ -44,6 +61,7 @@
     progressStars: document.getElementById("progress-stars"),
     subjectPills: document.getElementById("subject-pills"),
     statusFilterBtns: document.querySelectorAll("[data-status]"),
+    levelFilterBtns: document.querySelectorAll("[data-level]"),
     btnRandomQuiz: document.getElementById("btn-random-quiz"),
     allDoneBanner: document.getElementById("all-done-banner"),
     searchInput: document.getElementById("search-input"),
@@ -61,6 +79,47 @@
     tabBtns: document.querySelectorAll(".tab-btn"),
     tabPanels: document.querySelectorAll(".tab-panel")
   };
+
+  function loadProfiles() {
+    try {
+      const raw = localStorage.getItem(PROFILES_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+      }
+    } catch {
+      // ignore
+    }
+    return DEFAULT_PROFILES.map((p) => ({ ...p }));
+  }
+
+  function saveProfiles() {
+    try {
+      localStorage.setItem(PROFILES_KEY, JSON.stringify(state.profiles));
+    } catch {
+      // ignore
+    }
+  }
+
+  function getActiveProfile() {
+    return state.profiles.find((p) => p.id === state.activeProfileId) || state.profiles[0];
+  }
+
+  function getCompletionKey(profileId, lessonId) {
+    return profileId === "em-5" || profileId === "chi-7"
+      ? lessonId
+      : `${profileId}::${lessonId}`;
+  }
+
+  function getLessonRecord(profileId, lessonId) {
+    const key = getCompletionKey(profileId, lessonId);
+    return state.progress.completed[key];
+  }
+
+  function getHistoryProfileId(item) {
+    if (item.profileId) return item.profileId;
+    return item.grade === "7" ? "chi-7" : "em-5";
+  }
 
   // ===== Storage & Format Helpers =====
   function loadProgress() {
@@ -652,19 +711,93 @@
     window.speechSynthesis.speak(utterance);
   }
 
-  // ===== Grade & Home Rendering =====
-  function setGrade(grade) {
-    state.grade = grade;
+  // ===== Profile & Grade Rendering =====
+  function renderProfileSwitcher() {
+    el.profileSwitcher.innerHTML = state.profiles
+      .map(
+        (p) => `
+        <button
+          type="button"
+          class="grade-btn ${state.activeProfileId === p.id ? "active" : ""}"
+          data-profile-id="${escapeHtml(p.id)}"
+          title="Chương trình Lớp ${escapeHtml(p.grade)}"
+        >
+          <span class="grade-avatar">${escapeHtml(p.avatar)}</span>
+          <span>${escapeHtml(p.name)}</span>
+        </button>
+      `
+      )
+      .join("");
+
+    el.profileSwitcher.querySelectorAll(".grade-btn").forEach((btn) => {
+      btn.addEventListener("click", () => selectProfile(btn.dataset.profileId));
+    });
+  }
+
+  function selectProfile(profileId) {
+    const profile = state.profiles.find((p) => p.id === profileId) || state.profiles[0];
+    if (!profile) return;
+
+    state.activeProfileId = profile.id;
+    state.grade = profile.grade;
     state.subject = "all";
     state.statusFilter = "all";
+    state.levelFilter = "all";
     state.search = "";
     el.searchInput.value = "";
 
-    document.body.classList.toggle("grade-7", grade === "7");
-    el.btnGrade5.classList.toggle("active", grade === "5");
-    el.btnGrade7.classList.toggle("active", grade === "7");
-
+    document.body.classList.toggle("grade-7", profile.grade === "7");
+    renderProfileSwitcher();
     showHomeView();
+  }
+
+  function openProfileModal() {
+    el.profileNameInput.value = "";
+    el.profileGradeSelect.value = state.grade;
+    state.selectedAvatar = "🦊";
+    el.avatarBtns.forEach((b) => {
+      b.classList.toggle("active", b.dataset.avatar === state.selectedAvatar);
+    });
+    el.profileModal.classList.remove("hidden");
+    el.profileNameInput.focus();
+  }
+
+  function closeProfileModal() {
+    el.profileModal.classList.add("hidden");
+  }
+
+  function createProfile(name, grade, avatar) {
+    const cleanName = name.trim();
+    if (!cleanName) return;
+    const newProfile = {
+      id: `p-${Date.now()}`,
+      name: cleanName,
+      grade: grade === "7" ? "7" : "5",
+      avatar: avatar || "🦊",
+      isDefault: false
+    };
+    state.profiles.push(newProfile);
+    saveProfiles();
+    closeProfileModal();
+    selectProfile(newProfile.id);
+  }
+
+  function deleteProfile(profileId) {
+    const profile = state.profiles.find((p) => p.id === profileId);
+    if (!profile || profile.isDefault) return;
+    if (!confirm(`Xóa hồ sơ "${profile.name}"? Tiến độ riêng của hồ sơ này trên thiết bị sẽ bị ẩn.`)) {
+      return;
+    }
+    state.profiles = state.profiles.filter((p) => p.id !== profileId);
+    saveProfiles();
+    if (state.activeProfileId === profileId) {
+      selectProfile(state.profiles[0].id);
+    }
+    if (state.reportProfileId === profileId) {
+      state.reportProfileId = "all";
+    }
+    renderProfileSwitcher();
+    renderReport();
   }
 
   function stopQuizTimer() {
@@ -693,6 +826,7 @@
     el.lessonView.classList.add("hidden");
     el.reportView.classList.add("hidden");
     el.homeView.classList.remove("hidden");
+    renderProfileSwitcher();
     renderHeroAndProgress();
     renderSubjectPills();
     renderLessonsGrid();
@@ -700,9 +834,12 @@
   }
 
   function renderHeroAndProgress() {
+    const profile = getActiveProfile();
     const info = gradeInfo[state.grade];
-    el.heroBadge.textContent = info.badge;
-    el.heroTitle.textContent = info.title;
+    el.heroBadge.textContent = `${profile.avatar} ${profile.name} • Chương trình Lớp ${state.grade}`;
+    el.heroTitle.textContent = profile.isDefault
+      ? info.title
+      : `Góc học tập của ${profile.name} (Lớp ${state.grade})`;
     el.heroDesc.textContent = info.desc;
 
     const gradeLessons = lessons.filter((l) => l.grade === state.grade);
@@ -711,7 +848,7 @@
     let totalStars = 0;
 
     gradeLessons.forEach((l) => {
-      const record = state.progress.completed[l.id];
+      const record = getLessonRecord(state.activeProfileId, l.id);
       if (record && record.done) {
         doneCount += 1;
         totalStars += record.bestScore * 10;
@@ -756,17 +893,23 @@
     const gradeLessons = lessons.filter((l) => l.grade === state.grade);
     const allDone =
       gradeLessons.length > 0 &&
-      gradeLessons.every((l) => state.progress.completed[l.id]?.done);
+      gradeLessons.every((l) => getLessonRecord(state.activeProfileId, l.id)?.done);
     el.allDoneBanner.classList.toggle("hidden", !allDone);
 
     el.statusFilterBtns.forEach((btn) => {
       btn.classList.toggle("active", btn.dataset.status === state.statusFilter);
     });
 
+    el.levelFilterBtns.forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.level === state.levelFilter);
+    });
+
     const keyword = state.search.trim().toLowerCase();
     const filtered = gradeLessons.filter((lesson) => {
       if (state.subject !== "all" && lesson.subject !== state.subject) return false;
-      const isDone = Boolean(state.progress.completed[lesson.id]?.done);
+      const lessonLevel = lesson.level === "advanced" ? "advanced" : "basic";
+      if (state.levelFilter !== "all" && lessonLevel !== state.levelFilter) return false;
+      const isDone = Boolean(getLessonRecord(state.activeProfileId, lesson.id)?.done);
       if (state.statusFilter === "todo" && isDone) return false;
       if (state.statusFilter === "done" && !isDone) return false;
       if (keyword) {
@@ -786,8 +929,12 @@
     el.lessonsGrid.innerHTML = filtered
       .map((lesson) => {
         const sub = getSubjectMeta(lesson.subject);
-        const record = state.progress.completed[lesson.id];
+        const isAdvanced = lesson.level === "advanced";
+        const record = getLessonRecord(state.activeProfileId, lesson.id);
         const isDone = record && record.done;
+        const levelBadgeHtml = isAdvanced
+          ? `<span class="level-badge advanced">🔥 Nâng cao</span>`
+          : `<span class="level-badge">🌱 Cơ bản</span>`;
         const statusHtml = isDone
           ? `<span class="status-badge done">✓ Đạt ${record.bestScore}/${lesson.quiz.length}</span>`
           : `<span class="status-badge">⏱ ${escapeHtml(lesson.duration)}</span>`;
@@ -796,9 +943,12 @@
           : `<span>📖 Bài học • ✏️ ${lesson.quiz.length} câu hỏi</span>`;
 
         return `
-          <article class="lesson-card ${isDone ? "is-done" : ""}" data-id="${lesson.id}" tabindex="0" role="button">
+          <article class="lesson-card ${isDone ? "is-done" : ""} ${isAdvanced ? "is-advanced" : ""}" data-id="${lesson.id}" tabindex="0" role="button">
             <div class="lesson-card-top">
-              <span class="subject-tag ${lesson.subject}">${sub.icon} ${escapeHtml(sub.name)}</span>
+              <div style="display:flex; gap:6px; flex-wrap:wrap; align-items:center;">
+                <span class="subject-tag ${lesson.subject}">${sub.icon} ${escapeHtml(sub.name)}</span>
+                ${levelBadgeHtml}
+              </div>
               ${statusHtml}
             </div>
             <h3>${escapeHtml(lesson.title)}</h3>
@@ -834,9 +984,13 @@
   }
 
   function startRandomQuiz() {
-    const poolLessons = lessons.filter(
-      (l) => l.grade === state.grade && (state.subject === "all" || l.subject === state.subject)
-    );
+    const poolLessons = lessons.filter((l) => {
+      if (l.grade !== state.grade) return false;
+      if (state.subject !== "all" && l.subject !== state.subject) return false;
+      const lessonLevel = l.level === "advanced" ? "advanced" : "basic";
+      if (state.levelFilter !== "all" && lessonLevel !== state.levelFilter) return false;
+      return true;
+    });
     const allQuestions = [];
     poolLessons.forEach((l) => {
       l.quiz.forEach((q) => {
@@ -1334,14 +1488,16 @@
     state.quizStartTime = null;
 
     const nowIso = new Date().toISOString();
+    const activeProfile = getActiveProfile();
     let attempts = 1;
     if (!lesson.isRandom) {
-      const prev = state.progress.completed[lesson.id];
+      const compKey = getCompletionKey(activeProfile.id, lesson.id);
+      const prev = state.progress.completed[compKey];
       const bestScore = prev ? Math.max(prev.bestScore, score) : score;
       attempts = prev && prev.attempts ? prev.attempts + 1 : 1;
       const totalTimeSec = (prev && prev.totalTimeSec ? prev.totalTimeSec : 0) + durationSec;
 
-      state.progress.completed[lesson.id] = {
+      state.progress.completed[compKey] = {
         done: true,
         bestScore,
         lastScore: score,
@@ -1354,6 +1510,8 @@
 
     state.progress.history.unshift({
       lessonId: lesson.id,
+      profileId: activeProfile.id,
+      profileName: activeProfile.name,
       grade: lesson.grade,
       subject: lesson.subject,
       title: lesson.title,
@@ -1415,22 +1573,76 @@
   }
 
   function renderReport() {
-    const filterGrade = state.reportGrade;
-    el.reportFilterBtns.forEach((btn) => {
-      btn.classList.toggle("active", btn.dataset.reportGrade === filterGrade);
+    const filterProfileId = state.reportProfileId;
+    const selectedProfile = state.profiles.find((p) => p.id === filterProfileId);
+
+    // Render nút lọc theo người học
+    el.reportProfileFilters.innerHTML = `
+      <button type="button" class="pill-btn ${filterProfileId === "all" ? "active" : ""}" data-report-profile="all">
+        👨‍👩‍👧‍👦 Tất cả người học
+      </button>
+      ${state.profiles
+        .map(
+          (p) => `
+          <button type="button" class="pill-btn ${filterProfileId === p.id ? "active" : ""}" data-report-profile="${escapeHtml(p.id)}">
+            ${escapeHtml(p.avatar)} ${escapeHtml(p.name)}
+          </button>
+        `
+        )
+        .join("")}
+    `;
+
+    el.reportProfileFilters.querySelectorAll("[data-report-profile]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.reportProfileId = btn.dataset.reportProfile;
+        renderReport();
+      });
     });
 
-    const filteredLessons = lessons.filter(
-      (l) => filterGrade === "all" || l.grade === filterGrade
-    );
+    // Render danh sách quản lý hồ sơ
+    el.reportProfilesManager.innerHTML = state.profiles
+      .map(
+        (p) => `
+        <div class="profile-manage-card">
+          <div class="profile-manage-info">
+            <span class="profile-manage-avatar">${escapeHtml(p.avatar)}</span>
+            <div>
+              <strong>${escapeHtml(p.name)}</strong>
+              <div class="profile-manage-sub">Chương trình Lớp ${escapeHtml(p.grade)}${p.isDefault ? " • Mặc định" : ""}</div>
+            </div>
+          </div>
+          ${
+            p.isDefault
+              ? `<span class="status-badge">Mặc định</span>`
+              : `<button type="button" class="btn-delete-profile" data-delete-profile="${escapeHtml(p.id)}">Xóa</button>`
+          }
+        </div>
+      `
+      )
+      .join("");
+
+    el.reportProfilesManager.querySelectorAll("[data-delete-profile]").forEach((btn) => {
+      btn.addEventListener("click", () => deleteProfile(btn.dataset.deleteProfile));
+    });
+
+    const filteredLessons = selectedProfile
+      ? lessons.filter((l) => l.grade === selectedProfile.grade)
+      : lessons;
+
     const filteredHistory = state.progress.history.filter(
-      (h) => filterGrade === "all" || h.grade === filterGrade
+      (h) => filterProfileId === "all" || getHistoryProfileId(h) === filterProfileId
     );
 
-    const doneLessons = filteredLessons.filter((l) => {
-      const rec = state.progress.completed[l.id];
-      return rec && rec.done;
-    });
+    const isLessonDoneInScope = (lesson) => {
+      if (selectedProfile) {
+        return Boolean(getLessonRecord(selectedProfile.id, lesson.id)?.done);
+      }
+      return state.profiles
+        .filter((p) => p.grade === lesson.grade)
+        .some((p) => Boolean(getLessonRecord(p.id, lesson.id)?.done));
+    };
+
+    const doneLessons = filteredLessons.filter(isLessonDoneInScope);
 
     const totalAttempts = filteredHistory.length;
     const totalTimeSec = filteredHistory.reduce((sum, h) => sum + (h.durationSec || 0), 0);
@@ -1463,14 +1675,20 @@
     `;
 
     // Bảng thống kê theo từng bài học
+    const targetProfilesForTable = selectedProfile ? [selectedProfile] : state.profiles;
     const rowsHtml = filteredLessons
       .map((l) => {
-        const rec = state.progress.completed[l.id];
         const sub = getSubjectMeta(l.subject);
-        if (!rec || !rec.done) {
+        const levelText = l.level === "advanced" ? "🔥 Nâng cao" : "🌱 Cơ bản";
+        const matchingRecords = targetProfilesForTable
+          .filter((p) => p.grade === l.grade)
+          .map((p) => ({ profile: p, rec: getLessonRecord(p.id, l.id) }))
+          .filter((x) => x.rec && x.rec.done);
+
+        if (matchingRecords.length === 0) {
           return `
             <tr>
-              <td><strong>${escapeHtml(l.title)}</strong></td>
+              <td><strong>${escapeHtml(l.title)}</strong><div style="font-size:0.78rem; color:var(--text-muted);">${levelText}</div></td>
               <td>Lớp ${l.grade} • ${sub.icon} ${escapeHtml(sub.name)}</td>
               <td>0 lần</td>
               <td><span style="color: var(--text-muted);">Chưa làm</span></td>
@@ -1479,14 +1697,21 @@
             </tr>
           `;
         }
+
+        const totalAtt = matchingRecords.reduce((s, x) => s + (x.rec.attempts || 1), 0);
+        const bestScore = Math.max(...matchingRecords.map((x) => x.rec.bestScore || 0));
+        const latestRec = matchingRecords.sort((a, b) =>
+          String(b.rec.lastPlayedAt || "").localeCompare(String(a.rec.lastPlayedAt || ""))
+        )[0];
+
         return `
           <tr>
-            <td><strong>${escapeHtml(l.title)}</strong></td>
+            <td><strong>${escapeHtml(l.title)}</strong><div style="font-size:0.78rem; color:var(--text-muted);">${levelText}</div></td>
             <td>Lớp ${l.grade} • ${sub.icon} ${escapeHtml(sub.name)}</td>
-            <td><strong>${rec.attempts || 1} lần</strong></td>
-            <td>Cao nhất: <strong>${rec.bestScore}/${l.quiz.length}</strong> (Gần nhất: ${rec.lastScore ?? rec.bestScore}/${l.quiz.length})</td>
-            <td>${formatDuration(rec.lastTimeSec || 0)}</td>
-            <td>${formatDateTime(rec.lastPlayedAt)}</td>
+            <td><strong>${totalAtt} lần</strong></td>
+            <td>Cao nhất: <strong>${bestScore}/${l.quiz.length}</strong> (Gần nhất: ${latestRec.rec.lastScore ?? latestRec.rec.bestScore}/${l.quiz.length})</td>
+            <td>${formatDuration(latestRec.rec.lastTimeSec || 0)}</td>
+            <td>${formatDateTime(latestRec.rec.lastPlayedAt)}</td>
           </tr>
         `;
       })
@@ -1511,7 +1736,7 @@
     // Danh sách lịch sử chi tiết
     if (filteredHistory.length === 0) {
       el.reportHistoryList.innerHTML = `
-        <p style="color: var(--text-muted);">Chưa có lượt làm bài nào được ghi nhận ở mục này. Khi các con làm xong bài trắc nghiệm, kết quả sẽ tự động hiện ở đây.</p>
+        <p style="color: var(--text-muted);">Chưa có lượt làm bài nào được ghi nhận ở mục này. Khi người học làm xong bài trắc nghiệm, kết quả sẽ tự động hiện ở đây.</p>
       `;
       return;
     }
@@ -1522,13 +1747,18 @@
           .slice(0, 30)
           .map((item) => {
             const sub = getSubjectMeta(item.subject);
+            const pId = getHistoryProfileId(item);
+            const pObj = state.profiles.find((p) => p.id === pId);
+            const whoLabel = pObj
+              ? `${pObj.avatar} ${pObj.name}`
+              : item.profileName || `Lớp ${item.grade}`;
             const isGood = item.score / (item.total || 1) >= 0.75;
             return `
               <div class="history-item">
                 <div>
                   <strong>${escapeHtml(item.title)}</strong>
                   <div class="history-item-meta">
-                    Lớp ${item.grade} • ${sub.icon} ${escapeHtml(sub.name)} • ⏱ ${formatDuration(item.durationSec)} • 🕒 ${formatDateTime(item.timestamp)}
+                    ${escapeHtml(whoLabel)} • Lớp ${item.grade} • ${sub.icon} ${escapeHtml(sub.name)} • ⏱ ${formatDuration(item.durationSec)} • 🕒 ${formatDateTime(item.timestamp)}
                   </div>
                 </div>
                 <span class="history-score-badge ${isGood ? "" : "low"}">
@@ -1543,8 +1773,6 @@
   }
 
   // ===== Event Bindings =====
-  el.btnGrade5.addEventListener("click", () => setGrade("5"));
-  el.btnGrade7.addEventListener("click", () => setGrade("7"));
   el.btnHome.addEventListener("click", (e) => {
     e.preventDefault();
     showHomeView();
@@ -1553,11 +1781,23 @@
   el.btnOpenReport.addEventListener("click", showReportView);
   el.btnReportBack.addEventListener("click", showHomeView);
 
-  el.reportFilterBtns.forEach((btn) => {
+  el.btnAddProfile.addEventListener("click", openProfileModal);
+  el.btnCloseProfileModal.addEventListener("click", closeProfileModal);
+  el.btnCancelProfile.addEventListener("click", closeProfileModal);
+  el.profileModal.addEventListener("click", (e) => {
+    if (e.target === el.profileModal) closeProfileModal();
+  });
+
+  el.avatarBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
-      state.reportGrade = btn.dataset.reportGrade;
-      renderReport();
+      state.selectedAvatar = btn.dataset.avatar;
+      el.avatarBtns.forEach((b) => b.classList.toggle("active", b === btn));
     });
+  });
+
+  el.profileForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    createProfile(el.profileNameInput.value, el.profileGradeSelect.value, state.selectedAvatar);
   });
 
   el.btnClearHistory.addEventListener("click", () => {
@@ -1592,6 +1832,13 @@
     });
   });
 
+  el.levelFilterBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.levelFilter = btn.dataset.level;
+      renderLessonsGrid();
+    });
+  });
+
   el.btnRandomQuiz.addEventListener("click", startRandomQuiz);
 
   el.tabBtns.forEach((btn) => {
@@ -1601,6 +1848,6 @@
   el.btnGoQuiz.addEventListener("click", () => switchTab("quiz"));
 
   // ===== Init =====
-  setGrade("5");
+  selectProfile(state.activeProfileId);
   syncFromCloud(false);
 })();
