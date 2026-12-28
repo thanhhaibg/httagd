@@ -18,6 +18,8 @@
   --eng-soft: #f5f3ff;
   --chem: #059669;
   --chem-soft: #ecfdf5;
+  --info: #0891b2;
+  --info-soft: #ecfeff;
 
   --success: #16a34a;
   --success-soft: #dcfce7;
@@ -451,6 +453,7 @@ body.grade-7 .hero-card {
 .subject-tag.van { background: var(--van-soft); color: var(--van); }
 .subject-tag.eng { background: var(--eng-soft); color: var(--eng); }
 .subject-tag.chem { background: var(--chem-soft); color: var(--chem); }
+.subject-tag.info { background: var(--info-soft); color: var(--info); }
 
 .status-badge {
   font-size: 0.78rem;

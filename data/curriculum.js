@@ -9,6 +9,7 @@
  * - "van": Văn / Tiếng Việt
  * - "eng": Tiếng Anh
  * - "chem": Hóa học / Khoa học (Nền tảng Hóa)
+ * - "info": Tin học
  */
 
 window.CURRICULUM = {
@@ -17,19 +18,20 @@ window.CURRICULUM = {
     { id: "math", name: "Toán học", icon: "📐" },
     { id: "van", name: "Văn / Tiếng Việt", icon: "✍️" },
     { id: "eng", name: "Tiếng Anh", icon: "🌍" },
-    { id: "chem", name: "Hóa học", icon: "⚗️" }
+    { id: "chem", name: "Hóa học", icon: "⚗️" },
+    { id: "info", name: "Tin học", icon: "💻" }
   ],
 
   gradeInfo: {
     "5": {
       badge: "Chương trình Lớp 5 🌸",
       title: "Góc học tập của Em (Lớp 5)",
-      desc: "Học qua hình ảnh sinh động, ví dụ gần gũi và làm trắc nghiệm vui mỗi ngày."
+      desc: "Học qua hình ảnh sinh động, ví dụ gần gũi và làm trắc nghiệm vui mỗi ngày — gồm Toán, Tiếng Việt, Tiếng Anh, Khoa học & Tin học."
     },
     "7": {
       badge: "Chương trình Lớp 7 🚀",
       title: "Góc học tập của Chị (Lớp 7)",
-      desc: "Nắm chắc kiến thức nền tảng Toán, Ngữ Văn, Tiếng Anh và Hóa học (KHTN 7) để bứt phá."
+      desc: "Nắm chắc kiến thức nền tảng Toán, Ngữ Văn, Tiếng Anh, Hóa học (KHTN 7) và Tin học để bứt phá."
     }
   },
 
@@ -3057,6 +3059,1351 @@ window.CURRICULUM = {
           options: ["Fe (56)", "Al (27)", "Cu (64)", "Mg (24)"],
           correctIndex: 1,
           explanation: "Ta có 2·R + 3·16 = 102 ⇒ 2·R = 102 - 48 = 54 ⇒ R = 27 (Nhôm - Al)."
+        }
+      ]
+    },
+
+    // =========================================================
+    // LỚP 5 - TIN HỌC (MÔN MỚI)
+    // =========================================================
+    {
+      id: "g5-info-1",
+      grade: "5",
+      subject: "info",
+      title: "Máy tính, Internet & Tìm kiếm thông tin an toàn",
+      summary: "Làm quen với mạng Internet, trình duyệt web và cách dùng từ khóa tìm kiếm thông tin chính xác.",
+      duration: "15 phút",
+      sections: [
+        {
+          icon: "🌐",
+          heading: "1. Internet & Trình duyệt web là gì?",
+          text: "Internet là mạng máy tính khổng lồ kết nối hàng triệu máy tính trên toàn thế giới để chia sẻ thông tin, học tập và giải trí.",
+          grid: [
+            { title: "Trình duyệt web", detail: "Phần mềm để mở trang web như Google Chrome, Microsoft Edge, Safari." },
+            { title: "Máy tìm kiếm", detail: "Công cụ gõ từ khóa để tìm bài viết, hình ảnh, video như Google Search." }
+          ]
+        },
+        {
+          icon: "🔍",
+          heading: "2. Bí quyết tìm kiếm thông tin nhanh và chuẩn",
+          bullets: [
+            "Dùng từ khóa ngắn gọn, đúng trọng tâm (vd: thay vì gõ cả câu dài, gõ 'lịch sử thăng long hà nội').",
+            "Đặt cụm từ trong dấu ngoặc kép \"...\" khi muốn tìm chính xác cụm từ đó.",
+            "Kiểm tra tên trang web (đuôi .edu.vn, .gov.vn hoặc báo uy tín) để tránh tin giả."
+          ]
+        },
+        {
+          icon: "🛡️",
+          heading: "Mẹo nhận biết trang web an toàn",
+          tip: "Trang web uy tín thường có biểu tượng ổ khóa 🔒 (https://) trên thanh địa chỉ. Tuyệt đối KHÔNG bấm vào quảng cáo nhấp nháy báo trúng thưởng hay yêu cầu nhập mật khẩu!"
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con sử dụng Internet như một thư viện học tập khổng lồ và biết tự phòng tránh các đường link độc hại.",
+        steps: [
+          "Cho con thực hành mở trình duyệt và tìm kiếm 1 chủ đề học tập (vd: 'cách gấp máy bay giấy' hoặc 'bản đồ Việt Nam').",
+          "Chỉ cho con xem biểu tượng ổ khóa bảo mật trên thanh địa chỉ và phân biệt kết quả quảng cáo với kết quả tự nhiên."
+        ],
+        mistakes: [
+          "Con hay gõ cả câu hỏi rất dài hoặc bấm nhầm vào các nút 'Download' giả mạo trên trang web."
+        ],
+        realLife: "Cuối tuần cùng con tra cứu thời tiết hoặc đường đi đến công viên trên bản đồ trực tuyến."
+      },
+      quiz: [
+        {
+          question: "Mạng kết nối hàng triệu máy tính trên toàn thế giới để chia sẻ thông tin gọi là gì?",
+          options: ["Phần mềm Word", "Internet", "Ổ cứng máy tính", "Bàn phím"],
+          correctIndex: 1,
+          explanation: "Internet là mạng thông tin toàn cầu kết nối các máy tính và thiết bị thông minh với nhau."
+        },
+        {
+          question: "Trình duyệt web (như Google Chrome, Safari) dùng để làm gì?",
+          options: [
+            "Mở và xem nội dung các trang web trên Internet",
+            "Vẽ tranh trên giấy",
+            "In giấy từ máy photocopy",
+            "Chỉ dùng để nghe nhạc ngoại tuyến"
+          ],
+          correctIndex: 0,
+          explanation: "Trình duyệt web là phần mềm giúp người dùng truy cập và hiển thị các trang web."
+        },
+        {
+          question: "Để tìm kiếm thông tin nhanh và chính xác trên Google, em nên nhập từ khóa như thế nào?",
+          options: [
+            "Gõ một đoạn văn thật dài",
+            "Chỉ gõ các ký tự ngẫu nhiên",
+            "Ngắn gọn, rõ nghĩa và đúng trọng tâm cần tìm",
+            "Viết toàn chữ in hoa"
+          ],
+          correctIndex: 2,
+          explanation: "Từ khóa ngắn gọn, chứa đúng ý chính giúp máy tìm kiếm trả về kết quả chính xác nhất."
+        },
+        {
+          question: "Dấu hiệu nào cho thấy một trang web có nguy cơ KHÔNG an toàn?",
+          options: [
+            "Trang web của trường học có đuôi .edu.vn",
+            "Hiện cửa sổ báo 'Chúc mừng trúng thưởng iPhone' và đòi nhập số điện thoại, mật khẩu",
+            "Có biểu tượng ổ khóa bảo mật ở thanh địa chỉ",
+            "Trang bách khoa kiến thức dành cho học sinh"
+          ],
+          correctIndex: 1,
+          explanation: "Các thông báo trúng thưởng bất ngờ đòi nhập thông tin cá nhân thường là bẫy lừa đảo."
+        },
+        {
+          question: "Trên thanh công cụ tìm kiếm, nếu chỉ muốn tìm ảnh minh họa cho bài thuyết trình, em chọn thẻ nào?",
+          options: ["Hình ảnh (Images)", "Tin tức (News)", "Bản đồ (Maps)", "Mua sắm (Shopping)"],
+          correctIndex: 0,
+          explanation: "Thẻ Hình ảnh (Images) lọc riêng các tệp ảnh phù hợp để minh họa."
+        }
+      ]
+    },
+    {
+      id: "g5-info-2",
+      grade: "5",
+      subject: "info",
+      title: "Soạn thảo văn bản (Word) & Bài trình chiếu (PowerPoint)",
+      summary: "Thành thạo gõ tiếng Việt, phím tắt cơ bản và cách tạo trang trình chiếu đẹp mắt.",
+      duration: "15 phút",
+      sections: [
+        {
+          icon: "⌨️",
+          heading: "1. Quy tắc gõ tiếng Việt kiểu Telex & Phím tắt vàng",
+          text: "Khi soạn thảo trên máy tính, nắm vững kiểu gõ Telex và phím tắt giúp em làm bài nhanh gấp đôi:",
+          grid: [
+            { title: "Gõ dấu chữ Telex", detail: "â = aa, ă = aw, ê = ee, ô = oo, ơ = ow, ư = uw, đ = dd." },
+            { title: "Gõ dấu thanh Telex", detail: "Sắc = s, Huyền = f, Hỏi = r, Ngã = x, Nặng = j." },
+            { title: "Ctrl + C / Ctrl + V", detail: "Sao chép (Copy) và Dán (Paste) chữ hoặc hình ảnh." },
+            { title: "Ctrl + S / Ctrl + Z", detail: "Lưu bài (Save) và Hoàn tác quay lại bước trước (Undo)." }
+          ]
+        },
+        {
+          icon: "🎨",
+          heading: "2. Định dạng chữ & Thiết kế Slide PowerPoint",
+          bullets: [
+            "B (Bold): In đậm tiêu đề; I (Italic): In nghiêng trích dẫn; U (Underline): Gạch chân.",
+            "Nguyên tắc làm Slide đẹp: Ít chữ - Nhiều hình minh họa - Cỡ chữ lớn (từ 24 trở lên) - Màu chữ nổi bật trên nền.",
+            "Nhấn phím F5 để trình chiếu toàn màn hình từ trang đầu tiên."
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Rèn cho con kỹ năng gõ 10 ngón, dùng phím tắt và biết tóm tắt ý lên slide thay vì chép nguyên đoạn văn dài.",
+        steps: [
+          "Nhờ con gõ lại một bài thơ ngắn 4-8 dòng có dấu tiếng Việt, căn giữa và in đậm tên bài thơ.",
+          "Khuyến khích con nhấn Ctrl + S sau mỗi vài phút làm bài để không bị mất dữ liệu."
+        ],
+        mistakes: [
+          "Con hay gõ dấu cách TRƯỚC dấu câu (ví dụ: 'xin chào .' là sai; đúng là 'xin chào. ').",
+          "Đặt chữ màu vàng nhạt trên nền trắng khiến người xem không đọc được."
+        ],
+        realLife: "Cho con tự làm 3 slide PowerPoint giới thiệu về gia đình hoặc thú cưng yêu thích."
+      },
+      quiz: [
+        {
+          question: "Trong kiểu gõ Telex, để gõ được chữ 'ă', em nhấn cặp phím nào?",
+          options: ["a + a", "a + w", "a + s", "a + e"],
+          correctIndex: 1,
+          explanation: "Theo quy tắc Telex: aa -> â, aw -> ă, ee -> ê, ow -> ơ, uw -> ư."
+        },
+        {
+          question: "Tổ hợp phím tắt nào dùng để SAO CHÉP (Copy) nội dung đang được chọn?",
+          options: ["Ctrl + C", "Ctrl + V", "Ctrl + X", "Ctrl + P"],
+          correctIndex: 0,
+          explanation: "Ctrl + C là Copy (Sao chép), Ctrl + V là Paste (Dán), Ctrl + X là Cut (Cắt)."
+        },
+        {
+          question: "Nút biểu tượng chữ B trên thanh công cụ soạn thảo văn bản dùng để làm gì?",
+          options: ["Đổi màu chữ", "Căn giữa văn bản", "In đậm chữ", "Gạch chân chữ"],
+          correctIndex: 2,
+          explanation: "B viết tắt của Bold (In đậm). I là Italic (In nghiêng), U là Underline (Gạch chân)."
+        },
+        {
+          question: "Nguyên tắc nào giúp một trang chiếu PowerPoint đẹp và dễ theo dõi nhất?",
+          options: [
+            "Viết thật nhiều chữ nhỏ kín hết màn hình",
+            "Ý ngắn gọn, cỡ chữ đủ lớn, màu chữ tương phản rõ với màu nền",
+            "Dùng 10 phông chữ khác nhau trên cùng một trang",
+            "Cho mọi chữ bay lượn liên tục không dừng"
+          ],
+          correctIndex: 1,
+          explanation: "Slide trình chiếu hiệu quả cần ngắn gọn, cỡ chữ to rõ và độ tương phản màu sắc tốt."
+        },
+        {
+          question: "Để bắt đầu trình chiếu PowerPoint toàn màn hình từ trang đầu tiên, em nhấn phím nào?",
+          options: ["F1", "Enter", "Esc", "F5"],
+          correctIndex: 3,
+          explanation: "Phím F5 bắt đầu trình chiếu từ Slide 1; nhấn phím Esc để thoát chế độ trình chiếu."
+        }
+      ]
+    },
+    {
+      id: "g5-info-3",
+      grade: "5",
+      subject: "info",
+      title: "An toàn thông tin & Bản quyền số",
+      summary: "Biết bảo vệ thông tin cá nhân, đặt mật khẩu mạnh và tôn trọng bản quyền của người khác.",
+      duration: "12 phút",
+      sections: [
+        {
+          icon: "🔐",
+          heading: "1. Bảo vệ thông tin cá nhân & Mật khẩu mạnh",
+          text: "Thông tin cá nhân như mật khẩu, địa chỉ nhà, số điện thoại, lịch sinh hoạt riêng của gia đình cần được giữ bí mật trên mạng.",
+          bullets: [
+            "Mật khẩu mạnh nên dài từ 8 ký tự trở lên, kết hợp: Chữ HOA + chữ thường + Số + Ký tự đặc biệt (@, #, !).",
+            "Không đặt mật khẩu quá dễ đoán như '123456', 'matkhau' hay ngày sinh nhật.",
+            "Không dùng chung một mật khẩu cho mọi tài khoản."
+          ]
+        },
+        {
+          icon: "⚖️",
+          heading: "2. Tôn trọng bản quyền tác giả",
+          text: "Bài viết, bức ảnh, đoạn nhạc hay video trên mạng đều là công sức sáng tạo của tác giả.",
+          workedExample: {
+            title: "Cách sử dụng tài liệu trên mạng đúng phép lịch sự",
+            steps: [
+              "Không tự ý nhận sản phẩm của người khác là do mình tự làm.",
+              "Khi trích dẫn hoặc dùng hình ảnh từ Internet vào bài học, ghi rõ nguồn hoặc tên tác giả bên dưới.",
+              "Ưu tiên dùng kho ảnh/nhạc miễn phí cho phép chia sẻ học tập."
+            ]
+          }
+        },
+        {
+          icon: "🚨",
+          heading: "Quy tắc 3 KHÔNG khi gặp người lạ trên mạng",
+          tip: "KHÔNG tiết lộ thông tin cá nhân — KHÔNG bấm vào đường link lạ — KHÔNG tự ý hẹn gặp người chỉ quen qua mạng. Hãy kể ngay cho bố mẹ hoặc thầy cô nếu thấy điều bất thường!"
+        }
+      ],
+      parentGuide: {
+        goal: "Hình thành ý thức 'công dân số' an toàn và trung thực cho con ngay từ bậc tiểu học.",
+        steps: [
+          "Cùng con kiểm tra lại mật khẩu tài khoản học trực tuyến xem đã đủ mạnh chưa.",
+          "Dạy con thói quen luôn hỏi ý kiến bố mẹ trước khi tải app mới hoặc tạo tài khoản ở trang web lạ."
+        ],
+        mistakes: [
+          "Trẻ dễ tin lời người lạ giả làm 'admin tặng quà game' để xin mật khẩu tài khoản của bố mẹ."
+        ],
+        realLife: "Thực hành đặt thử một mật khẩu mạnh nhưng dễ nhớ dựa theo câu nói yêu thích (vd: 'MeoCon@2026!')."
+      },
+      quiz: [
+        {
+          question: "Thông tin nào sau đây cần giữ BÍ MẬT, KHÔNG đăng công khai trên mạng?",
+          options: [
+            "Tên bộ phim hoạt hình em yêu thích",
+            "Màu sắc yêu thích của em",
+            "Mật khẩu tài khoản, địa chỉ nhà riêng và số điện thoại gia đình",
+            "Tên một loài hoa đẹp"
+          ],
+          correctIndex: 2,
+          explanation: "Mật khẩu, địa chỉ nhà và số điện thoại là thông tin nhạy cảm, nếu lộ có thể bị kẻ xấu lợi dụng."
+        },
+        {
+          question: "Mật khẩu nào dưới đây là AN TOÀN và MẠNH nhất?",
+          options: ["12345678", "nguyenvana", "20152015", "HocTap@2026!"],
+          correctIndex: 3,
+          explanation: "'HocTap@2026!' dài, kết hợp đủ chữ hoa, chữ thường, số và ký tự đặc biệt nên rất khó bị dò ra."
+        },
+        {
+          question: "Khi sử dụng một bức ảnh đẹp tìm thấy trên Internet vào bài báo tường của lớp, em nên làm gì?",
+          options: [
+            "Xóa tên tác giả đi và ghi tên mình",
+            "Ghi rõ nguồn hoặc tên tác giả của bức ảnh bên dưới",
+            "Không cần quan tâm đến tác giả",
+            "Bán bức ảnh đó để lấy tiền"
+          ],
+          correctIndex: 1,
+          explanation: "Ghi rõ nguồn/tác giả là hành động văn minh, tôn trọng bản quyền sáng tạo."
+        },
+        {
+          question: "Nếu có người lạ nhắn tin trên mạng dụ em bấm vào link nhận quà hoặc xin ảnh cá nhân, em nên làm gì?",
+          options: [
+            "Không trả lời, không bấm vào link và báo ngay cho bố mẹ hoặc thầy cô",
+            "Gửi ngay ảnh để nhận quà",
+            "Kết bạn và hẹn gặp ở công viên",
+            "Cho họ mượn mật khẩu tài khoản"
+          ],
+          correctIndex: 0,
+          explanation: "Tuyệt đối không tương tác với người lạ dụ dỗ và cần thông báo ngay cho người lớn tin cậy."
+        }
+      ]
+    },
+    {
+      id: "g5-info-4",
+      grade: "5",
+      subject: "info",
+      level: "advanced",
+      title: "Tin học Nâng cao: Tư duy thuật toán & Lập trình khối Scratch",
+      summary: "Hiểu 3 cấu trúc lập trình (Tuần tự, Lặp, Rẽ nhánh) và tính toán kết quả biến trong Scratch.",
+      duration: "20 phút",
+      sections: [
+        {
+          icon: "🧩",
+          heading: "1. Thuật toán và 3 cấu trúc điều khiển cơ bản",
+          text: "Thuật toán là dãy các bước chỉ dẫn rõ ràng theo trình tự để giải quyết một công việc (giống như công thức nấu ăn).",
+          grid: [
+            { title: "1. Tuần tự (Sequence)", detail: "Các lệnh chạy lần lượt từ trên xuống dưới, lệnh trước xong mới tới lệnh sau." },
+            { title: "2. Lặp (Loop)", detail: "Dùng khối 'Lặp lại ... lần' (Repeat) hoặc 'Liên tục' (Forever) để tránh viết lại lệnh giống nhau." },
+            { title: "3. Rẽ nhánh (Condition)", detail: "Dùng khối 'Nếu ... thì ...' (If ... then) để máy tự quyết định dựa vào điều kiện." },
+            { title: "Biến (Variable)", detail: "Chiếc hộp nhớ giá trị có thể thay đổi như Điểm số (Score), Thời gian (Timer)." }
+          ]
+        },
+        {
+          icon: "🐱",
+          heading: "2. Đọc hiểu khối lệnh Scratch vẽ hình & tính điểm",
+          workedExample: {
+            title: "Ví dụ: Vẽ hình vuông cạnh 100 bước và tính điểm thưởng",
+            steps: [
+              "Vẽ hình vuông có 4 cạnh bằng nhau và 4 góc vuông 90°: Lặp lại 4 lần [Di chuyển 100 bước -> Xoay phải 90 độ]. Tổng góc xoay = 4 × 90° = 360°.",
+              "Vẽ hình tam giác đều 3 cạnh: Lặp lại 3 lần [Di chuyển 100 bước -> Xoay phải 120 độ]. Tổng góc xoay = 3 × 120° = 360°.",
+              "Đoạn lệnh: Đặt điểm = 2; Lặp lại 4 lần [Thay đổi điểm một lượng 3]. Kết quả cuối cùng: điểm = 2 + 4 × 3 = 14."
+            ]
+          }
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con phát triển tư duy logic, biết chia nhỏ bài toán lớn thành các bước lặp lại hoặc điều kiện đúng/sai.",
+        steps: [
+          "Cho con đóng vai 'robot' đi theo lệnh của bố mẹ trong phòng khách: 'Đi thẳng 3 bước, xoay phải 90 độ, đi thẳng 3 bước...'",
+          "Mở trang scratch.mit.edu cho con thử ghép khối Lặp lại 4 lần để chú mèo vẽ ra hình vuông thật trên màn hình."
+        ],
+        mistakes: [
+          "Khi vẽ tam giác đều, học sinh hay xoay 60° thay vì góc ngoài 120° (cần nhớ: tổng góc xoay 1 vòng khép kín luôn là 360°)."
+        ],
+        realLife: "Thiết kế một mini-game đơn giản trong Scratch: Mèo ăn táo tăng 1 điểm, chạm bóng ma thì thua."
+      },
+      quiz: [
+        {
+          question: "Trong phần mềm Scratch, nhóm lệnh có màu XANH DƯƠNG dùng để điều khiển nhân vật đi tới, lùi lại hoặc xoay hướng là nhóm nào?",
+          options: ["Chuyển động (Motion)", "Hiển thị (Looks)", "Âm thanh (Sound)", "Sự kiện (Events)"],
+          correctIndex: 0,
+          explanation: "Nhóm Chuyển động (Motion) màu xanh dương chứa các lệnh Di chuyển (Move), Xoay (Turn), Đi tới điểm (Go to)."
+        },
+        {
+          question: "Khối lệnh 'Lặp lại 10 lần' (Repeat 10) thuộc cấu trúc lập trình nào?",
+          options: ["Cấu trúc tuần tự", "Cấu trúc lặp (Vòng lặp)", "Cấu trúc rẽ nhánh", "Cấu trúc khai báo biến"],
+          correctIndex: 1,
+          explanation: "Khối Repeat thực hiện lặp đi lặp lại các lệnh bên trong nó đủ số lần quy định."
+        },
+        {
+          question: "Để chú mèo Scratch đi theo đường viền tạo thành một HÌNH VUÔNG khép kín, em cần lặp lại 4 lần cặp lệnh nào?",
+          options: [
+            "Di chuyển 100 bước rồi Xoay phải 45 độ",
+            "Di chuyển 100 bước rồi Xoay phải 180 độ",
+            "Di chuyển 100 bước rồi Xoay phải 90 độ",
+            "Di chuyển 100 bước rồi Xoay phải 60 độ"
+          ],
+          correctIndex: 2,
+          explanation: "Hình vuông có 4 góc vuông 90° (4 × 90° = 360°), nên mỗi cạnh đi xong cần xoay 90 độ."
+        },
+        {
+          question: "Khối lệnh 'Nếu <chạm cạnh> thì <bật lại>' thể hiện ý nghĩa gì?",
+          options: [
+            "Luôn luôn bật lại dù chưa chạm cạnh",
+            "Kiểm tra điều kiện đúng/sai rồi mới quyết định thực hiện hành động",
+            "Xóa nhân vật khỏi sân khấu",
+            "Tăng kích thước nhân vật lên gấp đôi"
+          ],
+          correctIndex: 1,
+          explanation: "Khối 'Nếu ... thì ...' kiểm tra điều kiện; chỉ khi điều kiện đúng thì hành động bên trong mới chạy."
+        },
+        {
+          question: "Một chương trình Scratch có lệnh: Đặt [điểm] = 0; sau đó Lặp lại 3 lần lệnh [Thay đổi điểm một lượng 5]. Chạy xong, biến [điểm] bằng bao nhiêu?",
+          options: ["5", "8", "15", "3"],
+          correctIndex: 2,
+          explanation: "Ban đầu điểm = 0. Lặp 3 lần cộng thêm 5: 0 + 5 + 5 + 5 = 15."
+        }
+      ]
+    },
+
+    // =========================================================
+    // LỚP 7 - TIN HỌC (MÔN MỚI)
+    // =========================================================
+    {
+      id: "g7-info-1",
+      grade: "7",
+      subject: "info",
+      title: "Thiết bị vào - ra, Hệ điều hành & Quản lý tệp tin",
+      summary: "Phân biệt thiết bị vào/ra, vai trò của hệ điều hành, đơn vị đo dữ liệu và đuôi tệp phổ biến.",
+      duration: "15 phút",
+      sections: [
+        {
+          icon: "🖥️",
+          heading: "1. Thiết bị vào (Input) & Thiết bị ra (Output)",
+          text: "Máy tính tiếp nhận thông tin từ bên ngoài qua thiết bị vào và trả kết quả cho con người qua thiết bị ra.",
+          grid: [
+            { title: "Thiết bị vào (Input)", detail: "Bàn phím, chuột, micro, máy quét (scanner), webcam." },
+            { title: "Thiết bị ra (Output)", detail: "Màn hình, loa/tai nghe, máy in (printer), máy chiếu." },
+            { title: "Thiết bị Vào & Ra", detail: "Màn hình cảm ứng (vừa chạm nhập lệnh vừa hiển thị hình ảnh)." },
+            { title: "Hệ điều hành (OS)", detail: "Phần mềm hệ thống (Windows, macOS, Linux, iOS, Android) quản lý phần cứng & ứng dụng." }
+          ]
+        },
+        {
+          icon: "📁",
+          heading: "2. Đơn vị đo dung lượng & Các đuôi tệp hay gặp",
+          bullets: [
+            "Thứ tự đơn vị tăng dần (mỗi bậc hơn nhau 1024 lần): Byte < KB < MB < GB < TB.",
+            "Đuôi tệp văn bản/tài liệu: .docx (Word), .pdf (tài liệu đọc), .xlsx (bảng tính Excel), .pptx (trình chiếu).",
+            "Đuôi tệp ảnh/âm thanh/video: .jpg/.png (ảnh), .mp3 (âm thanh), .mp4 (video)."
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con hiểu cách máy tính vận hành và biết tự tổ chức cây thư mục học tập gọn gàng trên máy tính.",
+        steps: [
+          "Kiểm tra thử thư mục 'Tài liệu học tập' của con trên máy tính: hướng dẫn con chia theo từng năm học và từng môn.",
+          "Cho con xem dung lượng một tấm ảnh (vài MB) so với dung lượng ổ cứng hoặc thẻ nhớ (vài chục GB / TB)."
+        ],
+        mistakes: [
+          "Học sinh hay lưu tất cả bài tập ngoài Desktop với tên 'New Document (1), (2)' dẫn đến rất khó tìm.",
+          "Nhầm máy in (Printer) là thiết bị vào (thực chất máy in xuất dữ liệu từ máy tính ra giấy nên là thiết bị ra)."
+        ],
+        realLife: "Cùng con dọn dẹp lại các tệp trong máy tính hoặc iPad thành các thư mục rõ ràng."
+      },
+      quiz: [
+        {
+          question: "Thiết bị nào sau đây vừa đóng vai trò là thiết bị VÀO (Input), vừa là thiết bị RA (Output)?",
+          options: ["Bàn phím cơ", "Máy in laser", "Màn hình cảm ứng (Touchscreen)", "Micro thu âm"],
+          correctIndex: 2,
+          explanation: "Màn hình cảm ứng vừa nhận thao tác chạm (vào) vừa hiển thị hình ảnh cho người dùng (ra)."
+        },
+        {
+          question: "Phần mềm nào điều khiển toàn bộ phần cứng và làm cầu nối để các ứng dụng chạy được trên máy tính?",
+          options: ["Hệ điều hành (Windows, macOS, Android...)", "Phần mềm vẽ Paint", "Trình duyệt Chrome", "Phần mềm gõ tiếng Việt"],
+          correctIndex: 0,
+          explanation: "Hệ điều hành (Operating System) là phần mềm hệ thống nền tảng quản lý tài nguyên phần cứng và phần mềm."
+        },
+        {
+          question: "Cặp phần mở rộng (đuôi tệp) nào tương ứng đúng với phần mềm tạo ra nó?",
+          options: [
+            ".mp3 là văn bản Word, .jpg là bảng tính Excel",
+            ".xlsx là bảng tính Excel, .docx là văn bản Word",
+            ".pptx là tệp âm thanh, .pdf là tệp video",
+            ".png là tệp cài đặt hệ điều hành"
+          ],
+          correctIndex: 1,
+          explanation: "Word lưu tệp chuẩn .docx, Excel lưu .xlsx, PowerPoint lưu .pptx."
+        },
+        {
+          question: "Dung lượng dữ liệu nào sau đây LỚN NHẤT?",
+          options: ["500 MB", "100 GB", "1024 KB", "2 TB"],
+          correctIndex: 3,
+          explanation: "1 TB = 1024 GB, nên 2 TB = 2048 GB, lớn hơn rất nhiều so với 100 GB, 500 MB và 1024 KB (= 1 MB)."
+        },
+        {
+          question: "Thói quen nào giúp quản lý tệp tin khoa học và tránh thất lạc bài tập?",
+          options: [
+            "Lưu toàn bộ mọi thứ ra màn hình nền Desktop",
+            "Tạo cây thư mục theo môn học/chủ đề và đặt tên tệp rõ nghĩa",
+            "Đặt tên mọi tệp giống nhau là 'BaiTap'",
+            "Không bao giờ xóa tệp rác"
+          ],
+          correctIndex: 1,
+          explanation: "Tổ chức cây thư mục theo cấu trúc phân cấp và đặt tên rõ nghĩa giúp tìm kiếm nhanh chóng."
+        }
+      ]
+    },
+    {
+      id: "g7-info-2",
+      grade: "7",
+      subject: "info",
+      title: "Mạng xã hội, Ứng xử văn minh & Phòng tránh lừa đảo số",
+      summary: "Nhận diện bắt nạt qua mạng, kiểm chứng tin giả, bảo mật 2 lớp (2FA) và phòng tránh lừa đảo Phishing.",
+      duration: "15 phút",
+      sections: [
+        {
+          icon: "💬",
+          heading: "1. Ứng xử văn minh trên Mạng xã hội",
+          text: "Mạng xã hội là nơi kết nối bạn bè, chia sẻ kiến thức nhưng cũng tiềm ẩn rủi ro nếu sử dụng thiếu kiểm soát.",
+          bullets: [
+            "Tôn trọng người khác: Không bình luận xúc phạm, không chế ảnh giễu cợt hay nói xấu bạn trong nhóm chat (Cyberbullying).",
+            "Suy nghĩ trước khi đăng: Mọi bài viết, ảnh chụp khi đưa lên mạng rất khó xóa sạch dấu vết số.",
+            "Kiểm chứng tin tức: Không vội tin hay chia sẻ tin giật gân chưa được báo chí chính thống xác nhận."
+          ]
+        },
+        {
+          icon: "🛡️",
+          heading: "2. Phòng chống lừa đảo mạng (Phishing) & Bảo mật 2FA",
+          grid: [
+            { title: "Lừa đảo Phishing", detail: "Kẻ xấu giả mạo ngân hàng, nhà trường, người thân gửi link lạ dụ nhập mật khẩu hoặc mã OTP." },
+            { title: "Xác thực 2 yếu tố (2FA)", detail: "Ngoài mật khẩu, cần thêm mã OTP gửi về điện thoại hoặc app xác thực mới đăng nhập được." }
+          ]
+        },
+        {
+          icon: "⚠️",
+          heading: "Nguyên tắc vàng với mã OTP",
+          tip: "KHÔNG BAO GIỜ đọc hoặc gửi mã OTP (mã xác nhận 6 số) cho bất kỳ ai, kể cả người tự xưng là công an, nhân viên ngân hàng hay bạn thân nhắn tin hỏi mượn tiền gấp!"
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con ở lứa tuổi THCS có bản lĩnh phòng vệ trước bẫy lừa đảo mạng và biết nói không với bắt nạt trực tuyến.",
+        steps: [
+          "Thảo luận với con về một tình huống giả định: 'Nếu tài khoản bạn thân nhắn tin hỏi vay tiền chuyển khoản gấp, con phải làm gì?' (Đáp án: Gọi điện thoại trực tiếp để xác nhận giọng nói).",
+          "Hướng dẫn con kiểm tra quyền riêng tư trên tài khoản cá nhân để chỉ bạn bè thật mới xem được bài đăng."
+        ],
+        mistakes: [
+          "Học sinh THCS dễ bị kích động tham gia 'hùa theo' bình luận công kích người khác trên mạng."
+        ],
+        realLife: "Cùng con bật xác thực 2 yếu tố (2FA) cho tài khoản email học tập của con."
+      },
+      quiz: [
+        {
+          question: "Hành vi nào sau đây là 'bắt nạt qua mạng' (Cyberbullying)?",
+          options: [
+            "Nhắn tin hỏi bài tập bạn cùng lớp",
+            "Gửi lời chúc mừng sinh nhật bạn trên nhóm lớp",
+            "Đăng ảnh chế giễu, bình luận xúc phạm hoặc cố ý cô lập bạn học trong nhóm chat",
+            "Chia sẻ bài giảng hay từ trang học tập"
+          ],
+          correctIndex: 2,
+          explanation: "Lợi dụng mạng internet để xúc phạm, đe dọa, chế giễu hay cô lập người khác là hành vi bắt nạt qua mạng."
+        },
+        {
+          question: "Dấu hiệu điển hình của một tin nhắn/email lừa đảo (Phishing) là gì?",
+          options: [
+            "Gửi từ địa chỉ lạ, dọa tài khoản sắp bị khóa hoặc báo trúng thưởng lớn và hối thúc bấm vào link lạ",
+            "Thông báo lịch nghỉ lễ chính thức từ cổng thông tin của trường",
+            "Email xác nhận đơn hàng mà chính bố mẹ vừa đặt",
+            "Tin nhắn nhắc lịch học từ cô giáo chủ nhiệm"
+          ],
+          correctIndex: 0,
+          explanation: "Kẻ lừa đảo thường đánh vào tâm lý sợ hãi hoặc tham thưởng và hối thúc bấm link ngay để đánh cắp mật khẩu."
+        },
+        {
+          question: "Để bảo vệ tài khoản an toàn hơn ngay cả khi lỡ bị lộ mật khẩu, ta nên bật tính năng gì?",
+          options: [
+            "Tắt mật khẩu để đăng nhập cho nhanh",
+            "Xác thực hai yếu tố (2FA)",
+            "Công khai mật khẩu lên trang cá nhân",
+            "Lưu mật khẩu ở máy tính quán net"
+          ],
+          correctIndex: 1,
+          explanation: "Xác thực 2 yếu tố (2FA) đòi hỏi thêm bước xác nhận qua điện thoại/OTP, chặn được kẻ lạ đăng nhập dù biết mật khẩu."
+        },
+        {
+          question: "Khi thấy một tin tức gây sốc lan truyền trên mạng xã hội, em cần làm gì trước khi nhấn nút Chia sẻ (Share)?",
+          options: [
+            "Chia sẻ ngay lập tức để lấy nhiều lượt thích",
+            "Nhắn tin dọa nạt mọi người",
+            "Kiểm chứng thông tin ở các trang báo chính thống, nguồn tin cậy",
+            "Tự chế thêm tình tiết cho hấp dẫn"
+          ],
+          correctIndex: 2,
+          explanation: "Luôn kiểm chứng nguồn tin chính thống để tránh vô tình tiếp tay lan truyền tin giả (Fake News)."
+        }
+      ]
+    },
+    {
+      id: "g7-info-3",
+      grade: "7",
+      subject: "info",
+      title: "Bảng tính điện tử (Excel): Công thức & Hàm cơ bản",
+      summary: "Làm quen địa chỉ ô, cách viết công thức bắt đầu bằng dấu = và 4 hàm quen thuộc SUM, AVERAGE, MAX, MIN.",
+      duration: "18 phút",
+      sections: [
+        {
+          icon: "📊",
+          heading: "1. Địa chỉ ô & Quy tắc viết công thức",
+          text: "Trang tính gồm các Cột (A, B, C...) và các Hàng (1, 2, 3...). Giao điểm của cột và hàng tạo thành một Ô tính (ví dụ: B3 là cột B, hàng 3).",
+          formula: "Mọi công thức và hàm trong Excel BẮT BUỘC bắt đầu bằng dấu  =",
+          bullets: [
+            "Các phép toán cơ bản: Cộng (+), Trừ (-), Nhân (*), Chia (/), Lũy thừa (^).",
+            "Địa chỉ vùng dữ liệu viết bằng dấu hai chấm, ví dụ: A1:A5 (từ ô A1 đến ô A5).",
+            "Khi sao chép công thức sang ô khác, địa chỉ ô tương đối sẽ tự động thay đổi theo hàng/cột mới."
+          ]
+        },
+        {
+          icon: "🧮",
+          heading: "2. Bốn hàm tính toán phổ biến nhất",
+          grid: [
+            { title: "=SUM(vùng)", detail: "Tính TỔNG các giá trị số (vd: =SUM(B2:B5))." },
+            { title: "=AVERAGE(vùng)", detail: "Tính TRUNG BÌNH CỘNG các số (vd: =AVERAGE(A1:A3))." },
+            { title: "=MAX(vùng)", detail: "Tìm giá trị LỚN NHẤT trong vùng dữ liệu." },
+            { title: "=MIN(vùng)", detail: "Tìm giá trị NHỎ NHẤT trong vùng dữ liệu." }
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con nắm chắc tư duy dùng địa chỉ ô trong công thức (thay vì nhập số cứng) để bảng tính tự cập nhật khi số liệu đổi.",
+        steps: [
+          "Mở Excel hoặc Google Sheets tạo một bảng điểm giả định 5 môn của con, cho con tự gõ hàm =AVERAGE(...) tính điểm trung bình.",
+          "Thử sửa điểm 1 môn để con thấy kết quả hàm tự nhảy ngay lập tức."
+        ],
+        mistakes: [
+          "Quên dấu '=' ở đầu công thức (khiến Excel hiểu đó là chữ bình thường chứ không tính toán).",
+          "Dùng dấu 'x' hoặc ':' thay vì '*' (nhân) và '/' (chia)."
+        ],
+        realLife: "Tạo bảng tính quản lý tiền tiêu vặt hoặc kế hoạch chi tiêu đi siêu thị cùng gia đình."
+      },
+      quiz: [
+        {
+          question: "Trong phần mềm bảng tính (Excel/Google Sheets), mọi công thức hoặc hàm tính toán đều PHẢI bắt đầu bằng ký tự nào?",
+          options: ["Dấu cộng (+)", "Dấu bằng (=)", "Dấu hai chấm (:)", "Dấu ngoặc đơn (()"],
+          correctIndex: 1,
+          explanation: "Dấu '=' báo cho phần mềm bảng tính biết phía sau là công thức cần tính toán."
+        },
+        {
+          question: "Ô nằm tại giao điểm của cột C và hàng 5 có địa chỉ là gì?",
+          options: ["C5", "5C", "C:5", "5-C"],
+          correctIndex: 0,
+          explanation: "Quy ước viết địa chỉ ô luôn là Tên Cột (chữ cái) viết trước, Số Hàng viết sau → C5."
+        },
+        {
+          question: "Biết giá trị tại các ô A1 = 8, A2 = 9, A3 = 10. Công thức =AVERAGE(A1:A3) cho kết quả là bao nhiêu?",
+          options: ["27", "8", "9", "10"],
+          correctIndex: 2,
+          explanation: "Hàm AVERAGE tính trung bình cộng: (8 + 9 + 10) : 3 = 27 : 3 = 9."
+        },
+        {
+          question: "Để tìm điểm CAO NHẤT trong vùng từ ô B2 đến ô B10, em sử dụng hàm nào?",
+          options: ["=SUM(B2:B10)", "=MIN(B2:B10)", "=AVERAGE(B2:B10)", "=MAX(B2:B10)"],
+          correctIndex: 3,
+          explanation: "MAX tìm giá trị lớn nhất; MIN tìm giá trị nhỏ nhất; SUM tính tổng; AVERAGE tính trung bình."
+        },
+        {
+          question: "Tại ô C1 có công thức =A1+B1. Khi sao chép công thức này xuống ô C2, công thức tại C2 tự động biến đổi thành gì?",
+          options: ["=A1+B1", "=A2+B2", "=C1+C2", "=A1+B2"],
+          correctIndex: 1,
+          explanation: "Khi sao chép xuống 1 hàng, địa chỉ tương đối tự tăng chỉ số hàng lên 1 thành =A2+B2."
+        }
+      ]
+    },
+    {
+      id: "g7-info-4",
+      grade: "7",
+      subject: "info",
+      level: "advanced",
+      title: "Tin học Nâng cao: Thuật toán Tìm kiếm & Sắp xếp (Tin học 7)",
+      summary: "Hiểu bản chất thuật toán Tìm kiếm tuần tự, Tìm kiếm nhị phân và Sắp xếp nổi bọt, Sắp xếp chọn.",
+      duration: "20 phút",
+      sections: [
+        {
+          icon: "🔎",
+          heading: "1. Tìm kiếm tuần tự vs Tìm kiếm nhị phân",
+          grid: [
+            { title: "Tìm kiếm tuần tự", detail: "Duyệt từng phần tử từ đầu đến cuối. Dùng được cho MỌI danh sách (kể cả chưa sắp xếp)." },
+            { title: "Tìm kiếm nhị phân", detail: "Chia đôi danh sách ở vị trí giữa để loại bỏ một nửa mỗi bước. Cực nhanh nhưng BẮT BUỘC danh sách đã sắp xếp!" }
+          ],
+          workedExample: {
+            title: "Ví dụ Tìm kiếm nhị phân: Tìm số 12 trong dãy 15 số [1..15] đã sắp xếp",
+            steps: [
+              "Bước 1: Lấy phần tử chính giữa (vị trí 8, giá trị 8). Vì 12 > 8 nên bỏ nửa bên trái, chỉ tìm ở nửa phải [9..15].",
+              "Bước 2: Phần tử chính giữa của [9..15] là vị trí 12 (giá trị 12). Đã tìm thấy ngay chỉ sau 2 bước!"
+            ]
+          }
+        },
+        {
+          icon: "📶",
+          heading: "2. Thuật toán Sắp xếp cơ bản (Tăng dần)",
+          bullets: [
+            "Sắp xếp nổi bọt (Bubble Sort): So sánh từng cặp 2 phần tử đứng cạnh nhau, nếu số trước > số sau thì đổi chỗ cho nhau (số lớn dần 'nổi' về cuối dãy).",
+            "Sắp xếp chọn (Selection Sort): Mỗi lượt tìm phần tử nhỏ nhất trong phần chưa sắp xếp rồi đưa về đầu phần đó."
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con hình dung sự khác biệt lớn về tốc độ giữa các thuật toán qua trò chơi đoán số quen thuộc.",
+        steps: [
+          "Chơi trò 'Đoán số từ 1 đến 100': Bố/mẹ nghĩ 1 số, con đoán. Mỗi lần đoán, bố mẹ chỉ nói 'Lớn hơn' hoặc 'Nhỏ hơn'. Con sẽ tự khám phá ra chiến thuật chia đôi (Tìm kiếm nhị phân) chỉ mất tối đa 7 lượt đoán!",
+          "Dùng 5 lá bài xáo trộn để con tự tay đổi chỗ từng cặp (Bubble Sort) cho đến khi tăng dần."
+        ],
+        mistakes: [
+          "Áp dụng Tìm kiếm nhị phân lên một danh sách LỘN XỘN chưa sắp xếp là sai hoàn toàn."
+        ],
+        realLife: "Giải thích cho con cách tìm một từ trong cuốn từ điển dày hàng nghìn trang: không ai lật từng trang từ trang 1 mà luôn mở khoảng giữa rồi chia đôi tiếp!"
+      },
+      quiz: [
+        {
+          question: "Thuật toán Tìm kiếm tuần tự (Sequential Search) hoạt động như thế nào?",
+          options: [
+            "Kiểm tra lần lượt từng phần tử từ đầu danh sách cho đến khi thấy hoặc hết danh sách",
+            "Luôn chia danh sách làm đôi ở mỗi bước",
+            "Chỉ kiểm tra phần tử đầu tiên và phần tử cuối cùng",
+            "Sắp xếp lại danh sách trước rồi mới tìm"
+          ],
+          correctIndex: 0,
+          explanation: "Tìm kiếm tuần tự đi từng bước một từ đầu đến cuối danh sách."
+        },
+        {
+          question: "Điều kiện BẮT BUỘC để có thể áp dụng thuật toán Tìm kiếm nhị phân (Binary Search) là gì?",
+          options: [
+            "Danh sách chỉ được phép có tối đa 10 số",
+            "Tất cả các số đều phải là số chẵn",
+            "Danh sách dữ liệu phải được sắp xếp theo thứ tự (tăng dần hoặc giảm dần)",
+            "Danh sách phải chứa toàn chữ cái"
+          ],
+          correctIndex: 2,
+          explanation: "Chỉ khi danh sách đã có thứ tự, việc so sánh với phần tử giữa mới biết chắc chắn nên loại bỏ nửa trái hay nửa phải."
+        },
+        {
+          question: "Cho dãy 15 số đã sắp xếp [1, 2, 3, ..., 15]. Dùng Tìm kiếm nhị phân tìm số 12. Bước 1 so sánh với số ở giữa là 8. Bước tiếp theo ta tìm ở đâu?",
+          options: [
+            "Tìm ở nửa bên trái (từ 1 đến 7)",
+            "Tìm ở nửa bên phải (từ 9 đến 15)",
+            "Bắt đầu tìm lại từ số 1",
+            "Kết luận không tìm thấy"
+          ],
+          correctIndex: 1,
+          explanation: "Vì dãy tăng dần và 12 > 8 nên số 12 chắc chắn nằm ở nửa bên phải từ 9 đến 15."
+        },
+        {
+          question: "Cho dãy số [5, 2, 8, 1]. Dùng Sắp xếp nổi bọt (Bubble Sort) tăng dần, khi xét cặp đầu tiên (5 và 2), thuật toán làm gì?",
+          options: [
+            "Vì 5 > 2 nên đổi chỗ 5 và 2 thành [2, 5, 8, 1]",
+            "Giữ nguyên vị trí vì 5 đứng trước",
+            "Xóa số 2 khỏi danh sách",
+            "Đổi chỗ 5 và 1 ngay lập tức"
+          ],
+          correctIndex: 0,
+          explanation: "Để sắp xếp tăng dần, nếu phần tử đứng trước lớn hơn phần tử đứng liền sau thì đổi chỗ chúng."
+        },
+        {
+          question: "Với danh sách gồm 1.000 phần tử đã sắp xếp, Tìm kiếm nhị phân cần TỐI ĐA khoảng bao nhiêu bước so sánh?",
+          options: ["1.000 bước", "500 bước", "Khoảng 10 bước (vì 2¹⁰ = 1024)", "100 bước"],
+          correctIndex: 2,
+          explanation: "Mỗi bước tìm kiếm nhị phân giảm kích thước tìm kiếm đi một nửa; với 1.000 phần tử chỉ cần tối đa 10 lần chia đôi (2¹⁰ = 1024 > 1000)."
+        }
+      ]
+    },
+
+    // =========================================================
+    // BÀI TẬP MỚI BỔ SUNG - LỚP 5 (TOÁN, TIẾNG VIỆT, TIẾNG ANH, KHOA HỌC)
+    // =========================================================
+    {
+      id: "g5-math-7",
+      grade: "5",
+      subject: "math",
+      title: "Số thập phân: Đọc viết, So sánh & Bốn phép tính",
+      summary: "Hiểu cấu tạo phần nguyên - phần thập phân và mẹo nhân nhẩm, đặt tính chuẩn không lệch dấu phẩy.",
+      duration: "18 phút",
+      sections: [
+        {
+          icon: "🔢",
+          heading: "1. Cấu tạo Số thập phân & Cách so sánh",
+          text: "Số thập phân gồm 2 phần ngăn cách bởi dấu phẩy (,): bên trái là Phần nguyên, bên phải là Phần thập phân.",
+          grid: [
+            { title: "Hàng phần thập phân", detail: "Ngay sau dấu phẩy là hàng phần mười (1/10), tiếp theo là phần trăm (1/100), phần nghìn (1/1000)." },
+            { title: "So sánh nhanh", detail: "So sánh phần nguyên trước. Nếu bằng nhau thì so sánh lần lượt từ hàng phần mười trở đi (vd: 4,3 = 4,30 > 4,29)." }
+          ]
+        },
+        {
+          icon: "🧮",
+          heading: "2. Quy tắc vàng khi Cộng, Trừ, Nhân, Chia",
+          bullets: [
+            "Cộng & Trừ: Đặt tính sao cho các DẤU PHẨY THẲNG CỘT với nhau.",
+            "Nhân với 10, 100, 1000: Dịch dấu phẩy sang PHẢI 1, 2, 3 chữ số (vd: 7,35 × 100 = 735).",
+            "Chia cho 10, 100, 1000: Dịch dấu phẩy sang TRÁI 1, 2, 3 chữ số (vd: 7,35 : 10 = 0,735)."
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con nắm chắc ý nghĩa từng hàng thập phân để không nhầm 4,29 lớn hơn 4,3 chỉ vì 29 > 3.",
+        steps: [
+          "Dạy con mẹo thêm chữ số 0 vào tận cùng bên phải phần thập phân để so sánh dễ dàng: 4,3 = 4,30 và so với 4,29.",
+          "Khi thực hành cộng trừ, nhắc con chấm thẳng dấu phẩy ngay từ lúc đặt tính."
+        ],
+        mistakes: [
+          "Nhầm lẫn 4,29 > 4,3 vì nghĩ số có nhiều chữ số hơn thì lớn hơn.",
+          "Đặt tính cộng lệch dấu phẩy (ví dụ 12,6 + 3,45)."
+        ],
+        realLife: "Cùng con đọc hóa đơn siêu thị hoặc số cân nặng (ví dụ 2,5 kg cam + 1,75 kg táo)."
+      },
+      quiz: [
+        {
+          question: "Giá trị của chữ số 7 trong số thập phân 24,578 là:",
+          options: ["70", "7/10 (7 phần mười)", "7/100 (7 phần trăm)", "7/1000 (7 phần nghìn)"],
+          correctIndex: 2,
+          explanation: "Chữ số 5 ở hàng phần mười, chữ số 7 đứng thứ hai sau dấu phẩy nên thuộc hàng phần trăm (7/100)."
+        },
+        {
+          question: "Trong các số thập phân sau, số nào LỚN NHẤT: 4,25 ; 4,3 ; 4,099 ; 4,29?",
+          options: ["4,25", "4,3", "4,099", "4,29"],
+          correctIndex: 1,
+          explanation: "Viết đều 3 chữ số phần thập phân: 4,300 > 4,290 > 4,250 > 4,099. Vậy 4,3 lớn nhất."
+        },
+        {
+          question: "Kết quả của phép tính 12,6 + 3,45 là:",
+          options: ["4,71", "15,11", "16,05", "15,51"],
+          correctIndex: 2,
+          explanation: "Đặt dấu phẩy thẳng cột: 12,60 + 3,45 = 16,05."
+        },
+        {
+          question: "Kết quả của phép tính nhẩm 7,35 × 100 và 7,35 : 10 lần lượt là:",
+          options: ["735 và 0,735", "73,5 và 0,735", "735 và 73,5", "7350 và 0,0735"],
+          correctIndex: 0,
+          explanation: "Nhân 100 dịch dấu phẩy sang phải 2 chữ số (735); chia 10 dịch sang trái 1 chữ số (0,735)."
+        },
+        {
+          question: "Một mảnh vườn hình chữ nhật có chiều dài 12,5 m và chiều rộng 8 m. Diện tích mảnh vườn là:",
+          options: ["96 m²", "100 m²", "10 m²", "20,5 m²"],
+          correctIndex: 1,
+          explanation: "Diện tích = 12,5 × 8 = 100 (m²)."
+        }
+      ]
+    },
+    {
+      id: "g5-van-5",
+      grade: "5",
+      subject: "van",
+      title: "Danh từ, Động từ, Tính từ & Mở rộng câu",
+      summary: "Phân biệt chính xác 3 từ loại cơ bản và cách dùng trạng ngữ, dấu phẩy làm câu văn sinh động.",
+      duration: "15 phút",
+      sections: [
+        {
+          icon: "📝",
+          heading: "1. Ba nhóm từ loại quan trọng nhất",
+          grid: [
+            { title: "Danh từ", detail: "Chỉ người, vật, hiện tượng, khái niệm (học sinh, bàn ghế, cơn mưa, niềm vui)." },
+            { title: "Động từ", detail: "Chỉ hoạt động, trạng thái (chạy, học bài, suy nghĩ, ngủ)." },
+            { title: "Tính từ", detail: "Chỉ đặc điểm, tính chất (xanh biếc, chăm chỉ, vàng rực, nhanh nhẹn)." },
+            { title: "Trạng ngữ", detail: "Bổ sung thời gian, nơi chốn, nguyên nhân, cách thức (đứng đầu hoặc cuối câu)." }
+          ]
+        },
+        {
+          icon: "✨",
+          heading: "2. Cách mở rộng câu hay bằng Tính từ & Trạng ngữ",
+          workedExample: {
+            title: "Nâng cấp một câu văn đơn giản",
+            steps: [
+              "Câu gốc: Hoa cúc nở.",
+              "Thêm trạng ngữ & tính từ: 'Mỗi độ thu về, những bông hoa cúc vàng rực lại nở rộ dưới ánh nắng dịu nhẹ.'"
+            ]
+          }
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con phân biệt rõ từ loại để đặt câu đúng ngữ pháp và biết miêu tả giàu hình ảnh.",
+        steps: [
+          "Đố nhanh với con: Bố/mẹ nói một danh từ (ví dụ 'dòng sông'), con tìm 3 tính từ miêu tả phù hợp ('hiền hòa', 'uốn lượn', 'trong xanh').",
+          "Nhắc con kiểm tra dấu phẩy sau thành phần trạng ngữ đứng ở đầu câu."
+        ],
+        mistakes: [
+          "Nhầm lẫn tính từ chỉ trạng thái cảm xúc với động từ (có thể thử ghép 'rất + từ': ghép được thường là tính từ như 'rất đẹp', 'rất chăm chỉ')."
+        ],
+        realLife: "Cùng con sửa 2 câu viết trong nhật ký hằng ngày thành câu có thêm trạng ngữ và tính từ gợi tả."
+      },
+      quiz: [
+        {
+          question: "Từ nào sau đây là ĐỘNG TỪ?",
+          options: ["Xanh tươi", "Chạy nhảy", "Bàn học", "Dịu dàng"],
+          correctIndex: 1,
+          explanation: "'Chạy nhảy' chỉ hoạt động của con người, nên là động từ. 'Bàn học' là danh từ; 'xanh tươi', 'dịu dàng' là tính từ."
+        },
+        {
+          question: "Trong câu 'Những bông hoa cúc vàng rực nở rộ dưới nắng sớm.', từ 'vàng rực' thuộc từ loại nào?",
+          options: ["Danh từ", "Động từ", "Tính từ", "Đại từ"],
+          correctIndex: 2,
+          explanation: "'Vàng rực' miêu tả đặc điểm màu sắc nổi bật của hoa cúc nên là tính từ."
+        },
+        {
+          question: "Cặp từ 'chăm chỉ' và 'siêng năng' là cặp từ gì?",
+          options: ["Từ đồng nghĩa", "Từ trái nghĩa", "Từ đồng âm", "Từ nhiều nghĩa"],
+          correctIndex: 0,
+          explanation: "Cả hai từ đều có nghĩa giống nhau (chỉ sự cần cù, chịu khó) nên là cặp từ đồng nghĩa."
+        },
+        {
+          question: "Câu nào sử dụng dấu phẩy ĐÚNG để ngăn cách các từ ngữ cùng làm nhiệm vụ liệt kê?",
+          options: [
+            "Trên bàn học, có sách vở, bút mực, và thước kẻ.",
+            "Trên bàn học có sách, vở, bút mực và thước kẻ.",
+            "Trên, bàn học có sách vở bút mực và thước kẻ.",
+            "Trên bàn học có, sách, vở, bút mực và thước kẻ."
+          ],
+          correctIndex: 1,
+          explanation: "Dấu phẩy ngăn cách đều các danh từ liệt kê: sách, vở, bút mực (không tách giữa chủ ngữ-vị ngữ bừa bãi)."
+        },
+        {
+          question: "Trong câu 'Mùa xuân, cây cối đâm chồi nảy lộc.', bộ phận 'Mùa xuân' giữ chức vụ gì?",
+          options: ["Chủ ngữ", "Vị ngữ", "Định ngữ", "Trạng ngữ chỉ thời gian"],
+          correctIndex: 3,
+          explanation: "'Mùa xuân' trả lời cho câu hỏi 'Khi nào?' và đứng trước dấu phẩy nên là trạng ngữ chỉ thời gian."
+        }
+      ]
+    },
+    {
+      id: "g5-eng-5",
+      grade: "5",
+      subject: "eng",
+      title: "Modal Verbs (Can / Must / Should) & Present Continuous",
+      summary: "Dùng đúng động từ khiếm khuyết đưa ra lời khuyên, quy tắc và thì Hiện tại tiếp diễn cho hành động đang xảy ra.",
+      duration: "15 phút",
+      sections: [
+        {
+          icon: "🗣️",
+          heading: "1. Động từ khiếm khuyết (Can / Must / Should)",
+          text: "Sau Can, Must, Should luôn dùng động từ NGUYÊN MẪU (không thêm s/es/ing/to).",
+          vocab: [
+            { word: "You should brush your teeth twice a day.", meaning: "Bạn NÊN đánh răng hai lần mỗi ngày. (Lời khuyên)" },
+            { word: "Students mustn't run in the hallways.", meaning: "Học sinh KHÔNG ĐƯỢC chạy ở hành lang. (Quy định cấm)" },
+            { word: "Can you swim? — Yes, I can.", meaning: "Bạn có biết bơi không? — Có, mình biết. (Khả năng)" }
+          ]
+        },
+        {
+          icon: "⏱️",
+          heading: "2. Thì Hiện tại tiếp diễn (Present Continuous)",
+          text: "Diễn tả hành động ĐANG xảy ra ngay lúc nói (dấu hiệu: now, right now, at the moment, Look!, Listen!).",
+          formula: "S + am / is / are + V-ing"
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con phân biệt rõ thói quen hằng ngày (Hiện tại đơn) với việc đang diễn ra ngay trước mắt (Hiện tại tiếp diễn).",
+        steps: [
+          "Cho con bấm nút nghe phát âm mẫu và lặp lại theo 3 mẫu câu trên.",
+          "Chỉ vào một người trong nhà đang làm việc gì đó và hỏi con: 'What is Mom/Dad doing right now?' để con trả lời bằng am/is/are + V-ing."
+        ],
+        mistakes: [
+          "Quên động từ tobe (am/is/are) khi chia thì tiếp diễn (viết 'She drawing' là sai; phải là 'She is drawing').",
+          "Thêm 'to' sau should/must/can (viết 'should to brush' là sai)."
+        ],
+        realLife: "Cùng con đặt 3 quy tắc gia đình bằng tiếng Anh dùng 'must' hoặc 'should' dán ở góc học tập."
+      },
+      quiz: [
+        {
+          question: "Look! The boys ______ football in the schoolyard right now.",
+          options: ["play", "plays", "are playing", "played"],
+          correctIndex: 2,
+          explanation: "Có từ 'Look!' và 'right now' báo hiệu thì Hiện tại tiếp diễn; chủ ngữ 'The boys' (số nhiều) dùng 'are playing'."
+        },
+        {
+          question: "You ______ brush your teeth twice a day to keep them healthy.",
+          options: ["mustn't", "should", "shouldn't", "can't"],
+          correctIndex: 1,
+          explanation: "'should' dùng để đưa ra lời khuyên nên làm việc tốt cho sức khỏe."
+        },
+        {
+          question: "Students ______ run in the hallways because it is very dangerous.",
+          options: ["should", "can", "must", "mustn't"],
+          correctIndex: 3,
+          explanation: "'mustn't' nghĩa là không được phép (quy tắc cấm vì nguy hiểm)."
+        },
+        {
+          question: "What is Linda doing now? — She ______ a picture for her mother.",
+          options: ["is drawing", "draws", "drawing", "draw"],
+          correctIndex: 0,
+          explanation: "Hỏi 'is doing now' trả lời bằng Hiện tại tiếp diễn: 'She is drawing'."
+        },
+        {
+          question: "'Can your little brother ride a bike?' — Chọn câu trả lời ĐÚNG ngữ pháp:",
+          options: ["Yes, he does.", "Yes, he can.", "Yes, he is.", "Yes, I can."],
+          correctIndex: 1,
+          explanation: "Câu hỏi dùng 'Can' và chủ ngữ 'your little brother' (nam, số ít = he) → 'Yes, he can.'"
+        }
+      ]
+    },
+    {
+      id: "g5-chem-5",
+      grade: "5",
+      subject: "chem",
+      title: "Không khí, Vòng tuần hoàn Nước & Năng lượng sạch",
+      summary: "Tìm hiểu thành phần không khí, sự ngưng tụ - bay hơi của nước và nguyên tắc 3R bảo vệ môi trường.",
+      duration: "15 phút",
+      sections: [
+        {
+          icon: "🌬️",
+          heading: "1. Không khí gồm những khí gì?",
+          text: "Không khí sạch không màu, không mùi, không vị và là hỗn hợp nhiều chất khí:",
+          grid: [
+            { title: "Khí Nitơ (~78%)", detail: "Chiếm tỉ lệ lớn nhất trong không khí, giúp điều hòa sự cháy." },
+            { title: "Khí Oxygen (~21%)", detail: "Duy trì sự hô hấp của sinh vật và duy trì sự cháy." },
+            { title: "Khí khác (~1%)", detail: "Khí Carbon dioxide (CO₂), hơi nước, khí hiếm và bụi." },
+            { title: "Vòng tuần hoàn nước", detail: "Nước bay hơi → lên cao gặp lạnh NGƯNG TỤ thành mây → rơi xuống thành mưa." }
+          ]
+        },
+        {
+          icon: "♻️",
+          heading: "2. Năng lượng tái tạo & Nguyên tắc 3R",
+          bullets: [
+            "Năng lượng sạch (tái tạo): Năng lượng Mặt Trời, Gió, Nước chảy (thủy điện) — không gây ô nhiễm khói bụi như than đá.",
+            "Nguyên tắc 3R giảm rác thải nhựa: Reduce (Tiết giảm) – Reuse (Tái sử dụng) – Recycle (Tái chế)."
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con gắn kiến thức khoa học tự nhiên với hành động bảo vệ môi trường ngay trong sinh hoạt gia đình.",
+        steps: [
+          "Khi đun nước sôi (có người lớn bên cạnh), cho con quan sát hơi nước bốc lên gặp nắp vung lạnh sẽ ngưng tụ thành giọt nước rơi xuống.",
+          "Cùng con phân loại chai nhựa, giấy bìa ở nhà để thực hành nguyên tắc 3R."
+        ],
+        mistakes: [
+          "Nhiều bạn nhầm Oxygen là khí chiếm nhiều nhất trong không khí (thực ra Nitơ mới chiếm 78%, Oxygen chiếm 21%)."
+        ],
+        realLife: "Mang theo bình nước cá nhân thay cho chai nhựa dùng một lần khi đi dã ngoại hoặc đi học."
+      },
+      quiz: [
+        {
+          question: "Chất khí nào chiếm tỉ lệ thể tích LỚN NHẤT trong không khí (khoảng 78%)?",
+          options: ["Khí Oxygen", "Khí Nitơ (Nitrogen)", "Khí Carbon dioxide", "Hơi nước"],
+          correctIndex: 1,
+          explanation: "Không khí gồm khoảng 78% khí Nitơ, 21% khí Oxygen và 1% các khí khác."
+        },
+        {
+          question: "Hơi nước bay lên cao gặp lạnh rồi biến thành những giọt nước nhỏ tạo nên đám mây gọi là hiện tượng gì?",
+          options: ["Đông đặc", "Nóng chảy", "Ngưng tụ", "Hòa tan"],
+          correctIndex: 2,
+          explanation: "Chuyển từ thể khí (hơi) sang thể lỏng khi gặp lạnh là hiện tượng ngưng tụ."
+        },
+        {
+          question: "Nguồn năng lượng nào sau đây là năng lượng SẠCH, tái tạo và thân thiện với môi trường?",
+          options: [
+            "Năng lượng mặt trời và năng lượng gió",
+            "Đốt than đá",
+            "Đốt dầu mỏ",
+            "Đốt túi nilon"
+          ],
+          correctIndex: 0,
+          explanation: "Năng lượng mặt trời và năng lượng gió là nguồn tái tạo vô tận và không thải khí độc."
+        },
+        {
+          question: "Biện pháp nào giúp bảo vệ đất trồng ở vùng đồi núi khỏi bị xói mòn, rửa trôi?",
+          options: [
+            "Chặt phá hết cây rừng",
+            "Xả nước thải trực tiếp ra đất",
+            "Chôn thật nhiều túi nilon xuống đất",
+            "Trồng cây gây rừng và làm ruộng bậc thang"
+          ],
+          correctIndex: 3,
+          explanation: "Rễ cây rừng giúp giữ đất, giữ nước và ruộng bậc thang giảm tốc độ dòng chảy chống xói mòn."
+        },
+        {
+          question: "Nguyên tắc 3R để giảm rác thải nhựa gồm ba hành động nào?",
+          options: [
+            "Đốt bỏ - Chôn lấp - Vứt ra sông",
+            "Tiết giảm (Reduce) - Tái sử dụng (Reuse) - Tái chế (Recycle)",
+            "Mua thêm - Dùng một lần - Vứt đi",
+            "Chỉ dùng túi nilon mới"
+          ],
+          correctIndex: 1,
+          explanation: "3R là viết tắt của Reduce (Giảm thiểu) - Reuse (Tái sử dụng) - Recycle (Tái chế)."
+        }
+      ]
+    },
+
+    // =========================================================
+    // BÀI TẬP MỚI BỔ SUNG - LỚP 7 (TOÁN, NGỮ VĂN, TIẾNG ANH, KHTN 7)
+    // =========================================================
+    {
+      id: "g7-math-9",
+      grade: "7",
+      subject: "math",
+      title: "Thống kê, Biểu đồ & Xác suất của biến cố (Toán 7)",
+      summary: "Chọn đúng loại biểu đồ thống kê và tính xác suất thực nghiệm, xác suất biến cố ngẫu nhiên.",
+      duration: "18 phút",
+      sections: [
+        {
+          icon: "📈",
+          heading: "1. Chọn đúng loại Biểu đồ thống kê",
+          grid: [
+            { title: "Biểu đồ hình quạt tròn", detail: "Dùng để biểu diễn TỈ LỆ PHẦN TRĂM (%) của các thành phần trong một tổng thể (100%)." },
+            { title: "Biểu đồ đoạn thẳng", detail: "Dùng để biểu diễn sự THAY ĐỔI của một đại lượng theo thời gian (qua các tháng, các năm)." }
+          ]
+        },
+        {
+          icon: "🎲",
+          heading: "2. Biến cố & Xác suất",
+          formula: "Xác suất P(A) = (Số kết quả thuận lợi cho A) / (Tổng số kết quả có thể xảy ra)",
+          bullets: [
+            "Biến cố CHẮC CHẮN luôn xảy ra → Xác suất bằng 1.",
+            "Biến cố KHÔNG THỂ không bao giờ xảy ra → Xác suất bằng 0.",
+            "Xác suất của mọi biến cố ngẫu nhiên luôn nằm từ 0 đến 1 (0 ≤ P(A) ≤ 1)."
+          ],
+          workedExample: {
+            title: "Ví dụ: Gieo một con xúc xắc 6 mặt cân đối một lần",
+            steps: [
+              "Tổng số kết quả có thể xảy ra là 6 (mặt 1, 2, 3, 4, 5, 6 chấm).",
+              "Kết quả thuận lợi cho biến cố 'Xuất hiện mặt chẵn' là 3 (mặt 2, 4, 6).",
+              "Xác suất P = 3/6 = 1/2 (hay 50%)."
+            ]
+          }
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con làm quen với tư duy dữ liệu và xác suất gần gũi trong đời sống (xem biểu đồ, dự đoán khả năng xảy ra).",
+        steps: [
+          "Cho con thử tung một đồng xu 20 lần, ghi lại số lần mặt Ngửa và tự tính tỷ số (số lần Ngửa / 20) — đó chính là xác suất thực nghiệm.",
+          "Cùng con đọc một biểu đồ hình tròn trên báo hoặc sách về tỉ lệ thời gian trong ngày (học, ngủ, vui chơi)."
+        ],
+        mistakes: [
+          "Tính ra xác suất lớn hơn 1 hoặc số âm (xác suất LUÔN từ 0 đến 1).",
+          "Nhầm biểu đồ quạt tròn (tỉ lệ %) với biểu đồ đoạn thẳng (xu hướng theo thời gian)."
+        ],
+        realLife: "Tính xác suất rút trúng lá bài Át từ bộ bài hoặc bốc thăm chia nhóm ở lớp."
+      },
+      quiz: [
+        {
+          question: "Loại biểu đồ nào thích hợp nhất để biểu diễn TỈ LỆ PHẦN TRĂM sở thích các môn thể thao của học sinh khối 7?",
+          options: ["Biểu đồ đoạn thẳng", "Bảng số liệu thô", "Biểu đồ hình quạt tròn", "Đồ thị đường thẳng y = ax"],
+          correctIndex: 2,
+          explanation: "Biểu đồ hình quạt tròn chuyên dùng thể hiện cơ cấu, tỉ lệ % các thành phần trên tổng thể 100%."
+        },
+        {
+          question: "Tung một đồng xu cân đối 20 lần, thấy có 11 lần xuất hiện mặt Ngửa và 9 lần mặt Sấp. Xác suất thực nghiệm xuất hiện mặt Ngửa là:",
+          options: ["9/20", "11/20", "1/2", "11/9"],
+          correctIndex: 1,
+          explanation: "Xác suất thực nghiệm = (Số lần xuất hiện mặt Ngửa) : (Tổng số lần tung) = 11/20."
+        },
+        {
+          question: "Gieo một con xúc xắc 6 mặt cân đối một lần. Xác suất của biến cố 'Xuất hiện mặt có số chấm CHẴN' là:",
+          options: ["1/2", "1/3", "1/6", "2/3"],
+          correctIndex: 0,
+          explanation: "Có 3 mặt chẵn (2, 4, 6) trên tổng số 6 mặt. Xác suất = 3/6 = 1/2."
+        },
+        {
+          question: "Một hộp kín đựng 4 bi xanh, 3 bi đỏ và 3 bi vàng. Lấy ngẫu nhiên 1 viên bi. Biến cố nào là biến cố CHẮC CHẮN?",
+          options: [
+            "Lấy được viên bi màu xanh",
+            "Lấy được viên bi màu tím",
+            "Lấy được viên bi màu đỏ",
+            "Lấy được viên bi có màu xanh, đỏ hoặc vàng"
+          ],
+          correctIndex: 3,
+          explanation: "Trong hộp chỉ có 3 màu xanh, đỏ, vàng nên kiểu gì cũng lấy được một trong 3 màu đó (chắc chắn 100%)."
+        },
+        {
+          question: "Xác suất của một biến cố KHÔNG THỂ (ví dụ: gieo xúc xắc 6 mặt ra mặt 7 chấm) bằng bao nhiêu?",
+          options: ["0", "1", "1/7", "6"],
+          correctIndex: 0,
+          explanation: "Biến cố không thể có 0 kết quả thuận lợi nên xác suất luôn bằng 0."
+        }
+      ]
+    },
+    {
+      id: "g7-van-5",
+      grade: "7",
+      subject: "van",
+      title: "Số từ, Phó từ & Mạch lạc, Liên kết văn bản (Ngữ văn 7)",
+      summary: "Phân biệt số từ - phó từ và nắm cách giữ đoạn văn mạch lạc, liên kết chặt chẽ.",
+      duration: "15 phút",
+      sections: [
+        {
+          icon: "📚",
+          heading: "1. Số từ và Phó từ",
+          grid: [
+            { title: "Số từ", detail: "Chỉ số lượng (một, hai, ba, một vài...) đứng trước danh từ hoặc chỉ thứ tự (thứ nhất, tầng ba) đứng sau danh từ." },
+            { title: "Phó từ", detail: "Chuyên đi kèm động từ hoặc tính từ để bổ sung ý nghĩa (đã, đang, sẽ, rất, lắm, quá, không, đừng, cũng...)." }
+          ]
+        },
+        {
+          icon: "🔗",
+          heading: "2. Tính mạch lạc và Liên kết trong đoạn văn",
+          bullets: [
+            "Tính mạch lạc: Các câu trong đoạn cùng hướng về một chủ đề thống nhất và sắp xếp theo trình tự hợp lý (thời gian, không gian hoặc nhân quả).",
+            "Phép liên kết thường dùng: Phép lặp (lặp lại từ khóa), Phép thế (dùng 'cô ấy', 'điều đó' thay thế), Phép nối (dùng 'vì vậy', 'tuy nhiên', 'ngoài ra')."
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con làm chủ các kiến thức Tiếng Việt trọng tâm lớp 7 để tránh viết văn rời rạc, lan man.",
+        steps: [
+          "Khi đọc bài văn con viết, kiểm tra xem câu mở đoạn và các câu sau có cùng nói về 1 ý chính hay bị lạc đề không.",
+          "Khuyến khích con dùng phép thế và từ nối hợp lý thay vì lặp đi lặp lại một tên riêng ở đầu mọi câu."
+        ],
+        mistakes: [
+          "Nhầm lẫn phó từ chỉ mức độ ('rất', 'quá', 'lắm') hoặc thời gian ('đã', 'đang', 'sẽ') với danh từ/tính từ."
+        ],
+        realLife: "Cùng con gạch chân các từ nối và từ thay thế trong một bài báo ngắn."
+      },
+      quiz: [
+        {
+          question: "Trong câu 'Cả ba bạn học sinh đều rất chăm chỉ.', từ 'ba' và từ 'rất' lần lượt là từ loại gì?",
+          options: [
+            "Phó từ và Danh từ",
+            "Số từ và Phó từ",
+            "Tính từ và Động từ",
+            "Số từ và Đại từ"
+          ],
+          correctIndex: 1,
+          explanation: "'Ba' đứng trước danh từ 'bạn học sinh' chỉ số lượng là Số từ; 'rất' bổ sung mức độ cho tính từ 'chăm chỉ' là Phó từ."
+        },
+        {
+          question: "Nhóm phó từ 'đã, đang, sẽ' bổ sung ý nghĩa gì cho động từ/tính từ đi kèm?",
+          options: [
+            "Ý nghĩa về thời gian",
+            "Ý nghĩa về mức độ",
+            "Ý nghĩa về phủ định",
+            "Ý nghĩa về sự tiếp diễn"
+          ],
+          correctIndex: 0,
+          explanation: "'Đã' (quá khứ), 'đang' (hiện tại), 'sẽ' (tương lai) bổ sung ý nghĩa quan hệ thời gian."
+        },
+        {
+          question: "Hai câu: 'Lan rất thích đọc sách. Cô bé thường dành 30 phút mỗi tối ở thư viện.' được liên kết bằng phép gì?",
+          options: [
+            "Phép nối",
+            "Phép đối lập",
+            "Phép thế ('Cô bé' thay cho 'Lan')",
+            "Không có liên kết"
+          ],
+          correctIndex: 2,
+          explanation: "Cụm từ 'Cô bé' ở câu 2 thay thế cho danh từ riêng 'Lan' ở câu 1 → đây là Phép thế."
+        },
+        {
+          question: "Các câu trong một đoạn văn đều hướng vào một chủ đề chung và sắp xếp theo trình tự hợp lý gọi là tính chất gì?",
+          options: ["Tính hài hước", "Tính mạch lạc", "Tính ẩn dụ", "Tính vần điệu"],
+          correctIndex: 1,
+          explanation: "Tính mạch lạc là sự thống nhất chủ đề và logic trình tự giữa các câu, các đoạn."
+        },
+        {
+          question: "Câu nào dưới đây có từ chỉ số lượng ước chừng?",
+          options: [
+            "Tôi chỉ mang theo một vài quyển vở.",
+            "Lớp 7A có đúng 40 học sinh.",
+            "Em đứng ở vị trí thứ hai trong hàng.",
+            "Bàn học có bốn chân."
+          ],
+          correctIndex: 0,
+          explanation: "'Một vài' chỉ số lượng không xác định chính xác (ước chừng)."
+        }
+      ]
+    },
+    {
+      id: "g7-eng-5",
+      grade: "7",
+      subject: "eng",
+      title: "Verbs of Liking (V-ing), Simple Future & Prepositions",
+      summary: "Dùng chuẩn cấu trúc sở thích (love/enjoy/hate + V-ing), thì Tương lai đơn và giới từ in/on/at.",
+      duration: "15 phút",
+      sections: [
+        {
+          icon: "❤️",
+          heading: "1. Động từ chỉ sự yêu thích / ghét + V-ing",
+          text: "Sau các động từ chỉ cảm xúc (like, love, enjoy, fancy, hate, detest, dislike) ta dùng V-ing (hoặc danh từ).",
+          vocab: [
+            { word: "My sister enjoys reading comic books.", meaning: "Chị/em gái tôi thích đọc truyện tranh." },
+            { word: "Minh hates getting up early on cold days.", meaning: "Minh ghét việc dậy sớm vào những ngày trời lạnh." },
+            { word: "We will visit a robotics exhibition next Saturday.", meaning: "Chúng tôi sẽ đi tham quan triển lãm robot vào thứ Bảy tới." }
+          ]
+        },
+        {
+          icon: "🕒",
+          heading: "2. Ôn nhanh Giới từ thời gian (AT - ON - IN) & Thì Tương lai",
+          bullets: [
+            "AT + giờ chính xác (at 8:30 a.m., at noon, at night).",
+            "ON + ngày/thứ (on Sunday, on Sunday morning, on May 1st).",
+            "IN + tháng/mùa/năm/buổi (in June, in summer, in 2026, in the morning).",
+            "Tương lai đơn: S + will + V(nguyên mẫu) dùng cho dự đoán hoặc quyết định ngay lúc nói."
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con nắm chắc quy tắc thêm -ing sau động từ chỉ sở thích và không nhầm giới từ ON với IN khi có tên thứ.",
+        steps: [
+          "Nhắc con mẹo: Hễ thấy tên THỨ trong tuần (dù có 'morning/afternoon/evening' đi sau như 'Sunday morning') thì VẪN dùng ON!",
+          "Cho con nghe và nói thành tiếng các câu về sở thích của từng thành viên trong gia đình."
+        ],
+        mistakes: [
+          "Dùng 'in Sunday morning' thay vì 'on Sunday morning'.",
+          "Quên biến đổi V-ing sau enjoy/hate (viết 'enjoy read' thay vì 'enjoy reading')."
+        ],
+        realLife: "Hỏi con bằng tiếng Anh về kế hoạch cuối tuần: 'What will you do this weekend?'."
+      },
+      quiz: [
+        {
+          question: "My sister enjoys ______ comic books in her free time.",
+          options: ["read", "to read", "reading", "reads"],
+          correctIndex: 2,
+          explanation: "Cấu trúc: enjoy + V-ing (thích làm việc gì đó) → 'reading'."
+        },
+        {
+          question: "We ______ a robotics exhibition at school next Saturday.",
+          options: ["visited", "will visit", "visiting", "visits"],
+          correctIndex: 1,
+          explanation: "'next Saturday' (thứ Bảy tới) chỉ tương lai → dùng 'will visit'."
+        },
+        {
+          question: "Let's meet ______ 8:30 a.m. ______ Sunday morning!",
+          options: ["at / on", "on / in", "at / in", "in / on"],
+          correctIndex: 0,
+          explanation: "Trước giờ (8:30 a.m.) dùng 'at'; trước ngày/thứ có buổi (Sunday morning) dùng 'on'."
+        },
+        {
+          question: "Minh hates ______ up early on cold winter days.",
+          options: ["get", "gets", "got", "getting"],
+          correctIndex: 3,
+          explanation: "Sau động từ chỉ thái độ 'hate' dùng V-ing (cần gấp đôi phụ âm 't' → 'getting')."
+        },
+        {
+          question: "Chọn câu hỏi ĐÚNG ngữ pháp về kế hoạch cuối tuần:",
+          options: [
+            "What you will do this weekend?",
+            "What will you doing this weekend?",
+            "What will you do this weekend?",
+            "What did you will do this weekend?"
+          ],
+          correctIndex: 2,
+          explanation: "Câu hỏi với thì Tương lai đơn đảo 'will' lên trước chủ ngữ và giữ động từ nguyên mẫu 'do'."
+        }
+      ]
+    },
+    {
+      id: "g7-chem-5",
+      grade: "7",
+      subject: "chem",
+      title: "Tốc độ, Âm thanh & Ánh sáng (KHTN 7 Tổng hợp)",
+      summary: "Nắm công thức tính tốc độ, quy đổi km/h ↔ m/s, sự truyền âm và định luật phản xạ ánh sáng.",
+      duration: "18 phút",
+      sections: [
+        {
+          icon: "🚀",
+          heading: "1. Tốc độ & Cách đổi đơn vị chuẩn",
+          formula: "v = s / t     |     Đổi nhanh:  1 m/s = 3,6 km/h   (km/h → m/s chia cho 3,6)",
+          workedExample: {
+            title: "Ví dụ: Ô tô đi quãng đường 108 km trong 2 giờ",
+            steps: [
+              "Tốc độ theo km/h: v = 108 : 2 = 54 km/h.",
+              "Đổi sang đơn vị m/s: 54 : 3,6 = 15 m/s."
+            ]
+          }
+        },
+        {
+          icon: "🔊",
+          heading: "2. Âm thanh & Ánh sáng (KHTN 7)",
+          bullets: [
+            "Âm thanh truyền được qua Rắn, Lỏng, Khí (nhanh nhất trong chất Rắn) và KHÔNG truyền được trong CHÂN KHÔNG.",
+            "Tần số dao động (Hz) càng lớn → âm phát ra càng BỔNG (cao); Biên độ dao động càng lớn → âm càng TO.",
+            "Định luật phản xạ ánh sáng: Tia phản xạ nằm trong mặt phẳng chứa tia tới và pháp tuyến; Góc phản xạ luôn BẰNG góc tới (i' = i)."
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con nắm chắc 3 mảng Vật lý cốt lõi trong môn Khoa học Tự nhiên lớp 7 để giải bài tập tính toán và trắc nghiệm.",
+        steps: [
+          "Nhắc con mẹo đổi nhanh km/h sang m/s bằng cách chia cho 3,6 (nhẩm: 36 km/h = 10 m/s; 54 km/h = 15 m/s; 72 km/h = 20 m/s).",
+          "Dùng đèn pin chiếu vào chiếc gương nhỏ để con tự quan sát góc tới bằng góc phản xạ."
+        ],
+        mistakes: [
+          "Nhầm giữa Độ cao (do Tần số quyết định) và Độ to (do Biên độ quyết định) của âm thanh.",
+          "Nhầm góc tới là góc hợp bởi tia tới với MẶT GƯƠNG (thực ra góc tới là góc hợp bởi tia tới với đường PHÁP TUYẾN vuông góc mặt gương!)."
+        ],
+        realLife: "Giải thích tại sao ở ngoài khoảng không vũ trụ (chân không), các phi hành gia không thể nghe trực tiếp giọng nói của nhau mà phải dùng bộ đàm sóng vô tuyến."
+      },
+      quiz: [
+        {
+          question: "Công thức tính tốc độ v theo quãng đường s và thời gian t là:",
+          options: ["v = s / t", "v = s × t", "v = t / s", "v = s + t"],
+          correctIndex: 0,
+          explanation: "Tốc độ bằng quãng đường đi được chia cho thời gian đi hết quãng đường đó (v = s / t)."
+        },
+        {
+          question: "Một ô tô đi quãng đường 108 km hết 2 giờ. Tốc độ của ô tô tính theo đơn vị m/s là bao nhiêu?",
+          options: ["54 m/s", "30 m/s", "15 m/s", "10 m/s"],
+          correctIndex: 2,
+          explanation: "v = 108 / 2 = 54 km/h. Đổi sang m/s: 54 : 3,6 = 15 m/s."
+        },
+        {
+          question: "Môi trường nào sau đây KHÔNG truyền được âm thanh?",
+          options: ["Chất rắn (thép, gỗ)", "Chất lỏng (nước)", "Chất khí (không khí)", "Chân không"],
+          correctIndex: 3,
+          explanation: "Sóng âm cần có các hạt vật chất dao động để truyền đi, nên không truyền được trong chân không."
+        },
+        {
+          question: "Theo định luật phản xạ ánh sáng, nếu tia tới hợp với pháp tuyến tại điểm tới một góc 35°, thì góc phản xạ bằng:",
+          options: ["55°", "35°", "70°", "90°"],
+          correctIndex: 1,
+          explanation: "Góc phản xạ luôn bằng góc tới: i' = i = 35°."
+        },
+        {
+          question: "Khi nguồn âm dao động với tần số càng LỚN, âm phát ra sẽ như thế nào?",
+          options: ["Âm càng trầm", "Âm càng nhỏ", "Âm càng bổng (âm cao)", "Âm truyền chậm lại"],
+          correctIndex: 2,
+          explanation: "Tần số dao động quyết định độ cao của âm: tần số lớn → âm bổng (cao); tần số nhỏ → âm trầm (thấp)."
         }
       ]
     }
