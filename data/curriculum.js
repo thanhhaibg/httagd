@@ -4406,6 +4406,877 @@ window.CURRICULUM = {
           explanation: "Tần số dao động quyết định độ cao của âm: tần số lớn → âm bổng (cao); tần số nhỏ → âm trầm (thấp)."
         }
       ]
+    },
+
+    // =========================================================
+    // ĐỢT CẬP NHẬT MỚI (01/01/2027) - LỚP 5 (ĐỦ 5 MÔN)
+    // =========================================================
+    {
+      id: "g5-math-8",
+      grade: "5",
+      subject: "math",
+      title: "Đổi đơn vị đo: Độ dài, Khối lượng, Diện tích, Thể tích & Thời gian",
+      summary: "Thuộc nằm lòng bảng quy đổi km - tấn - ha - m³ - lít - giờ và mẹo tránh sai chữ số 0.",
+      duration: "18 phút",
+      sections: [
+        {
+          icon: "📏",
+          heading: "1. Quy luật số chữ số 0 khi đổi đơn vị",
+          grid: [
+            { title: "Độ dài & Khối lượng (mỗi bậc ×10)", detail: "1 km = 1 000 m; 1 m = 10 dm = 100 cm = 1 000 mm. 1 tấn = 10 tạ = 100 yến = 1 000 kg." },
+            { title: "Diện tích (mỗi bậc ×100)", detail: "1 m² = 100 dm² = 10 000 cm². Đặc biệt: 1 ha = 10 000 m² và 1 km² = 100 ha." },
+            { title: "Thể tích (mỗi bậc ×1 000)", detail: "1 m³ = 1 000 dm³ = 1 000 000 cm³. Mẹo nhớ: 1 dm³ = 1 lít!" },
+            { title: "Thời gian (hệ 60)", detail: "1 giờ = 60 phút; 1 phút = 60 giây. Muốn đổi giờ thập phân sang phút: lấy số giờ × 60." }
+          ]
+        },
+        {
+          icon: "✍️",
+          heading: "2. Ví dụ mẫu tránh nhầm lẫn số 0",
+          workedExample: {
+            title: "Đổi 3 tấn 45 kg sang tấn và 1,25 giờ sang phút",
+            steps: [
+              "Vì 1 tấn = 1 000 kg (3 chữ số 0), nên 45 kg = 45/1 000 tấn = 0,045 tấn.",
+              "Gộp lại: 3 tấn 45 kg = 3,045 tấn (KHÔNG phải 3,45 tấn!).",
+              "Đổi 1,25 giờ sang phút: 1,25 × 60 = 75 phút (bằng 1 giờ 15 phút)."
+            ]
+          }
+        },
+        {
+          icon: "💡",
+          heading: "Mẹo chống sai dấu phẩy",
+          tip: "Đổi từ đơn vị LỚN → BÉ thì NHÂN (số to lên). Đổi từ đơn vị BÉ → LỚN thì CHIA (số nhỏ đi)."
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con nắm chắc số bậc quy đổi (×10, ×100, ×1 000, ×60) và phân biệt rõ đổi đơn vị thời gian với hệ thập phân.",
+        steps: [
+          "Cho con ghi bảng 4 dòng: Độ dài/Khối lượng (1 chữ số mỗi bậc), Diện tích (2 chữ số mỗi bậc), Thể tích (3 chữ số mỗi bậc), Thời gian (nhân/chia 60).",
+          "Luyện viết thêm chữ số 0 giữ chỗ khi gặp dạng '3 tấn 45 kg', '2 ha 500 m²'."
+        ],
+        mistakes: [
+          "Nhầm 1,5 giờ = 1 giờ 50 phút (đúng phải là 1 giờ 30 phút = 90 phút).",
+          "Quên chữ số 0 giữ chỗ ở đơn vị diện tích/khối lượng: viết 3 tấn 45 kg = 3,45 tấn."
+        ],
+        realLife: "Nhờ con quy đổi chai nước ngọt 1,5 lít sang cm³ (1 500 cm³) hoặc xem phim dài 1,5 giờ là bao nhiêu phút."
+      },
+      quiz: [
+        {
+          question: "3 tấn 45 kg viết dưới dạng số thập phân theo đơn vị tấn là:",
+          options: ["3,45 tấn", "3,045 tấn", "30,45 tấn", "3,0045 tấn"],
+          correctIndex: 1,
+          explanation: "Vì 1 tấn = 1 000 kg nên 45 kg = 0,045 tấn. Vậy 3 tấn 45 kg = 3,045 tấn."
+        },
+        {
+          question: "2 ha 500 m² bằng bao nhiêu mét vuông (m²)?",
+          options: ["2 500 m²", "25 000 m²", "20 500 m²", "200 500 m²"],
+          correctIndex: 2,
+          explanation: "1 ha = 10 000 m² nên 2 ha = 20 000 m². Cộng thêm 500 m² được 20 500 m²."
+        },
+        {
+          question: "1,5 m³ bằng bao nhiêu lít (dm³)?",
+          options: ["15 lít", "150 lít", "1 500 lít", "15 000 lít"],
+          correctIndex: 2,
+          explanation: "1 m³ = 1 000 dm³ = 1 000 lít, nên 1,5 m³ = 1,5 × 1 000 = 1 500 lít."
+        },
+        {
+          question: "1,25 giờ bằng bao nhiêu phút?",
+          options: ["125 phút", "85 phút", "65 phút", "75 phút"],
+          correctIndex: 3,
+          explanation: "Đổi từ giờ sang phút ta nhân với 60: 1,25 × 60 = 75 phút (1 giờ 15 phút)."
+        },
+        {
+          question: "450 cm² đổi sang đề-xi-mét vuông (dm²) được kết quả là:",
+          options: ["4,5 dm²", "45 dm²", "0,45 dm²", "4 500 dm²"],
+          correctIndex: 0,
+          explanation: "1 dm² = 100 cm². Đổi từ cm² sang dm² ta chia cho 100: 450 : 100 = 4,5 dm²."
+        }
+      ]
+    },
+    {
+      id: "g5-van-6",
+      grade: "5",
+      subject: "van",
+      title: "Từ đồng âm, Từ nhiều nghĩa & Đại từ",
+      summary: "Phân biệt chuẩn từ đồng âm với từ nhiều nghĩa (nghĩa gốc - nghĩa chuyển) và dùng đại từ tránh lặp từ.",
+      duration: "15 phút",
+      sections: [
+        {
+          icon: "⚖️",
+          heading: "1. Phân biệt Từ đồng âm và Từ nhiều nghĩa",
+          grid: [
+            { title: "Từ đồng âm", detail: "Đọc giống hệt nhau nhưng nghĩa KHÁC NHAU hoàn toàn, không liên quan gì (vd: 'câu cá' và 'câu văn'; 'con đường' và 'cân đường')." },
+            { title: "Từ nhiều nghĩa", detail: "Gồm 1 nghĩa gốc và các nghĩa chuyển có MỐI LIÊN HỆ về hình dáng/chức năng (vd: 'mắt người' - 'mắt quả na'; 'chân người' - 'chân bàn')." }
+          ]
+        },
+        {
+          icon: "🔁",
+          heading: "2. Đại từ là gì?",
+          bullets: [
+            "Đại từ là từ dùng để xưng hô (tôi, tớ, em, bác, chúng ta...) hoặc để thay thế cho danh từ, động từ, tính từ trong câu.",
+            "Công dụng lớn nhất: Giúp liên kết câu và tránh lặp lại một từ quá nhiều lần (vd: 'Minh rất chăm học. Cậu ấy luôn xong bài sớm.')."
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con không bao giờ nhầm lẫn giữa từ đồng âm và từ nhiều nghĩa khi làm bài tập Tiếng Việt lớp 5.",
+        steps: [
+          "Hướng dẫn con câu hỏi kiểm tra: 'Hai nghĩa này có nét nào giống nhau về hình dáng hay công dụng không?'. Nếu CÓ → Từ nhiều nghĩa; nếu KHÔNG → Từ đồng âm.",
+          "Luyện đặt 2 câu với 1 từ (như 'đá', 'mũi', 'chân') rồi để con tự phân loại."
+        ],
+        mistakes: [
+          "Nghĩ rằng mọi từ giống chữ đều là từ đồng âm (thực ra nếu nghĩa liên quan nhau thì là từ nhiều nghĩa).",
+          "Dùng đại từ xưng hô chưa phù hợp với vai vế trong giao tiếp."
+        ],
+        realLife: "Chơi trò đố vui: ai nghĩ ra nhiều cặp từ đồng âm thú vị hơn (vd: 'đá bóng - hòn đá', 'lợi răng - có lợi', 'bò sữa - em bé tập bò')."
+      },
+      quiz: [
+        {
+          question: "Cặp cụm từ nào dưới đây chứa từ ĐỒNG ÂM?",
+          options: [
+            "Mắt người — Mắt quả na",
+            "Chân người — Chân bàn",
+            "Con đường làng — Cân đường kính",
+            "Đầu người — Đầu sông"
+          ],
+          correctIndex: 2,
+          explanation: "'Đường' trong 'con đường làng' (lối đi) và 'đường kính' (gia vị ngọt) có nghĩa khác hẳn nhau → Từ đồng âm."
+        },
+        {
+          question: "Trong hai câu 'Bác nông dân đang câu cá.' và 'Câu văn này rất hay.', từ 'câu' thuộc hiện tượng gì?",
+          options: ["Từ đồng âm", "Từ đồng nghĩa", "Từ nhiều nghĩa", "Từ trái nghĩa"],
+          correctIndex: 0,
+          explanation: "'Câu' (bắt cá bằng cần) và 'câu' (đơn vị ngữ pháp) đọc giống nhau nhưng nghĩa không liên quan → Từ đồng âm."
+        },
+        {
+          question: "Từ 'mũi' trong câu nào sau đây được dùng theo NGHĨA GỐC?",
+          options: [
+            "Mũi tàu rẽ sóng ra khơi.",
+            "Mũi dao sắc nhọn cần để xa tầm tay trẻ nhỏ.",
+            "Gia đình em từng đến thăm Mũi Cà Mau.",
+            "Mũi bé bị nghẹt khi trời chuyển lạnh."
+          ],
+          correctIndex: 3,
+          explanation: "Nghĩa gốc của 'mũi' là bộ phận trên khuôn mặt người/động vật dùng để thở và ngửi."
+        },
+        {
+          question: "Trong hai câu 'Minh rất chăm học. Cậu ấy luôn hoàn thành bài trước khi ra chơi.', từ 'Cậu ấy' là:",
+          options: [
+            "Tính từ miêu tả tính cách",
+            "Đại từ thay thế cho 'Minh' để tránh lặp từ",
+            "Động từ chỉ hoạt động học tập",
+            "Quan hệ từ nối hai câu"
+          ],
+          correctIndex: 1,
+          explanation: "'Cậu ấy' là đại từ dùng để thay thế cho danh từ riêng 'Minh', vừa tránh lặp từ vừa liên kết hai câu."
+        },
+        {
+          question: "Từ 'tay' trong 'tay người' và 'tay áo' là quan hệ từ vựng nào?",
+          options: [
+            "Từ trái nghĩa",
+            "Từ đồng âm",
+            "Từ nhiều nghĩa (nghĩa gốc & nghĩa chuyển)",
+            "Từ láy"
+          ],
+          correctIndex: 2,
+          explanation: "'Tay áo' là bộ phận của chiếc áo dùng để che 'tay người' — hai nghĩa có mối liên hệ chặt chẽ nên là từ nhiều nghĩa."
+        }
+      ]
+    },
+    {
+      id: "g5-eng-6",
+      grade: "5",
+      subject: "eng",
+      title: "Some / Any, How many / How much & How often (Lớp 5)",
+      summary: "Phân biệt danh từ đếm được - không đếm được, cách dùng some/any và bộ câu hỏi bắt đầu bằng How.",
+      duration: "15 phút",
+      sections: [
+        {
+          icon: "🍎",
+          heading: "1. Some / Any & How many / How much",
+          bullets: [
+            "Danh từ ĐẾM ĐƯỢC số nhiều (apples, books, eggs...): dùng How many + N(s/es).",
+            "Danh từ KHÔNG ĐẾM ĐƯỢC (milk, water, sugar, rice...): dùng How much + N.",
+            "SOME: dùng trong câu khẳng định và lời mời lịch sự (Would you like some...?).",
+            "ANY: dùng trong câu phủ định (not) và câu hỏi thông thường."
+          ],
+          vocab: [
+            { word: "How many apples do you need?", meaning: "Bạn cần bao nhiêu quả táo?" },
+            { word: "How much milk is there in the fridge?", meaning: "Có bao nhiêu sữa trong tủ lạnh?" },
+            { word: "Would you like some tea?", meaning: "Bạn/Bà có muốn dùng một ít trà không?" }
+          ]
+        },
+        {
+          icon: "❓",
+          heading: "2. Phân biệt nhanh bộ câu hỏi với HOW",
+          grid: [
+            { title: "How often", detail: "Hỏi tần suất (bao lâu một lần): once a week, twice a month, every day..." },
+            { title: "How far / How long", detail: "How far hỏi khoảng cách (km/m); How long hỏi độ dài thời gian hoặc kích thước." }
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con nhìn danh từ sau chỗ trống để chọn đúng much/many và nắm vững ngoại lệ lịch sự của some trong lời mời.",
+        steps: [
+          "Nhắc con kiểm tra dấu hiệu chữ '-s' ở cuối danh từ (apples → How many; milk không có -s → How much).",
+          "Đọc to 3 mẫu câu ví dụ bằng nút phát âm và thay bằng món ăn con thích."
+        ],
+        mistakes: [
+          "Dùng 'How much apples' thay vì 'How many apples'.",
+          "Dùng 'any' trong câu mời lịch sự 'Would you like ... tea?' (chuẩn là 'some')."
+        ],
+        realLife: "Khi mở tủ lạnh cùng con, thử hỏi: 'How many eggs are there?' hoặc 'Is there any milk?'."
+      },
+      quiz: [
+        {
+          question: "How ______ apples do you need for the fruit salad?",
+          options: ["much", "many", "any", "some"],
+          correctIndex: 1,
+          explanation: "'apples' là danh từ đếm được số nhiều nên dùng 'How many'."
+        },
+        {
+          question: "How ______ milk is there in the fridge?",
+          options: ["much", "many", "a few", "are"],
+          correctIndex: 0,
+          explanation: "'milk' (sữa) là danh từ không đếm được nên dùng 'How much'."
+        },
+        {
+          question: "There isn't ______ orange juice left in the bottle.",
+          options: ["some", "many", "any", "a"],
+          correctIndex: 2,
+          explanation: "Câu phủ định ('isn't') đi với danh từ không đếm được nên dùng 'any'."
+        },
+        {
+          question: "Would you like ______ tea, Grandma?",
+          options: ["any", "many", "a", "some"],
+          correctIndex: 3,
+          explanation: "Dù là câu hỏi nhưng 'Would you like...?' là lời mời lịch sự nên dùng 'some'."
+        },
+        {
+          question: "______ do you visit your grandparents? — Twice a month.",
+          options: ["How far", "How much", "How often", "How many"],
+          correctIndex: 2,
+          explanation: "Câu trả lời 'Twice a month' (hai lần một tháng) chỉ tần suất → hỏi bằng 'How often'."
+        }
+      ]
+    },
+    {
+      id: "g5-chem-6",
+      grade: "5",
+      subject: "chem",
+      title: "Vi khuẩn, Nấm men & Bảo quản thực phẩm an toàn",
+      summary: "Biết lợi ích của vi khuẩn/nấm men có ích, tác hại nấm mốc và cách bảo quản thức ăn sạch sẽ.",
+      duration: "14 phút",
+      sections: [
+        {
+          icon: "🦠",
+          heading: "1. Vi khuẩn & Nấm: Không phải lúc nào cũng xấu!",
+          grid: [
+            { title: "Có ích trong chế biến", detail: "Vi khuẩn lactic giúp làm sữa chua, muối dưa cải; Nấm men giúp làm bánh mì xốp phồng." },
+            { title: "Có hại gây hỏng thức ăn & bệnh", detail: "Vi khuẩn có hại và nấm mốc làm thức ăn ôi thiu, có mùi chua, có thể gây ngộ độc nếu ăn phải." }
+          ]
+        },
+        {
+          icon: "🧊",
+          heading: "2. Điều kiện phát triển & Cách bảo quản thực phẩm",
+          bullets: [
+            "Vi khuẩn và nấm mốc phát triển RẤT NHANH nơi ẩm ướt, ấm áp và giàu chất dinh dưỡng.",
+            "Cách bảo quản an toàn: làm lạnh/đông đá (tủ lạnh), phơi/sấy khô, đóng hộp hút chân không, đậy kín.",
+            "Phòng bệnh tiêu hóa: Ăn chín, uống sôi, tách riêng thớt sống - chín và rửa tay bằng xà phòng trước khi ăn."
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con hiểu đúng về thế giới vi sinh vật (cả có ích lẫn có hại) và hình thành thói quen vệ sinh an toàn thực phẩm.",
+        steps: [
+          "Kể cho con về cách mẹ ủ sữa chua ấm để vi khuẩn có ích làm sữa đặc và thơm.",
+          "Quan sát hạn sử dụng và hướng dẫn bảo quản trên vỏ hộp sữa hoặc gói bánh mì."
+        ],
+        mistakes: [
+          "Nghĩ rằng tất cả vi khuẩn và nấm đều gây hại cho con người.",
+          "Cắt bỏ phần mốc nhỏ trên bánh mì mềm rồi ăn phần còn lại (chân nấm mốc đã lan sâu bên trong!)."
+        ],
+        realLife: "Rủ con kiểm tra tủ lạnh gia đình: thực phẩm sống để ngăn riêng hay chung, hộp nào cần đậy kín."
+      },
+      quiz: [
+        {
+          question: "Quá trình biến sữa tươi thành SỮA CHUA là nhờ tác động của nhóm sinh vật nào?",
+          options: [
+            "Vi khuẩn gây hại làm ôi thiu",
+            "Vi khuẩn có ích (lên men lactic)",
+            "Virus cúm",
+            "Nấm độc"
+          ],
+          correctIndex: 1,
+          explanation: "Vi khuẩn lactic có ích lên men đường trong sữa thành vị chua nhẹ và làm sữa đông đặc mịn."
+        },
+        {
+          question: "Điều kiện nào khiến NẤM MỐC và vi khuẩn gây hỏng thức ăn phát triển NHANH NHẤT?",
+          options: [
+            "Khô ráo, đóng kín và rất lạnh",
+            "Nấu sôi ở 100°C",
+            "Ẩm ướt, nhiệt độ ấm áp và giàu chất dinh dưỡng",
+            "Phơi thật khô rồi hút chân không"
+          ],
+          correctIndex: 2,
+          explanation: "Môi trường ấm, ẩm và nhiều dinh dưỡng là điều kiện lý tưởng để vi khuẩn và nấm mốc sinh sôi nhanh."
+        },
+        {
+          question: "Cách nào sau đây giúp làm chậm sự phát triển của vi khuẩn để bảo quản thịt cá tươi lâu hơn?",
+          options: [
+            "Để trong ngăn mát hoặc ngăn đá tủ lạnh",
+            "Để ngoài trời nắng nhẹ cho ấm",
+            "Ngâm trong nước ấm",
+            "Đậy hờ bằng giấy báo trên bàn bếp"
+          ],
+          correctIndex: 0,
+          explanation: "Nhiệt độ thấp trong tủ lạnh/ngăn đá làm vi khuẩn ngừng hoặc chậm sinh sôi rất nhiều."
+        },
+        {
+          question: "Men nở giúp bột bánh mì phồng xốp khi nướng là ứng dụng của loại sinh vật nào?",
+          options: ["Vi khuẩn tả", "Nấm mốc xanh", "Virus", "Nấm men có ích"],
+          correctIndex: 3,
+          explanation: "Nấm men lên men tạo ra các bọt khí CO₂ nhỏ bên trong khối bột giúp bánh mì nở phồng, mềm xốp."
+        },
+        {
+          question: "Thói quen nào sau đây giúp phòng tránh hiệu quả bệnh do vi khuẩn có hại qua đường tiêu hóa?",
+          options: [
+            "Ăn ngay thức ăn có mùi chua lạ cho đỡ phí",
+            "Ăn chín, uống sôi và rửa tay bằng xà phòng trước khi ăn",
+            "Uống nước lã trực tiếp từ vòi",
+            "Dùng chung thớt cắt thịt sống và trái cây chín"
+          ],
+          correctIndex: 1,
+          explanation: "Nấu chín tiêu diệt đa số vi khuẩn có hại; rửa tay bằng xà phòng ngăn vi khuẩn lây vào thức ăn."
+        }
+      ]
+    },
+    {
+      id: "g5-info-5",
+      grade: "5",
+      subject: "info",
+      title: "Cây thư mục, Quản lý tệp tin & Sao lưu dữ liệu (Tin học 5)",
+      summary: "Biết sắp xếp tệp tin theo thư mục khoa học, nhận diện đuôi tệp và dùng phím tắt Ctrl+C / X / V.",
+      duration: "14 phút",
+      sections: [
+        {
+          icon: "🗂️",
+          heading: "1. Thư mục (Folder) và Tệp tin (File)",
+          bullets: [
+            "Thư mục giống như chiếc ngăn tủ/cặp tài liệu giúp gom nhóm và sắp xếp nhiều tệp tin theo từng chủ đề.",
+            "Cây thư mục có thư mục cha chứa các thư mục con (vd: Lop5 → Toan, TiengViet, Anh).",
+            "Phần mở rộng (đuôi tệp) cho biết loại dữ liệu: .docx (văn bản Word), .pptx (trình chiếu), .jpg / .png (ảnh), .mp3 (âm thanh)."
+          ]
+        },
+        {
+          icon: "⌨️",
+          heading: "2. Phím tắt quản lý tệp & Sao lưu an toàn",
+          grid: [
+            { title: "Sao chép (Copy): Ctrl+C → Ctrl+V", detail: "Tạo ra một bản sao mới, tệp gốc vẫn giữ nguyên ở chỗ cũ." },
+            { title: "Di chuyển (Cut): Ctrl+X → Ctrl+V", detail: "Chuyển hẳn tệp sang thư mục mới (không còn ở vị trí cũ)." },
+            { title: "Khôi phục xóa nhầm", detail: "Tệp mới xóa thường nằm trong Thùng rác (Recycle Bin), có thể Restore lại." },
+            { title: "Sao lưu (Backup)", detail: "Lưu thêm một bản vào USB hoặc đám mây phòng khi máy tính hỏng hoặc mất dữ liệu." }
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con hình thành thói quen lưu bài gọn gàng theo đúng môn học thay vì để tràn lan ngoài màn hình Desktop.",
+        steps: [
+          "Cùng con tạo thử cây thư mục trên máy tính: HocTapLop5 → bên trong có 5 thư mục con cho 5 môn học.",
+          "Cho con thực hành phân biệt Copy (Ctrl+C) và Cut (Ctrl+X) với một tệp ảnh mẫu."
+        ],
+        mistakes: [
+          "Nhầm tưởng thư mục cũng có đuôi như tệp tin (.docx, .jpg).",
+          "Đặt tên tệp chung chung như 'abc', 'new1' khiến sau này không tìm lại được."
+        ],
+        realLife: "Hướng dẫn con lưu lại bài trình chiếu PowerPoint của mình vào USB hoặc Google Drive để dự phòng trước ngày thuyết trình."
+      },
+      quiz: [
+        {
+          question: "Biểu tượng màu vàng dùng để chứa và sắp xếp nhiều tệp tin gọn gàng theo từng chủ đề gọi là gì?",
+          options: ["Thư mục (Folder)", "Trình duyệt web", "Chuột máy tính", "Phần mềm diệt virus"],
+          correctIndex: 0,
+          explanation: "Thư mục (Folder) đóng vai trò giống ngăn tủ để chứa các tệp tin và thư mục con."
+        },
+        {
+          question: "Phần mở rộng (đuôi tệp) nào sau đây thường là tệp HÌNH ẢNH?",
+          options: [".docx", ".mp3", ".jpg hoặc .png", ".pptx"],
+          correctIndex: 2,
+          explanation: ".jpg/.png là ảnh; .docx là văn bản Word; .pptx là trình chiếu PowerPoint; .mp3 là tệp âm thanh."
+        },
+        {
+          question: "Sau khi chọn một tệp và bấm Ctrl + C, em cần bấm tổ hợp phím nào ở thư mục đích để DÁN bản sao?",
+          options: ["Ctrl + X", "Ctrl + V", "Ctrl + S", "Ctrl + A"],
+          correctIndex: 1,
+          explanation: "Ctrl + C là sao chép (Copy), Ctrl + V là dán (Paste)."
+        },
+        {
+          question: "Việc SAO LƯU (backup) bài tập quan trọng sang USB hoặc đám mây giúp ích điều gì?",
+          options: [
+            "Làm máy tính chạy nóng hơn",
+            "Tự động xóa hết bài cũ",
+            "Làm đầy thùng rác nhanh hơn",
+            "Giữ an toàn dữ liệu phòng khi máy tính hỏng hoặc xóa nhầm"
+          ],
+          correctIndex: 3,
+          explanation: "Sao lưu tạo bản dự phòng độc lập để không bị mất dữ liệu khi máy gặp sự cố."
+        },
+        {
+          question: "Để DI CHUYỂN hẳn một tệp từ thư mục này sang thư mục khác (không giữ lại bản sao ở chỗ cũ), ta dùng:",
+          options: [
+            "Ctrl + C rồi Ctrl + V",
+            "Ctrl + X rồi Ctrl + V",
+            "Ctrl + Z rồi Ctrl + P",
+            "Ctrl + A rồi Delete"
+          ],
+          correctIndex: 1,
+          explanation: "Ctrl + X là cắt/di chuyển (Cut), kết hợp với Ctrl + V sẽ chuyển hẳn tệp sang vị trí mới."
+        }
+      ]
+    },
+
+    // =========================================================
+    // ĐỢT CẬP NHẬT MỚI (01/01/2027) - LỚP 7 (ĐỦ 5 MÔN)
+    // =========================================================
+    {
+      id: "g7-math-10",
+      grade: "7",
+      subject: "math",
+      title: "Hình khối trong thực tiễn: Hộp chữ nhật, Lập phương & Lăng trụ đứng",
+      summary: "Đếm đúng đỉnh/cạnh/mặt và áp dụng chuẩn công thức diện tích xung quanh, thể tích hình lăng trụ đứng.",
+      duration: "20 phút",
+      sections: [
+        {
+          icon: "📦",
+          heading: "1. Đặc điểm & Công thức chung của Hình lăng trụ đứng",
+          bullets: [
+            "Hình lăng trụ đứng có 2 đáy song song và bằng nhau; các mặt bên đều là hình chữ nhật vuông góc với đáy.",
+            "Lăng trụ đứng tam giác: 6 đỉnh, 9 cạnh, 3 mặt bên (tổng 5 mặt). Lăng trụ đứng tứ giác (như hộp chữ nhật): 8 đỉnh, 12 cạnh, 4 mặt bên (tổng 6 mặt).",
+            "Các cạnh bên bằng nhau và đều bằng chiều cao h."
+          ],
+          formula: "S_xq = C_đáy × h     |     V = S_đáy × h     |     1 dm³ = 1 lít = 1 000 cm³"
+        },
+        {
+          icon: "✍️",
+          heading: "2. Ví dụ tính toán chuẩn từng bước",
+          workedExample: {
+            title: "Lăng trụ đứng tam giác vuông (cạnh đáy 3 cm, 4 cm, 5 cm; cao h = 10 cm)",
+            steps: [
+              "Chu vi đáy: C_đáy = 3 + 4 + 5 = 12 cm → Diện tích xung quanh: S_xq = 12 × 10 = 120 cm².",
+              "Diện tích đáy (tam giác vuông): S_đáy = (3 × 4) : 2 = 6 cm².",
+              "Thể tích hình lăng trụ: V = 6 × 10 = 60 cm³."
+            ]
+          }
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con nhớ đúng 2 công thức vàng S_xq = C_đáy × h và V = S_đáy × h thay vì học vẹt rời rạc nhiều công thức.",
+        steps: [
+          "Lấy một hộp sữa/hộp bánh hoặc lều đồ chơi hình lăng trụ đứng tam giác cho con trực tiếp sờ và đếm đỉnh, cạnh, mặt bên.",
+          "Luôn kiểm tra đơn vị các kích thước có đồng nhất (cùng cm, dm hoặc m) chưa trước khi nhân."
+        ],
+        mistakes: [
+          "Nhầm lẫn dùng diện tích đáy để tính S_xq hoặc dùng chu vi đáy để tính thể tích.",
+          "Quên chia 2 khi tính diện tích tam giác đáy S_đáy = (a × b) / 2."
+        ],
+        realLife: "Cùng con tính thể tích chiếc bể cá hoặc thùng đựng nước ở nhà rồi đổi từ cm³/dm³ sang lít."
+      },
+      quiz: [
+        {
+          question: "Một hình lăng trụ đứng tam giác có số đỉnh, số cạnh và số mặt bên lần lượt là:",
+          options: [
+            "6 đỉnh, 9 cạnh, 3 mặt bên",
+            "5 đỉnh, 8 cạnh, 4 mặt bên",
+            "8 đỉnh, 12 cạnh, 4 mặt bên",
+            "6 đỉnh, 8 cạnh, 3 mặt bên"
+          ],
+          correctIndex: 0,
+          explanation: "Đáy là tam giác (3 đỉnh, 3 cạnh) nên 2 đáy có 6 đỉnh, 6 cạnh đáy + 3 cạnh bên = 9 cạnh và 3 mặt bên."
+        },
+        {
+          question: "Công thức đúng tính diện tích xung quanh (S_xq) và thể tích (V) hình lăng trụ đứng là:",
+          options: [
+            "S_xq = S_đáy × h và V = C_đáy × h",
+            "S_xq = C_đáy × h và V = S_đáy × h",
+            "S_xq = 2 × S_đáy × h và V = C_đáy × h",
+            "S_xq = C_đáy : h và V = S_đáy : h"
+          ],
+          correctIndex: 1,
+          explanation: "Diện tích xung quanh bằng Chu vi đáy × chiều cao; Thể tích bằng Diện tích đáy × chiều cao."
+        },
+        {
+          question: "Lăng trụ đứng có đáy là tam giác vuông (cạnh góc vuông 3 cm và 4 cm; cạnh huyền 5 cm) và chiều cao 10 cm. THỂ TÍCH bằng:",
+          options: ["120 cm³", "30 cm³", "60 cm³", "50 cm³"],
+          correctIndex: 2,
+          explanation: "S_đáy = (3 × 4) : 2 = 6 cm². Vậy V = S_đáy × h = 6 × 10 = 60 cm³."
+        },
+        {
+          question: "Với hình lăng trụ đứng ở câu trên (đáy 3 cm, 4 cm, 5 cm; cao 10 cm), DIỆN TÍCH XUNG QUANH bằng:",
+          options: ["60 cm²", "90 cm²", "132 cm²", "120 cm²"],
+          correctIndex: 3,
+          explanation: "C_đáy = 3 + 4 + 5 = 12 cm. Vậy S_xq = 12 × 10 = 120 cm²."
+        },
+        {
+          question: "Một bể cá hình hộp chữ nhật dài 80 cm, rộng 50 cm, mực nước cao 40 cm. Trong bể chứa bao nhiêu LÍT nước?",
+          options: ["16 lít", "160 lít", "1 600 lít", "170 lít"],
+          correctIndex: 1,
+          explanation: "V = 80 × 50 × 40 = 160 000 cm³ = 160 dm³ = 160 lít nước."
+        }
+      ]
+    },
+    {
+      id: "g7-van-6",
+      grade: "7",
+      subject: "van",
+      title: "Nói quá, Nói giảm nói tránh & Dấu chấm lửng, Dấu ngoặc kép",
+      summary: "Phân tích hiệu quả biểu đạt của biện pháp tu từ nói quá, nói giảm nói tránh và dùng đúng dấu câu.",
+      duration: "16 phút",
+      sections: [
+        {
+          icon: "🎭",
+          heading: "1. Biện pháp tu từ Nói quá & Nói giảm nói tránh",
+          grid: [
+            { title: "Nói quá (Phóng đại)", detail: "Phóng đại quy mô, tính chất để nhấn mạnh, gây ấn tượng mạnh (vd: 'Mồ hôi thánh thót như mưa ruộng cày'; 'Cười vỡ bụng')." },
+            { title: "Nói giảm nói tránh", detail: "Diễn đạt tế nhị, uyển chuyển để tránh cảm giác đau buồn, nặng nề hoặc thô tục (vd: 'Bác ấy đã ra đi thanh thản'; 'Bài làm chưa được trọn vẹn')." }
+          ]
+        },
+        {
+          icon: "✒️",
+          heading: "2. Công dụng của Dấu chấm lửng (...) & Dấu ngoặc kép (\"...\")",
+          bullets: [
+            "Dấu chấm lửng (...): biểu thị còn nhiều sự vật/sự việc chưa liệt kê hết; thể hiện lời nói ngập ngừng, ngắt quãng do xúc động; giãn nhịp điệu văn thơ.",
+            "Dấu ngoặc kép (\"...\"): đánh dấu lời dẫn trực tiếp; đánh dấu tên tác phẩm/tờ báo; đánh dấu từ ngữ hiểu theo nghĩa đặc biệt (thường có hàm ý mỉa mai)."
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con không chỉ nhận diện đúng tên biện pháp tu từ mà còn viết được tác dụng và sử dụng tế nhị trong giao tiếp hằng ngày.",
+        steps: [
+          "Nhắc con phân biệt Nói quá với 'nói dối': Nói quá nhằm gây ấn tượng nghệ thuật và người nghe đều hiểu đó là cách ví von phóng đại.",
+          "Luyện đổi 2 câu nhận xét thẳng thừng sang câu góp ý lịch sự bằng nói giảm nói tránh."
+        ],
+        mistakes: [
+          "Chỉ nêu tên biện pháp mà quên phân tích tác dụng (nhấn mạnh điều gì / giảm nhẹ cảm xúc gì).",
+          "Nhầm dấu ngoặc kép dùng mỉa mai với dấu trích dẫn lời nói."
+        ],
+        realLife: "Tìm cùng con 2 câu thành ngữ có nói quá (vd: 'ngủ như chết', 'dời non lấp biển') và giải nghĩa."
+      },
+      quiz: [
+        {
+          question: "Trong câu thơ 'Cày đồng đang buổi ban trưa / Mồ hôi thánh thót như mưa ruộng cày.', hình ảnh 'mồ hôi... như mưa' dùng biện pháp:",
+          options: ["Nói giảm nói tránh", "Nói quá (phóng đại)", "Điệp ngữ", "Hoán dụ"],
+          correctIndex: 1,
+          explanation: "Phóng đại lượng mồ hôi 'như mưa' (kết hợp so sánh) nhằm nhấn mạnh nỗi vất vả cực nhọc của người nông dân."
+        },
+        {
+          question: "Việc dùng biện pháp nói giảm nói tránh trong câu 'Bác ấy đã ra đi thanh thản sáng nay.' có tác dụng gì?",
+          options: [
+            "Phóng đại sự việc để gây ấn tượng mạnh",
+            "Gây cười, châm biếm",
+            "Giảm nhẹ cảm giác đau buồn, thể hiện sự tế nhị và tôn trọng",
+            "Liệt kê chi tiết thời gian"
+          ],
+          correctIndex: 2,
+          explanation: "'Ra đi thanh thản' thay cho từ 'chết', giúp giảm nỗi đau buồn và bày tỏ lòng kính trọng."
+        },
+        {
+          question: "Trong câu 'Em thích nhiều môn học: Toán, Văn, Anh, Khoa học, Tin học...', dấu chấm lửng (...) có tác dụng gì?",
+          options: [
+            "Cho biết còn nhiều sự vật, hiện tượng tương tự chưa liệt kê hết",
+            "Đánh dấu lời nói ngập ngừng vì sợ hãi",
+            "Đánh dấu lời trích dẫn trực tiếp",
+            "Kết thúc câu hỏi"
+          ],
+          correctIndex: 0,
+          explanation: "Dấu chấm lửng đứng cuối phép liệt kê biểu thị còn nhiều môn học tương tự chưa được kể hết."
+        },
+        {
+          question: "Từ 'anh hùng' trong câu 'Cậu ta đúng là \"anh hùng\" khi đi muộn mà còn đổ lỗi cho chiếc xe.' đặt trong dấu ngoặc kép nhằm:",
+          options: [
+            "Đánh dấu tên tác phẩm",
+            "Chú thích thêm ý nghĩa",
+            "Thể hiện lời nói ngập ngừng",
+            "Hiểu theo nghĩa đặc biệt (mỉa mai, châm biếm)"
+          ],
+          correctIndex: 3,
+          explanation: "Dấu ngoặc kép ở đây báo hiệu từ 'anh hùng' được hiểu ngược lại theo hàm ý châm biếm."
+        },
+        {
+          question: "Câu góp ý nào dưới đây sử dụng khéo léo biện pháp nói giảm nói tránh?",
+          options: [
+            "Bài làm của em tệ quá sức tưởng tượng!",
+            "Bài làm của em chưa được trọn vẹn lắm, cần xem lại phần kết bài.",
+            "Bài làm này đọc lên là thấy dở ngay.",
+            "Em viết thế này thì ai mà hiểu nổi!"
+          ],
+          correctIndex: 1,
+          explanation: "'Chưa được trọn vẹn lắm' là cách nhận xét nhẹ nhàng, tế nhị giúp người nghe dễ tiếp thu để sửa lỗi."
+        }
+      ]
+    },
+    {
+      id: "g7-eng-6",
+      grade: "7",
+      subject: "eng",
+      title: "Used to, Should / Shouldn't & Liên từ Because - So (Tiếng Anh 7)",
+      summary: "Nói về thói quen quá khứ với used to, hỏi khoảng cách How far, đưa lời khuyên và nối câu nguyên nhân - kết quả.",
+      duration: "16 phút",
+      sections: [
+        {
+          icon: "🕰️",
+          heading: "1. Cấu trúc USED TO (Đã từng — thói quen trong quá khứ)",
+          bullets: [
+            "Khẳng định: S + used to + V(nguyên mẫu) (nay không còn làm nữa).",
+            "Phủ định: S + didn't use to + V(nguyên mẫu)  [Lưu ý: bỏ '-d' ở use!]",
+            "Câu hỏi: Did + S + use to + V(nguyên mẫu)?  [Lưu ý: bỏ '-d' ở use!]"
+          ],
+          vocab: [
+            { word: "My grandfather used to ride a bicycle to school.", meaning: "Ông tôi đã từng đạp xe đi học." },
+            { word: "Did you use to live in Hai Phong?", meaning: "Bạn đã từng sống ở Hải Phòng phải không?" },
+            { word: "You should wear a helmet when riding a motorbike.", meaning: "Bạn nên đội mũ bảo hiểm khi đi xe máy." }
+          ]
+        },
+        {
+          icon: "🔗",
+          heading: "2. Liên từ chỉ nguyên nhân - kết quả & Hỏi khoảng cách",
+          grid: [
+            { title: "Because vs So", detail: "Because + nguyên nhân (vì); , So + kết quả (nên). Không bao giờ dùng cả Because và So trong cùng một câu!" },
+            { title: "How far (Hỏi khoảng cách)", detail: "How far is it from A to B? → It is about + số km/m." }
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con nắm chắc quy tắc bỏ '-d' của 'used to' khi có trợ động từ 'did/didn't' và không mắc lỗi song trùng 'Because... so...'.",
+        steps: [
+          "Nhấn mạnh quy tắc: Thấy 'did' hoặc 'didn't' là động từ quay về nguyên mẫu → 'use to' (không có 'd').",
+          "Luyện đổi câu giữa Because và So: 'I stayed home because it rained' ↔ 'It rained, so I stayed home'."
+        ],
+        mistakes: [
+          "Viết sai: 'Did you used to...?' hoặc 'Because it rained, so I stayed home.' (tiếng Việt nói 'Vì... nên...' nhưng tiếng Anh chỉ giữ 1 trong 2!).",
+          "Dùng 'How long' thay vì 'How far' khi hỏi khoảng cách km."
+        ],
+        realLife: "Cùng con kể 2 thói quen hồi nhỏ bằng tiếng Anh: 'When I was small, I used to...'."
+      },
+      quiz: [
+        {
+          question: "My grandfather ______ ride a bicycle to school when he was young.",
+          options: ["use to", "used to", "using to", "is used to"],
+          correctIndex: 1,
+          explanation: "Câu khẳng định diễn tả thói quen trong quá khứ nay không còn → 'used to + V'."
+        },
+        {
+          question: "Did you ______ live in Hai Phong before moving here?",
+          options: ["use to", "used to", "using to", "used"],
+          correctIndex: 0,
+          explanation: "Đã có trợ động từ 'Did' trong câu hỏi nên đưa 'used to' về dạng nguyên mẫu 'use to'."
+        },
+        {
+          question: "It was raining heavily, ______ we decided to stay home and watch a movie.",
+          options: ["because", "although", "so", "but"],
+          correctIndex: 2,
+          explanation: "Vế sau là kết quả của việc trời mưa to ('nên chúng tôi quyết định ở nhà') → dùng 'so'."
+        },
+        {
+          question: "______ is it from your house to the nearest library? — About 2 kilometres.",
+          options: ["How long", "How often", "How much", "How far"],
+          correctIndex: 3,
+          explanation: "Trả lời bằng khoảng cách ('About 2 kilometres') → hỏi bằng 'How far'."
+        },
+        {
+          question: "You ______ wear a helmet when riding a motorbike to stay safe.",
+          options: ["shouldn't", "should", "used to", "didn't"],
+          correctIndex: 1,
+          explanation: "Đưa ra lời khuyên tích cực, đúng đắn ('nên đội mũ bảo hiểm') → dùng 'should'."
+        }
+      ]
+    },
+    {
+      id: "g7-chem-6",
+      grade: "7",
+      subject: "chem",
+      title: "Liên kết hóa học: Liên kết Ion & Liên kết Cộng hóa trị (KHTN 7)",
+      summary: "Hiểu vì sao nguyên tử kết hợp với nhau để bền vững và phân biệt rõ hợp chất ion với hợp chất cộng hóa trị.",
+      duration: "18 phút",
+      sections: [
+        {
+          icon: "⚛️",
+          heading: "1. Vì sao nguyên tử phải liên kết với nhau?",
+          text: "Nguyên tử khí hiếm có lớp electron ngoài cùng rất bền vững (8 electron; riêng He có 2 electron). Các nguyên tử khác luôn có xu hướng nhường, nhận hoặc góp chung electron để đạt lớp vỏ bền vững giống khí hiếm."
+        },
+        {
+          icon: "🧲",
+          heading: "2. Hai loại liên kết hóa học quan trọng (KHTN 7)",
+          grid: [
+            { title: "Liên kết ION (Kim loại + Phi kim)", detail: "Kim loại nhường e tạo ion dương (+), phi kim nhận e tạo ion âm (-). Hai ion trái dấu hút nhau (vd: NaCl, MgO, KCl)." },
+            { title: "Liên kết CỘNG HÓA TRỊ (Phi kim + Phi kim)", detail: "Các nguyên tử góp chung một hay nhiều cặp electron (vd: H₂, O₂, N₂, H₂O, CO₂)." }
+          ]
+        },
+        {
+          icon: "🧪",
+          heading: "3. So sánh tính chất đặc trưng",
+          bullets: [
+            "Hợp chất ion (vd: muối ăn NaCl): thường ở thể rắn ở điều kiện thường, nhiệt độ nóng chảy/sôi CAO, khi tan trong nước tạo dung dịch DẪN ĐIỆN tốt.",
+            "Hợp chất cộng hóa trị (vd: đường, nước, khí CO₂): có thể ở rắn/lỏng/khí, thường có nhiệt độ nóng chảy/sôi THẤP hơn và phần lớn không dẫn điện."
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con nắm chắc quy tắc vàng nhận diện nhanh liên kết: Kim loại + Phi kim = Ion; Phi kim + Phi kim = Cộng hóa trị.",
+        steps: [
+          "Lấy ví dụ muối ăn NaCl (gồm kim loại Na và phi kim Cl) vs nước H₂O (gồm phi kim H và phi kim O) để con tự suy ra loại liên kết.",
+          "Giải thích vui: Ion là 'cho - nhận' hẳn electron; Cộng hóa trị là 'dùng chung' electron."
+        ],
+        mistakes: [
+          "Nghĩ rằng nguyên tử nhường electron sẽ thành ion âm (sai! Electron mang điện âm nên mất bớt electron thì nguyên tử mang điện DƯƠNG +!).",
+          "Nhầm lẫn phân tử HCl hoặc H₂O là hợp chất ion vì tan trong nước."
+        ],
+        realLife: "Nước tinh khiết dẫn điện rất kém, nhưng khi hòa tan một chút muối ăn NaCl (hợp chất ion) vào thì dung dịch dẫn điện rất tốt."
+      },
+      quiz: [
+        {
+          question: "Để đạt lớp electron ngoài cùng bền vững giống khí hiếm (trừ He), nguyên tử có xu hướng sở hữu bao nhiêu electron ở lớp ngoài cùng?",
+          options: ["4 electron", "6 electron", "8 electron", "10 electron"],
+          correctIndex: 2,
+          explanation: "Lớp vỏ bền vững của các khí hiếm (Ne, Ar...) có đúng 8 electron ở lớp ngoài cùng (riêng He có 2)."
+        },
+        {
+          question: "Liên kết ION thường được hình thành giữa:",
+          options: [
+            "Nguyên tử kim loại và nguyên tử phi kim",
+            "Hai nguyên tử khí hiếm",
+            "Hai nguyên tử phi kim giống nhau",
+            "Hai electron tự do"
+          ],
+          correctIndex: 0,
+          explanation: "Nguyên tử kim loại nhường e tạo ion dương, nguyên tử phi kim nhận e tạo ion âm; hai ion trái dấu hút nhau tạo liên kết ion."
+        },
+        {
+          question: "Chất nào sau đây được tạo thành nhờ LIÊN KẾT CỘNG HÓA TRỊ (góp chung electron)?",
+          options: [
+            "NaCl (muối ăn)",
+            "MgO (magnesium oxide)",
+            "KCl (potassium chloride)",
+            "H₂O (nước)"
+          ],
+          correctIndex: 3,
+          explanation: "Nước (H₂O) gồm hai nguyên tố phi kim H và O góp chung electron để tạo liên kết cộng hóa trị."
+        },
+        {
+          question: "Khi hình thành phân tử muối ăn NaCl, nguyên tử Na đã làm gì để trở thành ion dương Na⁺?",
+          options: [
+            "Nhận thêm 1 electron",
+            "Nhường đi 1 electron",
+            "Góp chung 2 electron",
+            "Nhường đi 1 proton"
+          ],
+          correctIndex: 1,
+          explanation: "Electron mang điện âm (-), nên khi Na nhường đi 1 electron ngoài cùng sẽ dư điện tích dương và trở thành ion Na⁺."
+        },
+        {
+          question: "Đặc điểm nào sau đây là điển hình của HỢP CHẤT ION (như muối ăn NaCl)?",
+          options: [
+            "Thường ở thể khí, dễ bay hơi",
+            "Có nhiệt độ nóng chảy rất thấp",
+            "Thể rắn, nhiệt độ nóng chảy cao, dung dịch dẫn điện tốt",
+            "Không bao giờ tan trong nước"
+          ],
+          correctIndex: 2,
+          explanation: "Lực hút tĩnh điện giữa các ion rất bền nên hợp chất ion thường rắn, khó nóng chảy và dẫn điện tốt khi tan trong nước."
+        }
+      ]
+    },
+    {
+      id: "g7-info-5",
+      grade: "7",
+      subject: "info",
+      title: "Excel 7: Địa chỉ tuyệt đối ($), Hàm COUNT, Lọc & Biểu đồ",
+      summary: "Hiểu khác biệt giữa địa chỉ tương đối A1 và tuyệt đối $A$1, biết lọc dữ liệu và chọn đúng loại biểu đồ.",
+      duration: "16 phút",
+      sections: [
+        {
+          icon: "💲",
+          heading: "1. Địa chỉ tương đối vs Địa chỉ tuyệt đối ($)",
+          bullets: [
+            "Địa chỉ tương đối (vd: B2): tự động thay đổi dòng/cột khi sao chép công thức sang ô khác.",
+            "Địa chỉ tuyệt đối (vd: $E$1): LUÔN GIỮ NGUYÊN cố định khi sao chép công thức — nhấn phím F4 để thêm nhanh dấu $.",
+            "Hàm COUNT(vùng): đếm số ô chứa giá trị SỐ (khác với COUNTA đếm mọi ô có dữ liệu)."
+          ],
+          workedExample: {
+            title: "Sao chép công thức =B2*$E$1 từ ô C2 xuống ô C3",
+            steps: [
+              "B2 là địa chỉ tương đối → khi kéo xuống 1 dòng sẽ tự đổi thành B3.",
+              "$E$1 là địa chỉ tuyệt đối → giữ nguyên không đổi là $E$1.",
+              "Kết quả công thức tại ô C3 là: =B3*$E$1."
+            ]
+          }
+        },
+        {
+          icon: "📊",
+          heading: "2. Sắp xếp, Lọc (Filter) & Chọn biểu đồ trong Excel",
+          grid: [
+            { title: "Lọc dữ liệu (Filter)", detail: "Tạm thời chỉ hiển thị các dòng thỏa điều kiện (vd: điểm ≥ 8), KHÔNG xóa các dòng còn lại." },
+            { title: "Chọn loại biểu đồ chuẩn", detail: "Biểu đồ cột: so sánh số lượng. Biểu đồ đường: theo dõi xu hướng thời gian. Biểu đồ quạt tròn (Pie): biểu diễn tỉ lệ %." }
+          ]
+        }
+      ],
+      parentGuide: {
+        goal: "Giúp con nắm chắc bí kíp kéo công thức Excel không bị lỗi sai ô (nhờ dấu $) và chọn đúng biểu đồ khi làm báo cáo.",
+        steps: [
+          "Tạo một bảng nhỏ 4 dòng tiền mua vở (Cột B: số lượng, ô E1: đơn giá chung 8.000đ) để con tự thử kéo công thức khi KHÔNG có $ và khi CÓ $E$1.",
+          "Cho con bật Filter rồi lọc các dòng thỏa điều kiện, sau đó tắt Filter để thấy dữ liệu không hề bị mất."
+        ],
+        mistakes: [
+          "Quên khóa ô cố định bằng F4 khi nhân nhiều dòng với cùng 1 hệ số/tỉ giá.",
+          "Nhầm lẫn dùng biểu đồ quạt tròn để xem biến động theo từng tháng (nên dùng biểu đồ đường!)."
+        ],
+        realLife: "Cùng con lập bảng Excel nhỏ theo dõi chi tiêu/tiền tiết kiệm trong tháng và vẽ một biểu đồ quạt tròn xem mục nào chiếm tỉ lệ lớn nhất."
+      },
+      quiz: [
+        {
+          question: "Khi sao chép công thức =B2*$E$1 từ ô C2 xuống ô C3, công thức tại ô C3 sẽ là:",
+          options: ["=B3*$E$2", "=B3*$E$1", "=B2*$E$2", "=C3*$E$1"],
+          correctIndex: 1,
+          explanation: "B2 là địa chỉ tương đối nên đổi thành B3 khi xuống 1 dòng; $E$1 có dấu $ khóa cứng nên giữ nguyên."
+        },
+        {
+          question: "Khi đang nhập công thức trong Excel, phím tắt nào giúp chuyển nhanh giữa địa chỉ tương đối và địa chỉ tuyệt đối (thêm dấu $)?",
+          options: ["F4", "F1", "F2", "Ctrl + S"],
+          correctIndex: 0,
+          explanation: "Phím F4 lần lượt xoay vòng: A1 → $A$1 → A$1 → $A1 → A1."
+        },
+        {
+          question: "Hàm nào dùng để đếm số lượng ô chứa giá trị SỐ trong vùng từ A1 đến A10?",
+          options: [
+            "=SUM(A1:A10)",
+            "=MAX(A1:A10)",
+            "=COUNT(A1:A10)",
+            "=AVERAGE(A1:A10)"
+          ],
+          correctIndex: 2,
+          explanation: "Hàm COUNT đếm số ô có chứa dữ liệu kiểu số trong vùng được chỉ định."
+        },
+        {
+          question: "Tính năng Lọc dữ liệu (Filter) trong Excel thực hiện việc gì?",
+          options: [
+            "Xóa vĩnh viễn các dòng không phù hợp",
+            "Đổi màu nền toàn bộ trang tính",
+            "Tự động chuyển bảng sang Word",
+            "Chỉ hiển thị tạm thời các dòng thỏa mãn điều kiện"
+          ],
+          correctIndex: 3,
+          explanation: "Filter chỉ ẩn tạm thời các dòng không thỏa điều kiện; tắt lọc hoặc chọn lại là dữ liệu hiện đầy đủ."
+        },
+        {
+          question: "Muốn biểu diễn TỈ LỆ PHẦN TRĂM (%) đóng góp của 4 tổ trong tổng điểm của lớp, loại biểu đồ nào phù hợp nhất?",
+          options: [
+            "Biểu đồ hình quạt tròn (Pie Chart)",
+            "Biểu đồ đường (Line Chart)",
+            "Biểu đồ phân tán (Scatter)",
+            "Chỉ cần in đậm bảng"
+          ],
+          correctIndex: 0,
+          explanation: "Biểu đồ hình quạt tròn (Pie Chart) trực quan hóa tốt nhất tỉ trọng phần trăm các thành phần trong một tổng thể 100%."
+        }
+      ]
     }
   ]
 };
